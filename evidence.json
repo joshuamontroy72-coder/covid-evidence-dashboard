@@ -104,6 +104,59 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43098739",
+    "title": "Evaluating Implementation of Depression and Anxiety Screening in a Rural Primary Care Practice During the COVID-19 Pandemic",
+    "authors": "Branyon C, Allison K, Brown C et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098739/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43098739",
+    "summary": "<h4>Introduction</h4>In March 2020, the novel coronavirus (COVID-19) outbreak was declared a pandemic. Since then, adults were more likely to screen positive for depression and anxiety symptoms. Improved screening protocols may identify depression and anxiety symptoms in adult patients, leading to earlier diagnosis and treatment.<h4>Aims</h4>This exploratory, descriptive study aimed to implement routine depression and anxiety symptom screening of adults during annual adult comprehensive exams (AACE) in a rural primary care practice in South Carolina during the COVID-19 pandemic (2022), and com",
+    "date": "2026-12-01",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1380329",
+    "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
+    "authors": "Mehta D, Biron L, Carette J et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-11-27",
+    "url": "https://europepmc.org/article/PPR/PPR1380329",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Seasonal influenza and SARS-CoV-2 continue to cause substantial disease burden, particularly among older adults. The potential public health and economic impact of introducing combined enhanced influenza/COVID-19 vaccine, mRNA-1083, was assessed, for adults ≥65 years, versus separate high-dose inactivated influenza vaccine (HD-IIV) and BNT162b2 COVID-19 vaccination. A static decision-tree health economic model for France evaluated five value dimensions with mRNA-1083, in a stepwise approach, during an average post-pandemic season. Health system efficiencies, potential improved protection versu",
+    "date": "2026-11-27",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_a2ba892c245b731f",
     "title": "National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
     "authors": "UKHSA",
@@ -1609,6 +1662,34 @@
       "strain_selection"
     ],
     "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42934357",
+    "title": "Lack of ancestral SARS-CoV-2 imprinting promotes Omicron sublineage BA.3.2.2 infection in children",
+    "authors": "Niu X, Xiong D, He P et al.",
+    "journal": "",
+    "published_date": "2026-10-26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42934357/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42934357",
+    "summary": "The ongoing SARS-CoV-2 evolution is constrained by population-level immune imprinting. Recent genomic surveillance revealed an unexpected demographic shift with the Omicron sublineage BA.3.2.2 being predominant in paediatric populations globally. Here we show that this paediatric susceptibility arises from the absence of immune imprinting against ancestral SARS-CoV-2 Wuhan strain. Serological analyses reveal a failure to neutralize BA.3.2.2 in young children with no ancestral strain exposure. Single-B-cell sequencing analyses demonstrate that BA.3.2.2 evades Omicron-specific Class 1/4 neutrali",
+    "date": "2026-10-26",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
       "Vaccine strain selection"
     ],
     "pregnancy_related": false,
@@ -8423,6 +8504,31 @@
     ],
     "pregnancy_related": false,
     "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_d4aa10c33cf9ba93",
+    "title": "NACI recommends COVID-19 booster shot for more Canadians - My Kap-Hearst Now",
+    "authors": "My Kap-Hearst Now",
+    "journal": "My Kap-Hearst Now",
+    "published_date": "2023-03-27",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGVjM09ZZTZJaFB1ck16QUFsWnlpNEZZV1A0eUlPOF9aWDlaSkRaM2VWM0xlb1NfdDUxM01BTFFmTzR0QjVDeVBkQXlfZHprZkJfbmV4TGMwWnJDd2hWcmV1c29tcUF2d01TRmlnTml5TG5RQnhqM1FIdGRPNXhJZW9jRF9IN0c0ZGRwZ3YwZGJ5ZW1MaUI2dzJvV1hXd2Ni?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "NACI recommends COVID-19 booster shot for more Canadians &nbsp;&nbsp; My Kap-Hearst Now",
+    "date": "2023-03-27",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
