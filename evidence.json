@@ -130,6 +130,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43103822",
+    "title": "Safety and Pharmacokinetics of the Long-Acting SARS-CoV-2 Antibody Combination AZD7442 in a Pediatric Population: Results From the TRUST Study",
+    "authors": "Faust SN, Zhang H, Clegg L et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103822/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43103822",
+    "summary": "AZD7442 (tixagevimab-cilgavimab) has not previously been assessed in pediatric individuals. The open-label Phase I TRUST study (NCT05281601) evaluated single-dose AZD7442 in pediatric participants at high risk of severe COVID-19. Doses were assigned based on body weight to provide similar exposure to a 600-mg intramuscular adult dose, with planned participant weight bands encompassing 1.5 to < 5 kg, 5 to < 15 kg, 15 to < 40 kg, and ≥ 40 kg. Co-primary endpoints were safety and tolerability, and pharmacokinetics. Secondary endpoints included SARS-CoV-2 neutralizing antibodies (nAbs) and anti-dr",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1380329",
     "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
     "authors": "Mehta D, Biron L, Carette J et al.",
@@ -4425,6 +4451,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43105850",
+    "title": "Individualized Treatment Effects of Steroids in Veterans Hospitalized With COVID-19: A National Machine Learning Analysis",
+    "authors": "Govindan S, Spicer AB, Bearce M et al.",
+    "journal": "",
+    "published_date": "2026-08-22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105850/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43105850",
+    "summary": "<h4>Background</h4>Treatment with corticosteroids is recommended for hospitalized patients with COVID-19 based on randomized controlled trials. These trials showed heterogeneity of treatment effect (HTE) for dexamethasone, with patients requiring supplemental oxygen benefitting more than those on room air. Recently, causal machine learning has successfully identified HTE for various critical care interventions and can provide individualized predictions regarding the degree of benefit or harm from an intervention.<h4>Research question</h4>Can causal machine learning identify HTE with corticoste",
+    "date": "2026-08-22",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1303404",
     "title": "Biological Mechanisms Linking COVID-19 Vaccination and Autoimmune Disorders: A Qualitative Analysis of Interpretive Consistency",
     "authors": "Chaufan C, Mohamed A, Zhang N",
@@ -5637,6 +5689,31 @@
     "pharma": false
   },
   {
+    "id": "news_2f8771f4a027c1b3",
+    "title": "COVID-19 Vaccine Update: What Employers Should Know - Brown & Brown",
+    "authors": "Brown & Brown",
+    "journal": "Brown & Brown",
+    "published_date": "2026-04-29",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUdHUTdzYzJHMTdFRlZqRkZ0Wi03QXFjYnRsZE9oU1lwU1NpX1hZNDJVSElIX1hFbktmSXhIVldUdGowclphMlNySTdCVU5PYzNrMmk5aWxOT2t6SDJQRjJ2cndIRURHTjMtZWtKTnBvVE54Smg5Sk5ybUhHVE9lVTdFZw?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19 Vaccine Update: What Employers Should Know &nbsp;&nbsp; Brown & Brown",
+    "date": "2026-04-29",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_83bc6ff8cdf8ea52",
     "title": "Vulnerable Albertans can get COVID-19 booster for free starting April 7 - CityNews Calgary",
     "authors": "CityNews Calgary",
@@ -6308,6 +6385,31 @@
     "source_type": "news",
     "summary": "Frustration mounts over delays, cost of Alberta’s fall COVID-19 immunization program &nbsp;&nbsp; CTV News",
     "date": "2025-10-21",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_35b86898ef2ceb0f",
+    "title": "Quebec launches flu and COVID-19 vaccine campaign, but not everyone gets it free - Global News",
+    "authors": "Global News",
+    "journal": "Global News",
+    "published_date": "2025-10-14",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTJ6bDc0UUIzX1QwOTJYMHZGX2dZd3JlRWo1N05mWEtOUnJMeTVHSUpiblJZYWVUZnBkSGgwblRzQ0s5Q2YtanR2dDlZOU45Wm1FZzhrWk9mVVdhUGZRck41bE9wQTlnaERJemk1bGxsbDJIZGhJSVVRVlFNT3ZONnFjS2twSHp2TFJxdlk2d2Vhci02Y2Npa0dITU9QanFEN004M19neUN4TzJyb2lRZmpjbEZBYkk?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Quebec launches flu and COVID-19 vaccine campaign, but not everyone gets it free &nbsp;&nbsp; Global News",
+    "date": "2025-10-14",
     "policy_area": [
       "general_covid"
     ],
