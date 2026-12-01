@@ -156,6 +156,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43107906",
+    "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
+    "authors": "Detoc M, Idrees M, Verrier F et al.",
+    "journal": "",
+    "published_date": "2026-11-29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107906/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43107906",
+    "summary": "<h4>Introduction</h4>Suboptimal recruitment in preventive vaccine trials (PVT) is critical for the development of promising vaccine candidates, potentially able to change public health issues, even changing the course of an epidemic as observed during the COVID-19 pandemic. Understanding motivations and barriers to participation remain crucial.<h4>Methods</h4>Following PRISMA guidelines, we conducted a systematic review to identify motivations and barriers to participation in real or hypothetical PVT. Studies published between January 2016 and January 2026 were included to capture the changes ",
+    "date": "2026-11-29",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1380329",
     "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
     "authors": "Mehta D, Biron L, Carette J et al.",
@@ -543,6 +569,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43050925",
+    "title": "Misperceived norms and willingness to get a COVID-19 vaccine: a whole-population study of adults in rural Uganda",
+    "authors": "Perkins JM, Sowell Van Dyk S, Baguma C et al.",
+    "journal": "",
+    "published_date": "2026-11-18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050925/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43050925",
+    "summary": "<h4>Background</h4>Perceptions about others' willingness to get vaccinated for COVID-19 are understudied in HIV-endemic settings. Perceived social norms influence engagement in other protective behaviors. Information about COVID-19 vaccine norms could inform future HIV vaccination efforts.<h4>Methods</h4>All adults across 8 villages in Uganda completed a survey in 2021-2022. Participants reported personal willingness to take a COVID-19 vaccine (definitely yes vs any hesitance) and estimated how many village adults would take a COVID-19 vaccine (\"all or almost all,\" \"more than half,\" \"less than",
+    "date": "2026-11-18",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1368973",
     "title": "mRNA-Lipid Nanoparticle Vaccines for Infectious Diseases: Mechanisms of Action and Translational Progress",
     "authors": "Zhao Y, Cheng H, Zhou S et al.",
@@ -589,6 +641,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43044466",
+    "title": "A dose of reality: autodisable syringe supply challenges in the COVID-19 immunization response",
+    "authors": "Herrick T, Cavazos-Luppino L, Griffin E et al.",
+    "journal": "",
+    "published_date": "2026-11-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43044466/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43044466",
+    "summary": "Autodisable (AD) syringes are vital for safe immunization, particularly in low- and middle-income countries, as they prevent reuse and reduce the risk of disease transmission. Prior to the COVID-19 pandemic, global supply was stable and met routine immunization needs. The pandemic, however, highlighted coordination challenges in aligning vaccine and injection device supply chains. The rapid rollout of COVID-19 vaccines led to a surge in demand for AD syringes, including those with nonstandard dose volumes, which required new product development and matching of syringes to specific vaccines-a s",
+    "date": "2026-11-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -690,6 +768,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43025126",
+    "title": "COVID-19 vaccination and non-pharmaceutical interventions in selected European settings: a systematic review",
+    "authors": "Kravvari CM, Tsiakiri A, Plakias S et al.",
+    "journal": "",
+    "published_date": "2026-11-13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43025126/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43025126",
+    "summary": "<h4>Background</h4>COVID-19 pandemic responses in European countries relied on both vaccination campaigns and non-pharmaceutical interventions (NPIs). While vaccination reduced severe disease, NPIs remained necessary to limit transmission, particularly during periods of variant emergence. However, the effectiveness of these strategies depended on social trust, communication clarity, and behavioural adaptation.<h4>Objective</h4>To synthesize empirical evidence on shared determinants of vaccination and NPI-related behaviours, behavioural relationships between these strategies, and evidence conce",
+    "date": "2026-11-13",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1077,6 +1181,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43002871",
+    "title": "Effectiveness of the 2025-2026 Covid-19 vaccine against Covid-19-associated emergency department visits and hospitalizations among U.S. veterans: An observational study",
+    "authors": "Xie Y, Maroney K, Al-Aly Z",
+    "journal": "",
+    "published_date": "2026-11-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43002871/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43002871",
+    "summary": "<h4>Background</h4>SARS-CoV-2 continues to cause clinically important morbidity, but Covid-19 vaccine effectiveness can vary across seasons as circulating variants, vaccine antigen composition, population immunity, and immunization policy change. During 2025-2026, peak Covid-19 hospitalization rates were lower than in the preceding season, making the absolute benefit of vaccination especially important for clinical and policy decisions. We estimated the effectiveness of the 2025-2026 Covid-19 vaccine against Covid-19-associated emergency department visits and hospitalizations among US veterans",
+    "date": "2026-11-09",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_806a3d8ed70226e6",
     "title": "COVID-19 vaccination: information for healthcare practitioners",
     "authors": "UKHSA",
@@ -1118,6 +1248,32 @@
     ],
     "policy_area_labels": [
       "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42994120",
+    "title": "Understanding COVID-19 vaccine concerns among adults with diabetes at federally qualified health centers: a qualitative analysis of open-ended survey responses",
+    "authors": "Maizel J, Haller MJ, Westen SC et al.",
+    "journal": "",
+    "published_date": "2026-11-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42994120/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42994120",
+    "summary": "<h4>Aims</h4>Adults with diabetes mellitus (DM) have higher risks for COVID-19-related morbidity and mortality. This qualitative study analyzed why some adults with DM at federally qualified health centers (FQHCs) declined to receive a COVID-19 vaccine during the COVID-19 pandemic.<h4>Methods</h4>A COVID-19 outcomes/vaccination uptake survey was administered to adults with type 1 and type 2 DM on insulin therapy at 33 FQHCs from Nov. 2021-Jul. 2022 as part of a larger study. We cross-sectionally and thematically analyzed open-ended responses from participants that explained why they did not re",
+    "date": "2026-11-06",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -1332,6 +1488,58 @@
     "pharma": false
   },
   {
+    "id": "pubmed_42967370",
+    "title": "Outcome-related nonresponse bias, not systematic misreporting, explains overestimation of vaccine uptake in COVID-19 surveys",
+    "authors": "Albertsen AE, Munch AH, Petersen MB et al.",
+    "journal": "",
+    "published_date": "2026-11-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42967370/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42967370",
+    "summary": "Authorities increasingly rely on surveys to generate real-time evidence on population behavior during epidemics, yet the reliability of such evidence is debated. We combine data from a large-scale Danish survey (n = 393,375; 50.42% women; mean age 49.46) conducted during the COVID-19 pandemic with individual-level administrative registries to identify sources of error in survey-based estimates of vaccine uptake. Comparing survey responses and actual vaccine uptake, we find no evidence of systematic overreporting. We evaluate nonresponse bias by comparing actual vaccination behavior among respo",
+    "date": "2026-11-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42966039",
+    "title": "Immunization with JN.1 spike protein increases the breadth of binding and neutralizing antibodies in Syrian hamsters in an immune-history dependent manner",
+    "authors": "Darling TL, Liang CY, Hastings I et al.",
+    "journal": "",
+    "published_date": "2026-10-31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42966039/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42966039",
+    "summary": "With much of the world exposed to previous variants of SARS-CoV-2, testing of current COVID-19 vaccines in preclinical models should occur in the context of preexisting immunity to the virus. Here, we evaluated the immunogenicity and efficacy of a JN.1 variant spike (S) protein-based nanoparticle vaccine in Syrian hamsters nine months after three immunizations with Wuhan-1 prototype, prototype + BA.5, or XBB.1.5 variant COVID-19 vaccines. Serum was collected prior to and three weeks after the JN.1 immunization to measure antibody responses to different variants of SARS-CoV-2, including JN.1 an",
+    "date": "2026-10-31",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_b942556f15897cdd",
     "title": "National flu and COVID-19 surveillance report, week 45 report: data to week 44 (data up to 1 November 2026)",
     "authors": "UKHSA",
@@ -1353,6 +1561,32 @@
     "species": "human",
     "channel": "nitag",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42962460",
+    "title": "Differences between Canadian parents' attitudes toward routine, influenza, and COVID-19 vaccines for their children, and changes in vaccine hesitancy since the pandemic: A national cross-sectional comparative study",
+    "authors": "Humble RM, Reifferscheid L, Gilbert NL et al.",
+    "journal": "",
+    "published_date": "2026-10-30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42962460/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42962460",
+    "summary": "<h4>Background</h4>Evidence suggests the COVID-19 pandemic had heterogeneous and vaccine-specific effects on parental attitudes toward childhood vaccination. A decline in vaccine confidence has been noted in some settings, however even studies reporting stable or increased confidence suggest polarized attitudes with stronger pro- and anti-vaccine views emerging concurrently. We explored differences between Canadian parents' attitudes toward childhood routine, influenza, and COVID-19 vaccination, and changes in attitudes since the pandemic.<h4>Methods</h4>In 2025 we conducted a cross-sectional ",
+    "date": "2026-10-30",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -8755,6 +8989,31 @@
     "species": "human",
     "channel": "trials",
     "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_abd5578f00ad9c72",
+    "title": "Getting Your Flu Shot or COVID-19 Vaccine After You’re No Longer Sick - First Nations Health Authority",
+    "authors": "First Nations Health Authority",
+    "journal": "First Nations Health Authority",
+    "published_date": "2022-11-28",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLXlERlFERXNnY3BVcFgtWFhyTThRT0pONjBFMGZBczlTRWJwS2dtWC1ER3V2bHVuRFY5UE10LUt3OHBEbEphMHBqMXZ5dXVrcEJtcHZmc2g3NTZJaGdYblNGRGM1OTU4NDUtd2wxcGxEX2YtWDF5WmcyLVJBRFpTcDlGQlhVbFlVbWZlbnhR?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Getting Your Flu Shot or COVID-19 Vaccine After You’re No Longer Sick &nbsp;&nbsp; First Nations Health Authority",
+    "date": "2022-11-28",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
