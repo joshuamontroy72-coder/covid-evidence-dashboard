@@ -156,6 +156,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43117228",
+    "title": "A New Homogeneous Surrogate Virus Neutralization Test Format Based on Liposomes and the Complement System",
+    "authors": "Hoecherl K, Konrad J, Einhauser S et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117228/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43117228",
+    "summary": "Neutralizing antibodies are key mediators of protection against common viral infections such as SARS-CoV-2, influenza and respiratory syncytial virus (RSV), making them an important target for diagnostic assays assessing immune status and vaccine efficacy. Here we present a novel platform technology that specifically detects SARS-CoV-2 neutralizing antibodies in a simple homogeneous no-wash format as a surrogate virus neutralization test (sVNT). Liposomes loaded with a quenched fluorophore were modified with the angiotensin-converting enzyme 2 (ACE2) receptor, the main receptor for SARS-CoV-2 ",
+    "date": "2026-12-01",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43107906",
     "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
     "authors": "Detoc M, Idrees M, Verrier F et al.",
@@ -267,7 +293,7 @@
     "url": "https://europepmc.org/article/PPR/PPR1378078",
     "source": "medRxiv / bioRxiv",
     "source_type": "preprint",
-    "summary": "SARS-CoV-2 continues to circulate and causes substantial disease burden as an endemic respiratory pathogen. Vaccination is a key public health measure to ameliorate the effects of COVID-19 disease but requires annual update to match strains that are circulating. Monitoring of circulating virus and characterization of matched candidate vaccines helps to inform which antigens will provide the greatest benefit to public well-being. The 2026-2027 season will leverage XFG as the variant of interest for vaccine production and in vitro and in vivo data was generated preclinically to support this sele",
+    "summary": "SARS-CoV-2 continues to circulate and causes substantial disease burden as an endemic respiratory pathogen. Vaccination is a key public health measure to ameliorate the effects of COVID-19 disease but requires annual update to match strains that are circulating. Monitoring of circulating virus and characterization of matched candidate vaccines helps to inform which antigens will provide the greatest benefit to public well-being. The 2026-2027 season will leverage XFG as the variant of interest for vaccine production and  in vitro and  in vivo data was generated preclinically to support this se",
     "date": "2026-11-25",
     "policy_area": [
       "booster_frequency",
@@ -511,6 +537,31 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_8199242802d58fa5",
+    "title": "COVID-19 Vaccination Dashboard | COVIDVaxView - Centers for Disease Control and Prevention | CDC (.gov)",
+    "authors": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "journal": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_date": "2026-11-19",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNXZjQ1E5bHVRLVRTUlRodE41dkpCZlFDaGUzYUtJek0zRlpUUjlVYThnSENCZEdxY05rWXhPRUllR21tTEhZM0R2cEdMUTUybVVmbzVOeDFEUWE1Nk44MW9SUVlxdWk3bGt0Zg?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19 Vaccination Dashboard | COVIDVaxView &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
+    "date": "2026-11-19",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -2974,6 +3025,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1336032",
+    "title": "Privacy-Preserving, Decentralised Inference of Epidemic Transmission Dynamics from Digital Exposure Histories",
+    "authors": "Kim Y, Lambert B, Ferretti L et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-10-07",
+    "url": "https://europepmc.org/article/PPR/PPR1336032",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background</h4>  Exposure-history data collected during epidemics or pandemics within digital contact-tracing applications hold immense potential for rapid, scalable epidemiological inference. The sensitivity of these data makes privacy-preserving designs essential to secure public trust and app uptake. However, during the COVID-19 pandemic, such approaches were not yet available at the scale or maturity required for deployment. We present a Bayesian decentralised framework to infer transmission dynamics from exposure-history data while protecting user privacy. <h4>Methods</h4>  Our approa",
+    "date": "2026-10-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_42836482",
     "title": "Immune checkpoint inhibition enhances memory T-cell responses to CEF(T), SARS-CoV-2 spike proteins and ChAdOx1 nCoV-19",
     "authors": "Grice S, Gardner J, Thomson P et al.",
@@ -4310,6 +4386,31 @@
       "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_0ee03a36840e6434",
+    "title": "AAP recommends 2026-2027 COVID-19 vaccine for all infants 6 to 23 months and at-risk older children - Contemporary Pediatrics",
+    "authors": "Contemporary Pediatrics",
+    "journal": "Contemporary Pediatrics",
+    "published_date": "2026-09-02",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNWhzTEk0Zk5lTmwxNEZfUWpHVWdQakpuUkZDY1ZGMFREMnpmUm5QTzlxYmRYamU2aWRqeW44VGpNT3NKYzJLTlhIRTNyR3JQLVBoNmJ1QnVkZ1ltdVhNNldtYy1nN3R4Q0l4bWhoa1NDS05VZTJIcWwxNVE0RzN1akJmLVhXZlZPQkc5ZUl3NnpUaklsdW9DYVFYb0t5OUFaX3dLbjVqZUNvSzBmNTFzY0twbDNlWnFJU3c?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "AAP recommends 2026-2027 COVID-19 vaccine for all infants 6 to 23 months and at-risk older children &nbsp;&nbsp; Contemporary Pediatrics",
+    "date": "2026-09-02",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
     "canadian": false,
     "species": "human",
     "channel": "news",
@@ -9614,6 +9715,40 @@
     "pharma": false
   },
   {
+    "id": "ct_NCT05516459",
+    "title": "Prospective Monitoring of BNT162b2 Second Vaccination Booster Effects in Health Care Workers (HCW)",
+    "authors": "Soroka University Medical Center",
+    "journal": "ClinicalTrials.gov",
+    "published_date": "2022-01-06",
+    "url": "https://clinicaltrials.gov/study/NCT05516459",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The SARS-CoV-2 virus causes severe respiratory illness and is an ongoing global pandemic. On December 12, 2020 the FDA approved Pfizer's BioNTech vaccine BNT162b2 which is a messenger RNA type of vaccine for use. This vaccine has shown in numerous studies the ability to induce a strong immune response and provide both humeral and cellular protection against wild type, alpha and delta variants of SARS-CoV2 virus.\n\nIn Israel the national vaccine operation began in mid-December 2020 which included 2 initial doses three weeks apart. In August 2021 a first booster (3rd dose) was provided to enhance",
+    "extra": {
+      "nct_id": "NCT05516459",
+      "status": "COMPLETED",
+      "phase": ""
+    },
+    "date": "2022-01-06",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_0c30295c83bf191a",
     "title": "Interim statement on booster doses for COVID-19 vaccination - World Health Organization (WHO)",
     "authors": "World Health Organization (WHO)",
@@ -9629,6 +9764,31 @@
     ],
     "policy_area_labels": [
       "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_fef6d0daf7246070",
+    "title": "Estimated cumulative excess deaths during COVID-19 - Our World in Data",
+    "authors": "Our World in Data",
+    "journal": "Our World in Data",
+    "published_date": "2021-12-08",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWU1VaThxYmVjMEFIRUcwZFNSRU1LaE5MNXJYX0pBeHF5XzV0akdHYzFIZ19pdzkxdm5zaXJ1OElzeEVHaGM3bVFEZ3NuNkJXemc4QndTc2ZZU2w0M3dNbVN4Y3FRU3pKeFhUZ2loS1dWc0xJcFFvVFFtdklKZ1hVMEFZbFRtTVZMOVVZ?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Estimated cumulative excess deaths during COVID-19 &nbsp;&nbsp; Our World in Data",
+    "date": "2021-12-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
