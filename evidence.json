@@ -26,6 +26,56 @@
     "pharma": false
   },
   {
+    "id": "rss_263cc63d9a5d64b5",
+    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-03",
+    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-03",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_54bc9b1adf13a4c5",
+    "title": "Where to Get Flu, COVID-19 and RSV Vaccines in Grey-Bruce Before the Holidays - The Owen Sound Current",
+    "authors": "The Owen Sound Current",
+    "journal": "The Owen Sound Current",
+    "published_date": "2026-12-02",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMFE0NWp4MkQybEpWNlVqb0RRdElKR2NRNF90alkyTkxNX045VV9SM3F5VmFwblhGWk10NkJEUkViZ3kxTHJlUTR3bUpuOWJHTWxsSzk0T1BmcjBnQXhPblI3MENpVF9pTEQ5TE5nSkNDbkxoNUFHdUFRakRQNE9jczV0bU84SjdaYVNHOFZLLUlRSGtBN2pSaFMyZHJrNDdJNDJQalVWNEllVWg5QlBQTDByOTBURml6ckxwLXBoYUN2RXA1VVI1MWl2eWx3T3FNZVE?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Where to Get Flu, COVID-19 and RSV Vaccines in Grey-Bruce Before the Holidays &nbsp;&nbsp; The Owen Sound Current",
+    "date": "2026-12-02",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43069718",
     "title": "'We Have a Right to Know How It Will Affect Our Bodies': Vaccine Acceptance During the COVID-19 Pandemic in Fiji",
     "authors": "Frawley J, Vodonaivalu L, Devi R et al.",
@@ -172,6 +222,34 @@
     ],
     "policy_area_labels": [
       "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43120471",
+    "title": "From intention to realisation: determinants of COVID-19 and influenza vaccination uptake among healthcare workers - a prospective cohort study",
+    "authors": "Mayerhöfer M, Mees J, Müller H et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120471/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43120471",
+    "summary": "<h4>Background</h4>Vaccination among healthcare workers (HCWs) strengthens protection, supports workforce capacity, and contributes to safer patient care. In Germany, annual autumn vaccination against COVID-19 and influenza for HCWs with patient contact is officially recommended. As official recommendations do not necessarily translate into actual vaccination behaviour, this study examines the gap between recommendations, vaccination intention and uptake of seasonal respiratory vaccinations in the 2024/25 winter season.<h4>Methods</h4>Within the ARIPro cohort study on respiratory infection imm",
+    "date": "2026-12-01",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -436,31 +514,6 @@
     "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_263cc63d9a5d64b5",
-    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-11-19",
-    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-11-19",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -3337,6 +3390,36 @@
     "pharma": false
   },
   {
+    "id": "ct_NCT07970222",
+    "title": "Improving Uptake of Respiratory Vaccines in the Mayo Clinic Community Accountable Care Organization",
+    "authors": "Mayo Clinic",
+    "journal": "ClinicalTrials.gov · NA",
+    "published_date": "2026-10-01",
+    "url": "https://clinicaltrials.gov/study/NCT07970222",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The goal of this clinical trial is to learn whether mailed vaccine reminders tailored to a person's needs can help more adults age 65 and older receive recommended flu and COVID-19 vaccines.\n\nThe main questions it aims to answer are:\n\n1. Do tailored mailed reminders help more participants receive flu and COVID-19 vaccines than standard mailed reminders?\n2. Do tailored mailed reminders help more participants receive vaccines than usual care alone?\n3. Do the reminders work differently for people with different vaccination, healthcare access, and engagement patterns?\n\nResearchers will compare thr",
+    "extra": {
+      "nct_id": "NCT07970222",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "NA"
+    },
+    "date": "2026-10-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "ct_NCT07838038",
     "title": "Effect of Messaging on Pragmatic Outcomes Within an Integrated Healthcare System",
     "authors": "Kaiser Permanente",
@@ -5163,6 +5246,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43116176",
+    "title": "From Focal Pneumonia to Severe Respiratory Failure: A Case of Disseminated Adenovirus Infection",
+    "authors": "Ayasse T, Bois A, Le Goff J et al.",
+    "journal": "",
+    "published_date": "2026-08-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116176/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43116176",
+    "summary": "A 72-year-old immunocompetent woman presented to the emergency department in France with features of left-sided community-acquired pneumonia. She had returned from Rome, Italy, by plane 3 days before presentation to the emergency department, after a 7-day history of fever, dry cough, diarrhea, and fatigue. She had previously received vaccination against seasonal influenza, SARS-CoV-2, and pneumococcal infection. Polymerase chain reaction (PCR) testing of a nasopharyngeal swab was positive for adenovirus (cycle threshold value, 32). No bacterial pathogen was identified at admission. Laboratory ",
+    "date": "2026-08-06",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
