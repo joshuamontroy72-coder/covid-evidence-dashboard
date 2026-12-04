@@ -2959,7 +2959,7 @@
     "summary": "The purpose of this study is to evaluate the immunogenicity and safety of mRNA-1283 and mRNA-1273 (variant formulations) within the current epidemiological environment",
     "extra": {
       "nct_id": "NCT07863635",
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "phase": "PHASE4"
     },
     "date": "2026-10-09",
@@ -6148,6 +6148,31 @@
     ],
     "policy_area_labels": [
       "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_969205018ff7b5e9",
+    "title": "Who’s eligible for the 2026 COVID-19 vaccine, or ‘Spring Booster’? - GOV.UK blogs",
+    "authors": "GOV.UK blogs",
+    "journal": "GOV.UK blogs",
+    "published_date": "2026-04-07",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTlaSDRWanlRbXhzaFpveE1PX0lIZkR2cDU2eVRKU1FWX0hKd0UtMTgtTEF5cXVvV0VvMW91X29EZlZiOE5ObEw2SzQyNmd5Yk9rWjBXLVRvWlMxWVVES0lDUlJNT3pJVmFCbmtybExxYkxZSmREaFNWb25ZanpXYm9tT1hoRGFFQlh6UzVxNDlIZ0NRdV90UUdGZUZ6RXpt?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Who’s eligible for the 2026 COVID-19 vaccine, or ‘Spring Booster’? &nbsp;&nbsp; GOV.UK blogs",
+    "date": "2026-04-07",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
     ],
     "pregnancy_related": false,
     "canadian": false,
