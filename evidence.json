@@ -51,6 +51,59 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43131604",
+    "title": "Seasonal influenza and COVID-19 vaccine receipt patterns and predictors among adults in the United States using administrative claims data across two respiratory seasons (2023/24 and 2024/25)",
+    "authors": "Radin JM, Schilsky S, Patry E et al.",
+    "journal": "",
+    "published_date": "2026-12-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131604/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43131604",
+    "summary": "<h4>Objective</h4>Describe seasonal COVID-19 and influenza vaccination patterns; identify predictors of vaccination patterns; and examine vaccination settings among United States adults.<h4>Methods</h4>This retrospective cohort study leveraged Optum's de-identified Clinformatics® Data Mart Database (N = 88,177,474) for two 12-month seasons beginning August 1, 2023 and 2024. Adults aged ≥18 years with continuous enrollment and ≥ 1 prior medical or pharmacy claim were included. Vaccinated individuals (≥1 COVID-19 or influenza dose) were categorized as COVID-19 only, influenza only, or both. Upta",
+    "date": "2026-12-03",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1384395",
+    "title": "<span data-teams=\"true\">COVID-19 Vaccine Effectiveness and Associated Clinical Outcomes Among People Living with HIV in Zimbabwe: A Sub-Analysis of a Test-Negative Case-Control Study",
+    "authors": "Makadzange AT, Gundidza PT, Konono KCC et al.",
+    "journal": "Preprints.org",
+    "published_date": "2026-12-03",
+    "url": "https://europepmc.org/article/PPR/PPR1384395",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background: </h4> /Objectives: Effectiveness data for inactivated COVID-19 vaccines among people living with HIV (PLWH) in Africa are scarce. We estimated vaccine effectiveness (VE) against symptomatic, PCR-confirmed SARS-CoV-2 infection among PLWH in Zimbabwe and described clinical outcomes by HIV status. <h4>Methods:</h4> In this sub-analysis of a test-negative case-control study at 22 facilities in six Zimbabwean provinces (November 2022-October 2023, Omicron period), symptomatic adults meeting the WHO COVID-19 case definition underwent SARS-CoV-2 PCR testing. Cases were age-matched to ",
+    "date": "2026-12-03",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_54bc9b1adf13a4c5",
     "title": "Where to Get Flu, COVID-19 and RSV Vaccines in Grey-Bruce Before the Holidays - The Owen Sound Current",
     "authors": "The Owen Sound Current",
@@ -72,6 +125,57 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43125559",
+    "title": "Background incidence rates of health outcomes for Lyme disease vaccine safety monitoring in hospitalized and outpatient German populations",
+    "authors": "Sy KT, Dreyfus J, Munnangi S et al.",
+    "journal": "",
+    "published_date": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125559/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43125559",
+    "summary": "Lyme disease is a vector-borne illness endemic across Germany. Background incidence rates (IRs) of health outcomes in Germany provide critical context to post-marketing pharmacovigilance efforts. This real-world study estimated IRs for 64 outcomes using IQVIA's Disease Analyzer (DA), representing outpatient physician data, and Statutory Health Insurance (SHI), comprising inpatient claims among SHI members. This study was conducted during pre-coronavirus disease (COVID) (January 2017-December 2019) and COVID (January 2020-December 2020 (SHI)/January 2022 (DA)) eras. Individuals aged ≥ 2 years w",
+    "date": "2026-12-02",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1383035",
+    "title": "Mucosal Vaccine Adjuvants for Respiratory Viral Infections: Immunological Mechanisms, Novel Delivery Platforms, and Translational Challenges",
+    "authors": "Georgakopoulou VE, Trakas N, Pitiriga VC",
+    "journal": "Preprints.org",
+    "published_date": "2026-12-02",
+    "url": "https://europepmc.org/article/PPR/PPR1383035",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Respiratory viral infections caused by influenza viruses, respiratory syncytial virus (RSV), and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continue to impose a substantial global burden. Although systemic vaccines protect against severe disease, their ability to establish durable immunity at respiratory entry sites is often limited. Mucosal vaccination offers an opportunity to induce secretory immunoglobulin A (sIgA), tissue-resident memory lymphocytes, and rapid local antiviral responses; however, mucociliary clearance, immunoregulatory barriers, and heterogeneous antigen d",
+    "date": "2026-12-02",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -260,6 +364,344 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43137047",
+    "title": "Preventive strategies for COVID-19 in patients living with chronic kidney disease: an Italian expert opinion",
+    "authors": "Gesualdo L, Castellano G, Veroux M et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137047/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43137047",
+    "summary": "Chronic kidney disease (CKD) is associated with systemic and immune frailty leading to increased susceptibility to infections, often resulting in prolonged hospitalizations, and unfavorable outcomes. During the COVID-19 pandemic, patients with CKD experienced worse clinical outcomes than the general population, highlighting the need for tailored preventive strategies. A panel of 19 Italian nephrologists and infectious disease specialists identified 10 clinical questions on CKD management during the current COVID-19 endemic era, addressing frailty assessment, infection prevention, vaccination, ",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829023",
+    "title": "P-1137. Influenza and COVID-19 Vaccine Coverage Rates among Adults With and Without High-Risk Comorbidities",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829023/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829023",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829895",
+    "title": "P-2101. Systematic Review of COVID-19 Vaccination Adverse Events, Efficacy, and Immunogenicity among U.S. Military Health System Beneficiaries",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829895/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829895",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829752",
+    "title": "P-2120. Cardiac Troponin at Admission Identifies Three-Year Mortality after COVID-19 Hospitalization across Pandemic Eras",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829752/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829752",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829874",
+    "title": "P-2136. Real-world Effectiveness of Nirmatrelvir-Ritonavir in Reducing Severe COVID-19 Outcomes by Age Groups in Canada",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829874/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829874",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829729",
+    "title": "P-2116. Real-World Co-administration Patterns of mRNA-1283 COVID-19 Vaccine with Influenza and Other Vaccines in the United States",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829729/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829729",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829763",
+    "title": "P-2121. Post-discharge functional outcomes and 1-year mortality in older adults hospitalized with COVID-19: a linked medical, long-term care, and vaccination claims analysis from the LIFE Study",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829763/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829763",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829845",
+    "title": "P-2117. A Mixed Methods Analysis of Vaccinated Older Adults’ Perceptions and Attitudes Towards COVID-19 Vaccination during Pandemic and Endemic Periods",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829845/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829845",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829745",
+    "title": "P-2139. Prevalence, Recovery, and Risk Factors of COVID-19–Associated Loss of Taste: A Nationally Representative Analysis of the 2024 National Health Interview Survey",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829745/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829745",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13827347",
+    "title": "OA-2355.4. Prevalence of Underlying Medical Conditions Associated with Increased Risk for Severe COVID-19 among Children Under 5 Years of Age in the United States",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13827347/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13827347",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13827789",
+    "title": "OA-2234.5. Effectiveness of 2025-2026 mRNA-1283 and BNT162b2 COVID-19 vaccines against COVID-19–related hospitalizations and medically attended COVID-19 among adults aged ≥ 65 years in the United States",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13827789/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13827789",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13829627",
+    "title": "P-1658. Evolution of Humoral Coronavirus Immunity in Families with Children during a Dynamic Phase of the SARS-CoV-2 Pandemic",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829627/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829627",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13828223",
+    "title": "P-1166. Older Adults' Attitudes Towards the Influenza, COVID-19, and Respiratory Syncytial Virus Vaccines",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13828223/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13828223",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43107906",
     "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
     "authors": "Detoc M, Idrees M, Verrier F et al.",
@@ -282,6 +724,31 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1381687",
+    "title": "Implementation of the Bristol Community Approach to improve vaccine confidence – A realist evaluation",
+    "authors": "Pardoe MN, Silvonen T, Pithara-McKeown C et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-11-29",
+    "url": "https://europepmc.org/article/PPR/PPR1381687",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background</h4>  Measles, Mumps and Rubella (MMR) vaccination rates are lower than required to provide community protection both in England and in the study location Bristol, North Somerset and South Gloucestershire (BNSSG). To tackle this, the BNSSG Integrated Care System (ICS), in partnership with local community organisations, applied an asset-based approach to vaccination. This led to the development of the Bristol Community Approach (BCA), which builds on learning from the delivery of the COVID-19 Mass Vaccination Campaign in Southwest England. <h4>Methods</h4>  This realist evaluatio",
+    "date": "2026-11-29",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -775,6 +1242,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43115873",
+    "title": "Infectious disease dynamics prediction and parameter identification by integrating graph neural networks and physics-informed neural networks",
+    "authors": "Yang S, Wang Y, Du R et al.",
+    "journal": "",
+    "published_date": "2026-11-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115873/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43115873",
+    "summary": "The global spread of epidemics such as coronavirus disease 2019 (COVID-19) has highlighted the importance of high-accuracy forecasting and interpretable modeling. Traditional mechanistic models often suffer from limited predictive performance under complex real-world conditions, whereas purely data-driven methods generally lack epidemiological interpretability. Existing approaches, however, largely neglect the spatial dependencies of infectious disease transmission across regions. Therefore, achieving both accurate prediction and interpretable estimation of epidemiological parameters remains a",
+    "date": "2026-11-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_94529a5f99aee493",
     "title": "National flu and COVID-19 surveillance report, week 47 report: data to week 46 (data up to 15 November 2026)",
     "authors": "UKHSA",
@@ -1039,6 +1532,32 @@
     "source_type": "journal_article",
     "pmid": "43013717",
     "summary": "The Omicron BA.5 subvariant exhibited pronounced immune evasion and was associated with widespread breakthrough infections. Unlike settings where mRNA vaccines predominated, China mainly used inactivated vaccines, with the adenovirus type 5-vectored vaccine Ad5-nCoV also administered at scale. Real-world evidence on post-infection viral clearance associated with these platforms remains limited. This multicenter retrospective cohort study enrolled 16,533 mild or asymptomatic Omicron BA.5 cases from two Fangcang shelter hospitals in Guangzhou, China, from Novernber 5 to December 8, 2022. The pri",
+    "date": "2026-11-11",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43063626",
+    "title": "Next-generation mucosal vaccines for respiratory viruses: Immunological rationale, technological advances, and clinical perspectives",
+    "authors": "Soonmin H, Baig MR, Khamidov O et al.",
+    "journal": "",
+    "published_date": "2026-11-11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43063626/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43063626",
+    "summary": "Respiratory viruses, including SARS-CoV-2, influenza, and respiratory syncytial virus (RSV), continue to impose a substantial global health burden. While currently licensed injectable vaccines effectively prevent severe disease, they are limited in inducing robust mucosal immunity at the primary sites of viral entry. Secretory immunoglobulin A (sIgA) and tissue-resident memory T cells (Trm) play critical roles in early viral neutralization, rapid local immune responses, and reduction of viral transmission immune components that are often suboptimally induced by systemic vaccination. Next-gener",
     "date": "2026-11-11",
     "policy_area": [
       "strain_selection"
