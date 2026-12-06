@@ -26,6 +26,113 @@
     "pharma": false
   },
   {
+    "id": "news_51e3ba55e44c3cab",
+    "title": "Vaccine Integrity Project and AMA Begin Ongoing Review of 2027–28 Flu, COVID-19, and RSV Vaccines - Medical Daily",
+    "authors": "Medical Daily",
+    "journal": "Medical Daily",
+    "published_date": "2026-12-06",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXlTelpDVGh3aDI4bWJiM29NeTRaR2FXT2J3WldTcGxabmhxTzBrMEdrbnlYbUNCVjRWa3NZX0ZHdVViN3BtU1RvRF91LUw3MmpVSnIwTFdyTnVzb01reEN0d0t1RDdYU1ZhSE5neXZWaXpyXzA1OWI5WmNKcnFnbWdDQUlleXhwZlBSMVFBbmJxLS1qTzFUbjZ4VEE2YTZjYnhV?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Vaccine Integrity Project and AMA Begin Ongoing Review of 2027–28 Flu, COVID-19, and RSV Vaccines &nbsp;&nbsp; Medical Daily",
+    "date": "2026-12-06",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43143561",
+    "title": "Barriers to receiving and recommending influenza vaccinations: a nationwide survey of older adults (60-80 years) and general practitioners in Germany. ",
+    "authors": "Kotz J, Moecker R, Poshtiban A et al.",
+    "journal": "",
+    "published_date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143561/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43143561",
+    "summary": "Influenza vaccination rates among groups with a vaccination recommendation in Germany remain far below the WHO target of 75%. Increasing uptake among older adults, who face higher risk of severe influenza courses, could reduce the annual burden of seasonal influenza. We conducted a quota-based nationwide survey in Germany in May 2024 assessing psychological, societal, and contextual factors related to influenza vaccination among older adults (N = 809) and recommendation behavior among general practitioners (GPs) (N = 250) following the COVID-19 pandemic. Data were analyzed using descriptive, c",
+    "date": "2026-12-05",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43143000",
+    "title": "Lessons learned on maternal immunization practices in fifteen countries, 2025. ",
+    "authors": "Jacques-Carroll LA, Cooley KM, Bino S et al.",
+    "journal": "",
+    "published_date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143000/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43143000",
+    "summary": "Immunization during pregnancy is vital for protecting mothers and infants. Despite recommendations for vaccines such as influenza, COVID-19, and tetanus for pregnant women, global maternal vaccination coverage remains low, and many countries lack adequate tracking systems. This evaluation assessed experiences, successes, and challenges of maternal immunization programs in mainly middle-income countries (MICs). The survey was shared with 28 countries participating in the Partnership for International Vaccine Initiatives in June 2025, with 15 countries responding. While the evaluation found high",
+    "date": "2026-12-05",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43142998",
+    "title": "A simulation study to assess the performance of three designs in vaccine safety studies. ",
+    "authors": "Xu S, Sy LS, Huang X et al.",
+    "journal": "",
+    "published_date": "2026-12-04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142998/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43142998",
+    "summary": "Several epidemiologic designs, including the self-controlled case series (SCCS), self-controlled risk interval (SCRI), and the concurrent comparator analysis (CCA), are used for post-marketing vaccine safety surveillance but differ in their handling of confounding, seasonality, and event-dependent vaccination. We compared the performance of SCCS, SCRI, and CCA approaches for seasonal vaccine safety assessment using simulated data based on a large integrated healthcare population. We conducted a simulation study using real-world demographic and COVID-19 vaccination data from adults aged ≥18 yea",
+    "date": "2026-12-04",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_263cc63d9a5d64b5",
     "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
     "authors": "UKHSA",
@@ -702,6 +809,142 @@
     "pharma": false
   },
   {
+    "id": "pubmed_PMC13829637",
+    "title": "P-2112. A Phase 3 Study to Investigate the Safety, Tolerability, and Immunogenicity of BNT162b2 RNA-based Variant-adapted Vaccine Candidate (LP.8.1) against SARS-CoV-2 in Participants 12 through 64 Years of Age Considered at Higher Risk of Severe COVID-19 and Participants ≥ 65 Years of Age",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13829637/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13829637",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13828004",
+    "title": "LB-2401.4. Safety and Immunogenicity of LP.8.1-Adapted BNT162b2 COVID-19 Vaccine in Children 5–11 Years of Age",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13828004/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13828004",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43119438",
+    "title": "Immunomodulator medication use in autoimmune and/or inflammatory rheumatic diseases (AIRD) and the risk of hospitalization, dialysis, and death after breakthrough COVID-19 infection",
+    "authors": "Singh JA, Anzalone AJ, Singh N et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119438/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43119438",
+    "summary": "<h4>Objective</h4>To assess whether medication for treating autoimmune and/or inflammatory rheumatic diseases (AIRD) increases the risk of breakthrough SARS-CoV-2 infection (BTI)-associated complications after vaccination.<h4>Methods</h4>We compared the risk of BTI-associated complications ≥14 days after COVID-19 vaccination among patients with an AIRD, with and without documented AIRD medication, versus those without an AIRD and immunosuppressive condition (non-AIRD-non-ISC) using the US National COVID Cohort Collaborative observational data. We used multivariable logistic regression to asses",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43115988",
+    "title": "Analysis of the Decline in Mandatory Immunisation Coverage in Montenegro, 2003-2022",
+    "authors": "Galić I, Milić M, Filimonović J et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115988/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43115988",
+    "summary": "<h4>Introduction</h4>Although immunisation is undeniably important, its success has created a false sense of security, leading to increased postponement or refusal of vaccination despite differing attitudes in the population. This study aimed to analyse the decline in mandatory immunisation coverage in Montenegro and the COVID-19 pandemic's impact on vaccination coverage.<h4>Methods</h4>Immunisation coverage data from 2003-2022 were obtained from the centralised database of the Institute for Public Health of Montenegro. Trends were analysed using linear regression and joinpoint regression mode",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43121617",
+    "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
+    "authors": "Akter MA, Podder MK, Biswas MS et al.",
+    "journal": "",
+    "published_date": "2026-11-30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121617/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43121617",
+    "summary": "<h4>Background and aims</h4>People with type 2 diabetes mellitus (T2DM) may be more vulnerable to adverse clinical outcomes during COVID-19, largely because metabolic disruptions, ongoing systemic inflammation, preexisting kidney issues, and the sudden shock of infection kind of pile up and can quickly shift the clinical picture in an ugly direction. Metformin is already used a lot for glucose lowering, but it's also been looked at for other angles like anti-inflammatory and metabolic effects, changes in endothelial behavior, plus renal protection, or at least renal-linked signaling. Still, a ",
+    "date": "2026-11-30",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43107906",
     "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
     "authors": "Detoc M, Idrees M, Verrier F et al.",
@@ -929,6 +1172,32 @@
     "species": "human",
     "channel": "nitag",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43135693",
+    "title": "Sarbecovirus receptor-binding domain heteromultimers elicit both cellular and broad antibody responses in mice",
+    "authors": "Xu S, Qu J, Fan J et al.",
+    "journal": "",
+    "published_date": "2026-11-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135693/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43135693",
+    "summary": "The emergence of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants/subvariants and the ongoing risk of zoonotic coronavirus spillover underscore the urgent need for broad-spectrum vaccines against sarbecoviruses. Antigen multimerization represents a promising method for eliciting broad immune responses. In our previous study, the structure-guided tandem SARS-CoV-2 spike (S) receptor-binding domain (RBD) dimer and trimer designs have been shown to induce robust and protective immunity against COVID-19. Here, we extend this strategy to design diverse valencies of multimeric s",
+    "date": "2026-11-23",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1897,6 +2166,32 @@
     ],
     "policy_area_labels": [
       "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43129223",
+    "title": "mRNA-1273.251 and mRNA-1283.251 vaccines expressing SARS-CoV-2 variant LP.8.1 antigens broadly neutralize JN.1-lineage viruses",
+    "authors": "Nasir A, Lee DW, Wang Z et al.",
+    "journal": "",
+    "published_date": "2026-11-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129223/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43129223",
+    "summary": "The evolution of the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) Omicron JN.1 lineage has led to the emergence of antigenically distinct subvariants, including KP.2, KP.3, XEC, and LP.8.1. LP.8.1 was designated a variant under monitoring by the WHO in January 2025 and became the dominant strain in the Americas and Europe by mid-2025. Informed by growth modeling and antigenic analysis, we selected LP.8.1 as a candidate strain for the 2025-2026 vaccine season. Here, we describe the development of updated LP.8.1-matched mRNA vaccine compositions encoding the full-length spike pro",
+    "date": "2026-11-06",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -4156,6 +4451,31 @@
     "source_type": "news",
     "summary": "2026–27 Flu, COVID-19 and RSV Vaccine Recommendations &nbsp;&nbsp; Johns Hopkins Medicine",
     "date": "2026-09-25",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_dc217cd22d8e88d4",
+    "title": "USCIS Eliminates COVID-19 Vaccine Documentation Requirement - Legal 500",
+    "authors": "Legal 500",
+    "journal": "Legal 500",
+    "published_date": "2026-09-24",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTG9IdG8zQkt1Zzh6S0gxV0tWT1F4VlJzRC1UX0Y5X2xud0M4ZlBmRF9yYUtxQ2pSTUlIajNDSlhCcFItOGhLUXhaNE1INk11ZU5Yb29EYTdiWm9kLWtsSzlIYlQzNTROWEpRMHV4UFF0V1hkVFo2Wnpld2RfTGlfVkRFejBGUXdfN0xQckF4OVktMjY2eGxUU3dsVVZCRU9jZUVKdDBLQndaWnhfVzRONl9FQ0FwakhqU1FYSzRtUjY?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "USCIS Eliminates COVID-19 Vaccine Documentation Requirement &nbsp;&nbsp; Legal 500",
+    "date": "2026-09-24",
     "policy_area": [
       "general_covid"
     ],
