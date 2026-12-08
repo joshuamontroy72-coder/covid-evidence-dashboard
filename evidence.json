@@ -26,6 +26,84 @@
     "pharma": false
   },
   {
+    "id": "rss_5391c06762cbc30e",
+    "title": "Combined COVID-19 and flu tests: use in ARI outbreaks in adult social care homes",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-07",
+    "url": "https://www.gov.uk/government/publications/combined-covid-19-and-flu-tests-use-in-ari-outbreaks-in-adult-social-care-homes",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "SARS-CoV-2 and influenza A+B antigen combo rapid tests for COVID-19 and 2 types of flu (A and B) during an outbreak of acute respiratory infection (ARI)",
+    "date": "2026-12-07",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43145073",
+    "title": "Vaccines against respiratory viruses: current status, challenges and future prospects",
+    "authors": "Lv Y, Wang FF, Zhang Y et al.",
+    "journal": "",
+    "published_date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145073/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43145073",
+    "summary": "Respiratory viruses, including coronaviruses, influenza viruses, and pneumoviruses, remain a major global health threat, driving seasonal epidemics and sporadic pandemics with substantial morbidity and mortality. Vaccines have markedly reduced severe disease and public health burden, and the rapid deployment of COVID-19 vaccines demonstrated the capacity of modern platforms to accelerate responses to emerging pathogens. Current vaccines, however, still face persistent challenges, including antigenic evolution driving immune escape, limited durability of protection, and the unpredictable emerge",
+    "date": "2026-12-07",
+    "policy_area": [
+      "booster_frequency",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "rss_4481e7d7e5b04715",
+    "title": "National flu and COVID-19 surveillance report, week 1 report: data to week 53 (data up to 3 January 2027)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-07",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-1-report-data-to-week-53-data-up-to-3-january-2027",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-07",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_51e3ba55e44c3cab",
     "title": "Vaccine Integrity Project and AMA Begin Ongoing Review of 2027–28 Flu, COVID-19, and RSV Vaccines - Medical Daily",
     "authors": "Medical Daily",
@@ -52,7 +130,7 @@
   },
   {
     "id": "pubmed_43143561",
-    "title": "Barriers to receiving and recommending influenza vaccinations: a nationwide survey of older adults (60-80 years) and general practitioners in Germany. ",
+    "title": "Barriers to receiving and recommending influenza vaccinations: a nationwide survey of older adults (60-80 years) and general practitioners in Germany",
     "authors": "Kotz J, Moecker R, Poshtiban A et al.",
     "journal": "",
     "published_date": "2026-12-05",
@@ -60,7 +138,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43143561",
-    "summary": "Influenza vaccination rates among groups with a vaccination recommendation in Germany remain far below the WHO target of 75%. Increasing uptake among older adults, who face higher risk of severe influenza courses, could reduce the annual burden of seasonal influenza. We conducted a quota-based nationwide survey in Germany in May 2024 assessing psychological, societal, and contextual factors related to influenza vaccination among older adults (N = 809) and recommendation behavior among general practitioners (GPs) (N = 250) following the COVID-19 pandemic. Data were analyzed using descriptive, c",
+    "summary": "<h4>Background</h4>Influenza vaccination rates among groups with a vaccination recommendation in Germany remain far below the WHO target of 75%. Increasing uptake among older adults, who face higher risk of severe influenza courses, could reduce the annual burden of seasonal influenza.<h4>Methods</h4>We conducted a quota-based nationwide survey in Germany in May 2024 assessing psychological, societal, and contextual factors related to influenza vaccination among older adults (N = 809) and recommendation behavior among general practitioners (GPs) (N = 250) following the COVID-19 pandemic. Data ",
     "date": "2026-12-05",
     "policy_area": [
       "booster_frequency",
@@ -80,7 +158,7 @@
   },
   {
     "id": "pubmed_43143000",
-    "title": "Lessons learned on maternal immunization practices in fifteen countries, 2025. ",
+    "title": "Lessons learned on maternal immunization practices in fifteen countries, 2025",
     "authors": "Jacques-Carroll LA, Cooley KM, Bino S et al.",
     "journal": "",
     "published_date": "2026-12-05",
@@ -105,8 +183,35 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1386142",
+    "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
+    "authors": "Yang Y, Head JR, Park SK et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-12-05",
+    "url": "https://europepmc.org/article/PPR/PPR1386142",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background: </h4> Estimating COVID-19 vaccine effectiveness (VE) against mild and moderate infection after repeated vaccination and prior SARS-CoV-2 infections during Omicron waves is challenging, given heterogeneous immune histories and time-varying confounding. <h4>Methods:</h4> We analyzed data from a prospective household cohort in Michigan with active surveillance for symptomatic SARS-CoV-2 infection. Participants were followed for 180 and 300 days after vaccine rollout from 2022-23 through 2025-26. We estimated overall and annual VE using Cox regression, weighted marginal structural ",
+    "date": "2026-12-05",
+    "policy_area": [
+      "booster_frequency",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43142998",
-    "title": "A simulation study to assess the performance of three designs in vaccine safety studies. ",
+    "title": "A simulation study to assess the performance of three designs in vaccine safety studies",
     "authors": "Xu S, Sy LS, Huang X et al.",
     "journal": "",
     "published_date": "2026-12-04",
@@ -114,15 +219,13 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43142998",
-    "summary": "Several epidemiologic designs, including the self-controlled case series (SCCS), self-controlled risk interval (SCRI), and the concurrent comparator analysis (CCA), are used for post-marketing vaccine safety surveillance but differ in their handling of confounding, seasonality, and event-dependent vaccination. We compared the performance of SCCS, SCRI, and CCA approaches for seasonal vaccine safety assessment using simulated data based on a large integrated healthcare population. We conducted a simulation study using real-world demographic and COVID-19 vaccination data from adults aged ≥18 yea",
+    "summary": "<h4>Background</h4>Several epidemiologic designs, including the self-controlled case series (SCCS), self-controlled risk interval (SCRI), and the concurrent comparator analysis (CCA), are used for post-marketing vaccine safety surveillance but differ in their handling of confounding, seasonality, and event-dependent vaccination. We compared the performance of SCCS, SCRI, and CCA approaches for seasonal vaccine safety assessment using simulated data based on a large integrated healthcare population.<h4>Methods</h4>We conducted a simulation study using real-world demographic and COVID-19 vaccina",
     "date": "2026-12-04",
     "policy_area": [
-      "booster_frequency",
-      "population_targeting"
+      "booster_frequency"
     ],
     "policy_area_labels": [
-      "Booster frequency & intervals",
-      "Population targeting"
+      "Booster frequency & intervals"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -2198,31 +2301,6 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_5391c06762cbc30e",
-    "title": "Combined COVID-19 and flu tests: use in ARI outbreaks in adult social care homes",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-11-05",
-    "url": "https://www.gov.uk/government/publications/combined-covid-19-and-flu-tests-use-in-ari-outbreaks-in-adult-social-care-homes",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "SARS-CoV-2 and influenza A+B antigen combo rapid tests for COVID-19 and 2 types of flu (A and B) during an outbreak of acute respiratory infection (ARI)",
-    "date": "2026-11-05",
-    "policy_area": [
-      "population_targeting"
-    ],
-    "policy_area_labels": [
-      "Population targeting"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -7097,6 +7175,36 @@
     "pharma": false
   },
   {
+    "id": "ct_NCT07400848",
+    "title": "Clinical Laboratory Evaluation, Assessment of Symptoms and Recovery in Patients With Post-COVID-19-Vaccination Syndrome",
+    "authors": "University of Bern",
+    "journal": "ClinicalTrials.gov",
+    "published_date": "2026-03-22",
+    "url": "https://clinicaltrials.gov/study/NCT07400848",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "Some people report persistent health problems after receiving the COVID-19 vaccine. These symptoms persist well beyond typical short-term vaccine side effects and are not attributable to any other known medical conditions. This condition is known as Post-Acute COVID-19 Vaccination Syndrome (PACVS). Symptoms can persist for months and affect several organ systems, causing issues such as fatigue, heart-related problems, neurological difficulties, and decreases in both physical ability and mental performance. PACVS shows similarities to Post-Acute COVID-19 syndrome (PACS) and myalgic encephalomye",
+    "extra": {
+      "nct_id": "NCT07400848",
+      "status": "COMPLETED",
+      "phase": ""
+    },
+    "date": "2026-03-22",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "ct_NCT07464314",
     "title": "A Study on the Safety and Immune Response of Investigational mRNA Seasonal Flu/COVID-19 Combination Vaccine in Adults",
     "authors": "GlaxoSmithKline",
@@ -8918,6 +9026,31 @@
     "species": "human",
     "channel": "trials",
     "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_7a1213f10dc3aa91",
+    "title": "Updated COVID-19 vaccine from Moderna authorized by Health Canada - CBC",
+    "authors": "CBC",
+    "journal": "CBC",
+    "published_date": "2024-09-17",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFV2N0J3MFZMZGgyNzFWczdEbXNTSDU1QnpRNDF5NGh5QS1rNHZZMDNFWmhnMm9MVlo3bU5OWkgxWGc3QzA3WXRiaF9mWk44VC1acVRhdlRacEhyWUhEeE4tWHlWXzQwWXI4cTk1YWx0cXM4VnFjRldycWxaQnhmRnhKRnBzcjlR?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Updated COVID-19 vaccine from Moderna authorized by Health Canada &nbsp;&nbsp; CBC",
+    "date": "2024-09-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
