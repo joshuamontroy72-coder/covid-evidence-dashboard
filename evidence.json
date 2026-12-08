@@ -26,6 +26,31 @@
     "pharma": false
   },
   {
+    "id": "news_2f217ff202443ad4",
+    "title": "ACP Backs Flu, COVID-19, and RSV Vaccines for Adults - Healthline",
+    "authors": "Healthline",
+    "journal": "Healthline",
+    "published_date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SGdrd0JYV0FjNF80RlZRTmFQVzJjNHMxUmN4MHZGNGZqcnpyUXZSZXkxOTNFYUJVODJzcVlpVXZhdVZzd3lNRXdGTHlhZXBpZlZib1FabXpYMVVIMksxbFh0dU9NbmFENG1nek1ZaDhhT2I0bUdTX0NCeF8?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "ACP Backs Flu, COVID-19, and RSV Vaccines for Adults &nbsp;&nbsp; Healthline",
+    "date": "2026-12-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_5391c06762cbc30e",
     "title": "Combined COVID-19 and flu tests: use in ARI outbreaks in adult social care homes",
     "authors": "UKHSA",
@@ -3392,6 +3417,31 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1343861",
+    "title": "Municipality-level ecological analysis of COVID-19 mortality and infections in Austria, 2020 to 2023",
+    "authors": "Riedmann U, Stevenson A, Dibben C et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-10-16",
+    "url": "https://europepmc.org/article/PPR/PPR1343861",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background</h4>  Previous studies indicated that regional fluctuations in COVID-19 impact were associated with socioeconomic, demographic and environmental factors early in the pandemic. It is unclear whether factors associated with regional COVID-19 mortality and SARS-CoV-2 infections changed over the course of the pandemic. <h4>Methods</h4>  We evaluated the association of ecological factors with municipality-specific COVID-19 mortality in the national population of Austria between January 2020 and June 2023. Analyses were conducted separately per calendar year and pooled across years vi",
+    "date": "2026-10-16",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -9877,6 +9927,36 @@
       "phase": "NA"
     },
     "date": "2023-07-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT05571735",
+    "title": "Immunogenicity of COVID-19 Vaccines in Tuberculosis Patients",
+    "authors": "University of Oxford",
+    "journal": "ClinicalTrials.gov",
+    "published_date": "2023-06-18",
+    "url": "https://clinicaltrials.gov/study/NCT05571735",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "This study is a non-randomized observation and comparison of immune response between bacteriologically confirmed TB patients under treatment cohort who received COVID-19 vaccine (n=54) vs healthy individuals (n=54).\n\nEach participant will receive single or double doses of one of COVID-19 vaccines (Pfizer-BioNTech COVID-19 vaccine, AstraZeneca vaccine or Janssen Ad26.COV2.S COVID-19 vaccine) in the deltoid muscle of the non-dominant arm. Study Duration approximately 1 year. The main focus of this study is to compare the humoral and cellular immunological responses of the COVID-19 vaccines betwe",
+    "extra": {
+      "nct_id": "NCT05571735",
+      "status": "RECRUITING",
+      "phase": ""
+    },
+    "date": "2023-06-18",
     "policy_area": [
       "general_covid"
     ],

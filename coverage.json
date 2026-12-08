@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T01:15:24.104425+00:00",
-  "total": 448,
+  "updated_at": "2026-12-08T23:07:39.260069+00:00",
+  "total": 451,
   "channels": [
     {
       "id": "journals",
@@ -12,13 +12,13 @@
       "id": "preprints",
       "label": "Preprints (medRxiv / bioRxiv)",
       "icon": "📋",
-      "count": 85
+      "count": 86
     },
     {
       "id": "trials",
       "label": "ClinicalTrials.gov",
       "icon": "🔬",
-      "count": 97
+      "count": 98
     },
     {
       "id": "who_sage",
@@ -42,7 +42,7 @@
       "id": "news",
       "label": "News",
       "icon": "📰",
-      "count": 108
+      "count": 109
     },
     {
       "id": "press",
@@ -70,51 +70,51 @@
     {
       "id": "general_covid",
       "label": "General COVID-19 vaccines",
-      "count": 216
+      "count": 219
     }
   ],
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
-      "fetched": 123,
-      "kept": 46,
+      "fetched": 143,
+      "kept": 55,
       "error": null,
-      "fetched_at": "2026-12-08T01:14:26.209060+00:00"
+      "fetched_at": "2026-12-08T23:04:53.557424+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
       "fetched": 80,
-      "kept": 56,
+      "kept": 55,
       "error": null,
-      "fetched_at": "2026-12-08T01:14:45.536865+00:00"
+      "fetched_at": "2026-12-08T23:05:02.317403+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 70,
       "error": null,
-      "fetched_at": "2026-12-08T01:14:45.821355+00:00"
+      "fetched_at": "2026-12-08T23:05:02.464842+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-08T01:14:46.436070+00:00"
+      "fetched_at": "2026-12-08T23:07:03.456131+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
       "fetched": 50,
-      "kept": 11,
+      "kept": 9,
       "error": null,
-      "fetched_at": "2026-12-08T01:15:20.078217+00:00"
+      "fetched_at": "2026-12-08T23:07:35.037307+00:00"
     },
     {
       "source": "Google News",
-      "fetched": 84,
-      "kept": 38,
+      "fetched": 83,
+      "kept": 35,
       "error": null,
-      "fetched_at": "2026-12-08T01:15:23.293907+00:00"
+      "fetched_at": "2026-12-08T23:07:39.206945+00:00"
     }
   ]
 }
