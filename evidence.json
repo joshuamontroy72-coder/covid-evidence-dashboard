@@ -26,15 +26,40 @@
     "pharma": false
   },
   {
+    "id": "rss_7b5689d8f4077cda",
+    "title": "National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-09",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-50-report-data-to-week-49-data-up-to-6-december-2026",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-09",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_2f217ff202443ad4",
-    "title": "ACP Backs Flu, COVID-19, and RSV Vaccines for Adults - Healthline",
+    "title": "American College of Physicians Backs Flu, COVID-19, and RSV Vaccine Recommendations - Healthline",
     "authors": "Healthline",
     "journal": "Healthline",
     "published_date": "2026-12-08",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SGdrd0JYV0FjNF80RlZRTmFQVzJjNHMxUmN4MHZGNGZqcnpyUXZSZXkxOTNFYUJVODJzcVlpVXZhdVZzd3lNRXdGTHlhZXBpZlZib1FabXpYMVVIMksxbFh0dU9NbmFENG1nek1ZaDhhT2I0bUdTX0NCeF8?oc=5",
     "source": "Google News",
     "source_type": "news",
-    "summary": "ACP Backs Flu, COVID-19, and RSV Vaccines for Adults &nbsp;&nbsp; Healthline",
+    "summary": "American College of Physicians Backs Flu, COVID-19, and RSV Vaccine Recommendations &nbsp;&nbsp; Healthline",
     "date": "2026-12-08",
     "policy_area": [
       "general_covid"
@@ -47,6 +72,57 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43154936",
+    "title": "Pediatric COVID-19 vaccination in 2026-2027: Protecting those who need it. A consensus document from the AEV and the CAV-AEP",
+    "authors": "Iturralde Orive I, Alvarez Aldean J, Alvarez García FJ et al.",
+    "journal": "",
+    "published_date": "2026-12-08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154936/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43154936",
+    "summary": "Between 2021 and 2023, COVID-19 vaccination in Spanish children and adolescents moved from a general campaign to a recommendation restricted to those with risk conditions. Although the population-level severity of the infection has declined, the risk of severe disease, hospitalization and decompensation of underlying conditions persists in children with immunosuppression, severe chronic disease or other clinical vulnerabilities. This consensus document from the Spanish Association of Vaccinology (AEV) and the Advisory Committee on Vaccines and Immunizations of the Spanish Association of Pediat",
+    "date": "2026-12-08",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1387665",
+    "title": "Exploring immunisation perspectives shared post-illness by Sunshine Coast residents who had decided not to vaccinate or missed vaccination opportunities",
+    "authors": "Lottkowitz K, Lawler S, Dyda A et al.",
+    "journal": "Research Square",
+    "published_date": "2026-12-08",
+    "url": "https://europepmc.org/article/PPR/PPR1387665",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<title>Abstract</title>  <p>Background  Vaccination rates have declined globally following the COVID-19 pandemic, with the Sunshine Coast in Queensland continuing to report coverage below state and national averages. To date, no qualitative research has explored local vaccination barriers and enablers post pandemic, and limited evidence examines the perspectives of individuals who contracted a vaccine-preventable disease while unvaccinated. Methods  This study was conducted between September 2024 and February 2025 using in-depth interviews to explore vaccine decision making. Participants were ",
+    "date": "2026-12-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -125,6 +201,111 @@
     "species": "human",
     "channel": "nitag",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43154526",
+    "title": "Immune Reconstitution After Allogeneic SARS-CoV-2-Specific T Cell Therapy in a Patient With Primary Myelofibrosis and Persistent COVID-19 Pneumonia: A Case Report",
+    "authors": "Lee R, Im KI, Kim N et al.",
+    "journal": "",
+    "published_date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154526/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43154526",
+    "summary": "Persistent severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection has no established treatment in patients with impaired cellular immunity. A 71-year-old man with primary myelofibrosis developed coronavirus disease 2019 pneumonia that persisted for 46 days despite nirmatrelvir-ritonavir and remdesivir. He received a single infusion of banked, allogeneic virus-specific T cells, matched at a single class I allele, human leukocyte antigen A*24:02, at 5 × 10⁶ cells/m². Viral RNA became undetectable by day 27, with radiologic resolution. Responses restricted by B*07:02 and DRB1*01:0",
+    "date": "2026-12-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43151776",
+    "title": "Sociodemographic, Epidemiological, and Behavioral Characteristics Associated With SARS-CoV-2 Infection Among Indigenous Populations in Mato Grosso Do Sul, Brazil: A Cross-Sectional Study",
+    "authors": "de Jesus da Silva JW, de Oliveira LA, Machado LOCL et al.",
+    "journal": "",
+    "published_date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151776/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43151776",
+    "summary": "<h4>Background and aims</h4>COVID-19 has claimed over 6 million lives worldwide, with Indigenous populations being disproportionately affected due to longstanding social inequities, limited access to healthcare, and challenging living conditions. This study aimed to characterize the sociodemographic, clinical, and epidemiological factors associated with laboratory-confirmed SARS-CoV-2 infection among Indigenous populations in Mato Grosso do Sul, Brazil.<h4>Methods</h4>A cross-sectional study was conducted, including Indigenous individuals who underwent SARS-CoV-2 testing at Basic Indigenous He",
+    "date": "2026-12-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43151540",
+    "title": "A Narrative Review of Pandemic Preparedness for Antimicrobial-Resistant Bacterial Infections: Lessons Learned and Future Directions",
+    "authors": "Mostafaviyan SH, Vaziri SS, Mirzavand B et al.",
+    "journal": "",
+    "published_date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151540/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43151540",
+    "summary": "<h4>Background and aims</h4>Antimicrobial resistance (AMR) has emerged as one of the most formidable global health challenges of the twenty‑first century, threatening to undo decades of medical progress and potentially ignite the next pandemic. This review synthesizes current evidence on the epidemiology, biology, and control of antibiotic‑resistant \"superbug\" bacteria such as multidrug-resistant (MDR), extensively drug-resistant (XDR), and pan drug-resistant (PDR) highlighting lessons learned from the Coronavirus disease 2019 (COVID‑19) era and delineating the multi‑layered preparedness requi",
+    "date": "2026-12-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1388163",
+    "title": "Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children",
+    "authors": "Uriu K, Kaku Y, Kawakubo S et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-12-07",
+    "url": "https://europepmc.org/article/PPR/PPR1388163",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Since the emergence of the SARS-CoV-2 Omicron variant in late 2021, Omicron has continuously evolved into a variety of sublineages. Following the emergence of JN.1 in 2023, several descendants, including LP.8.1, NB.1.8.1 and XFG, have emerged In addition to these JN.1-derived variants, BA.3.2, a descendant of Omicron BA.3, has attracted considerable attention because of its profound immune evasion ability. The continued evolution of SARS-CoV-2 underscores the importance of assessing vaccine-induced humoral immunity against newly emerging variants, including PQ.16.1.1. Variant-adapted vaccines ",
+    "date": "2026-12-07",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -210,13 +391,13 @@
   {
     "id": "preprint_PPR1386142",
     "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
-    "authors": "Yang Y, Head JR, Park SK et al.",
+    "authors": "Yang JY, Head JR, Park SK et al.",
     "journal": "medRxiv",
     "published_date": "2026-12-05",
     "url": "https://europepmc.org/article/PPR/PPR1386142",
     "source": "medRxiv / bioRxiv",
     "source_type": "preprint",
-    "summary": "<h4>Background: </h4> Estimating COVID-19 vaccine effectiveness (VE) against mild and moderate infection after repeated vaccination and prior SARS-CoV-2 infections during Omicron waves is challenging, given heterogeneous immune histories and time-varying confounding. <h4>Methods:</h4> We analyzed data from a prospective household cohort in Michigan with active surveillance for symptomatic SARS-CoV-2 infection. Participants were followed for 180 and 300 days after vaccine rollout from 2022-23 through 2025-26. We estimated overall and annual VE using Cox regression, weighted marginal structural ",
+    "summary": "<h4>Background</h4>  Estimating COVID-19 vaccine effectiveness (VE) against mild and moderate infection after repeated vaccination and prior SARS-CoV-2 infections during Omicron waves is challenging, given heterogeneous immune histories and time-varying confounding. <h4>Methods</h4>  We analyzed data from a prospective household cohort in Michigan with active surveillance for symptomatic SARS-CoV-2 infection. Participants were followed for 180 and 300 days after vaccine rollout from 2022–23 through 2025–26. We estimated overall and annual VE using Cox regression, weighted marginal structural m",
     "date": "2026-12-05",
     "policy_area": [
       "booster_frequency",
@@ -251,6 +432,32 @@
     ],
     "policy_area_labels": [
       "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43141253",
+    "title": "Explainable AI Modelling of Factors Associated With Reported COVID-19-Related Mortality Following Vaccination in Individuals With Cardiovascular Comorbidities: A Cross-Sectional Study",
+    "authors": "Kolajo T, Daramola O",
+    "journal": "",
+    "published_date": "2026-12-04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141253/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43141253",
+    "summary": "<h4>Background and aims</h4>The primary objective of this study was to deploy an Explainable AI framework to identify and quantify clinical and reporting factors associated with post-vaccination mortality reports among individuals with pre-existing cardiovascular risk factors and comorbidities. This research was necessitated by the widespread fatalities and severe illnesses observed in this vulnerable population during the COVID-19 pandemic. The study aimed to provide an explainable AI framework to evaluate determinants of COVID-19 mortality risk in vaccinated individuals with cardiovascular c",
+    "date": "2026-12-04",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -1045,6 +1252,58 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43152653",
+    "title": "SARS-CoV-2 Infection During a Period of XBB Lineage Predominance: Associations With Ancestral and BA.4/5 Bivalent COVID-19 mRNA Vaccine Among Outpatient Adults in the United States",
+    "authors": "Williams OL, Bontrager NAB, Saade EA et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152653/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43152653",
+    "summary": "<h4>Background</h4>In September 2022, bivalent COVID-19 mRNA vaccines containing BA.4/5 and ancestral SARS-CoV-2 spike proteins were recommended. By February 2023, SARS-CoV-2 XBB lineage variants were the predominant circulating viruses. We examined bivalent COVID-19 vaccine associations with laboratory-confirmed SARS-CoV-2 and XBB variant-associated illness.<h4>Methods</h4>Adult outpatients presenting with acute respiratory illness were enrolled at seven US study sites and systematically tested for SARS-CoV-2 infection by nucleic acid amplification test. SARS-CoV-2 variants were identified us",
+    "date": "2026-12-01",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43140589",
+    "title": "Global lessons learnt from the supply and logistics systems for COVID-19 vaccines: A rapid systematic review",
+    "authors": "Nabia S, Vilajeliu A, Vega V et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140589/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43140589",
+    "summary": "COVID-19 vaccines substantially reduced the risk of severe disease, hospitalization and death, and are estimated to have saved 2.5 million lives between 2020 and 2024. Together with the rapid pace of vaccine development, the efficiency of supplying and distributing vaccine doses was critical in ensuring the true potential of the vaccines is realized. We conducted a rapid systematic review to synthesize peer-reviewed accounts of implemented COVID-19 vaccine supply and logistics and the outcomes reported. We searched PubMed, Scopus, and WHO's Global Index Medicus (GIM) text and numeric databases",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -1244,6 +1503,36 @@
     ],
     "policy_area_labels": [
       "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43157264",
+    "title": "Humoral Coronavirus Immunity in Families With Children During a Dynamic Phase of the SARS-CoV-2 Pandemic",
+    "authors": "Niska ME, Sangster MY, Zand MS et al.",
+    "journal": "",
+    "published_date": "2026-11-25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157264/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43157264",
+    "summary": "<h4>Introduction</h4>The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) pandemic was highly dynamic, characterized by temporal changes in circulating viral strains, infection rates, vaccine availability, and exposure opportunities. In this seroepidemiologic study of households with children, conducted during a period covering vaccine authorizations for younger children and emergence of the Omicron variant, we measured immunoglobulin G (IgG) against SARS-CoV-2 and seasonal human coronavirus (hCoV) proteins and evaluated factors affecting acquisition of antibody-mediated protection",
+    "date": "2026-11-25",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting",
+      "Vaccine strain selection"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -2011,31 +2300,6 @@
     ],
     "policy_area_labels": [
       "General COVID-19 vaccines"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_7b5689d8f4077cda",
-    "title": "National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-11-09",
-    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-50-report-data-to-week-49-data-up-to-6-december-2026",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-11-09",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -6616,6 +6880,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_42389872",
+    "title": "Complete Response of Merkel Cell Carcinoma to Immunotherapy and Single-Fraction Radiotherapy Following Severe COVID-19 Infection: A Case Report and Review of Immune Mechanism",
+    "authors": "Swilling AC, Caraway J, Irwin TM et al.",
+    "journal": "",
+    "published_date": "2026-07-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42389872/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42389872",
+    "summary": "Merkel cell carcinoma (MCC) is a rare, aggressive neuroendocrine form of skin cancer. This case report describes a 70-year-old Hispanic male with stage IIA MCC of the upper back which rapidly progressed during hospitalization for severe COVID-19 infection requiring ventilatory support. After resolution of his severe acute illness, he received one dose of anti-PD-1 therapy and single-fraction radiotherapy to his primary lesion for local control. His tumor then underwent a rapid regression and he completed 17 cycles of immunotherapy with a complete clinical and radiologic response sustained more",
+    "date": "2026-07-02",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_42519183",
     "title": "Optimal timing for staged vaccination campaigns: Insights from scenario tree-based stochastic optimization",
     "authors": "Al Hashimi F, Chen S, Wu J",
@@ -8048,31 +8338,6 @@
     "pharma": false
   },
   {
-    "id": "news_f24435e8fedec374",
-    "title": "Quebec to stop offering free COVID-19 vaccines to the general population - CBC",
-    "authors": "CBC",
-    "journal": "CBC",
-    "published_date": "2025-09-19",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTmo0bktxZDRNZEZXZjNLYkRoQWxncDNEc2dGbWt5RzlIaHJSMUVVNm95RFV0d1NJQkxuaHRrMGtrd3Q4YXlDNXd0NnEyZUlURGkxX3lDdFhicnRkdkszYU1GbE02d1FiN19hTzV5Z3lNaE5qaUxyaW42dFIwTG8?oc=5",
-    "source": "Google News",
-    "source_type": "news",
-    "summary": "Quebec to stop offering free COVID-19 vaccines to the general population &nbsp;&nbsp; CBC",
-    "date": "2025-09-19",
-    "policy_area": [
-      "population_targeting"
-    ],
-    "policy_area_labels": [
-      "Population targeting"
-    ],
-    "pregnancy_related": false,
-    "canadian": true,
-    "species": "human",
-    "channel": "news",
-    "source_type_label": "News article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
     "id": "news_0d5dc7fb143d1137",
     "title": "ACIP Recommends COVID-19 Immunization Based on Individual Decision-making - HHS.gov",
     "authors": "HHS.gov",
@@ -8091,6 +8356,31 @@
     ],
     "pregnancy_related": false,
     "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_f24435e8fedec374",
+    "title": "Quebec to stop offering free COVID-19 vaccines to the general population - CBC",
+    "authors": "CBC",
+    "journal": "CBC",
+    "published_date": "2025-09-17",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTmo0bktxZDRNZEZXZjNLYkRoQWxncDNEc2dGbWt5RzlIaHJSMUVVNm95RFV0d1NJQkxuaHRrMGtrd3Q4YXlDNXd0NnEyZUlURGkxX3lDdFhicnRkdkszYU1GbE02d1FiN19hTzV5Z3lNaE5qaUxyaW42dFIwTG8?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Quebec to stop offering free COVID-19 vaccines to the general population &nbsp;&nbsp; CBC",
+    "date": "2025-09-17",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
@@ -10110,14 +10400,14 @@
   },
   {
     "id": "news_6686addff0d833f0",
-    "title": "SAGE updates COVID-19 vaccination guidance - Pan American Health Organization (PAHO)",
+    "title": "SAGE updates COVID-19 vaccination guidance - PAHO/WHO - Pan American Health Organization (PAHO)",
     "authors": "Pan American Health Organization (PAHO)",
     "journal": "Pan American Health Organization (PAHO)",
     "published_date": "2023-03-28",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLV9UTTJSNWJOVHdRVnROVzh3cmNBcGZxOFluRzZxQ1l4dEZZWUJISXE5MTYzU0tXZmZDTWJoWFYxd3JVNnZYMnVDaGxkbzUxb0JneklkNmpOS0xMUVMtRkQ1RFMwaVNwdG9PZmFtWEJKUXV5eDU1RGFBOVctRkRvYUZHd05uN2FP?oc=5",
     "source": "Google News",
     "source_type": "news",
-    "summary": "SAGE updates COVID-19 vaccination guidance &nbsp;&nbsp; Pan American Health Organization (PAHO)",
+    "summary": "SAGE updates COVID-19 vaccination guidance - PAHO/WHO &nbsp;&nbsp; Pan American Health Organization (PAHO)",
     "date": "2023-03-28",
     "policy_area": [
       "general_covid"
