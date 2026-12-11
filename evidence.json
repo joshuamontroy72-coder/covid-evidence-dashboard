@@ -26,6 +26,31 @@
     "pharma": false
   },
   {
+    "id": "rss_263cc63d9a5d64b5",
+    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-10",
+    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-10",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_7b5689d8f4077cda",
     "title": "National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
     "authors": "UKHSA",
@@ -464,31 +489,6 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_263cc63d9a5d64b5",
-    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-12-03",
-    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-12-03",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -4707,6 +4707,31 @@
     "pharma": false
   },
   {
+    "id": "news_fceb10a5ddfb294a",
+    "title": "New Jersey Health Department Issues Executive Directives to Ensure Access to Influenza, COVID-19, RSV, and Routine Childhood Vaccines - NJ.gov",
+    "authors": "NJ.gov",
+    "journal": "NJ.gov",
+    "published_date": "2026-09-29",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03VVRaUl9xVDZ0S19iMVNfREdySHhFX182aDUxb3lTMHRjRUZEOWdyS19vdjdkZDg5cjlmeFVPRHB5NC05UUlnQlp2U1dDdllFVThoUDE2WU4tbllpMkhmRzZIZDFuNGMydDktcw?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "New Jersey Health Department Issues Executive Directives to Ensure Access to Influenza, COVID-19, RSV, and Routine Childhood Vaccines &nbsp;&nbsp; NJ.gov",
+    "date": "2026-09-29",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_42806698",
     "title": "Comorbidities increase the severity of COVID-19: an analysis and epidemiological study conducted in Algeria",
     "authors": "Akacha M, Khenchouche A, Amrane M et al.",
@@ -5951,6 +5976,31 @@
     "source": "Google News",
     "source_type": "news",
     "summary": "Mayo Clinic recommendations for 2026-27 COVID-19 vaccines &nbsp;&nbsp; Mayo Clinic News Network",
+    "date": "2026-08-28",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_d8d97207106065cf",
+    "title": "FDA approves updated Covid-19 vaccines for dominant XFG variant - The Guardian",
+    "authors": "The Guardian",
+    "journal": "The Guardian",
+    "published_date": "2026-08-28",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRG5oN05kRVZzeF91Y29qWkNiVjM1ei1wRndRZkJlQm5pU25QZTVrTThkYXRyUFNhR0tVdlpxRldJSzFUMUVJanlldnl0VmdxMlE0UlktZnRxVkJZbkNjaGctcmlTMzlIRmVkZUhSUGtDTHBVNEtMd29XNGhPVjYyazJhNy15bnNieWxDRF81Yw?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "FDA approves updated Covid-19 vaccines for dominant XFG variant &nbsp;&nbsp; The Guardian",
     "date": "2026-08-28",
     "policy_area": [
       "general_covid"
@@ -7548,16 +7598,16 @@
     "id": "ct_NCT07464314",
     "title": "A Study on the Safety and Immune Response of Investigational mRNA Seasonal Flu/COVID-19 Combination Vaccine in Adults",
     "authors": "GlaxoSmithKline",
-    "journal": "ClinicalTrials.gov · PHASE1",
+    "journal": "ClinicalTrials.gov · PHASE1, PHASE2",
     "published_date": "2026-03-09",
     "url": "https://clinicaltrials.gov/study/NCT07464314",
     "source": "ClinicalTrials.gov",
     "source_type": "clinical_trial",
-    "summary": "This early-stage study will look at a new mRNA vaccine that combines defenses against both seasonal flu and COVID-19 in terms of its safety and how it builds protection. Healthy adults aged 65 to 85 will receive different doses of this new vaccine, a standard flu vaccine, or COVID-19 vaccine. The study will assess any side effects or health issues, and additional blood samples will be collected at specific times to evaluate how well participants bodies build protection against the flu and COVID-19.",
+    "summary": "This Phase 1/2 study will evaluate the safety and immune response of an investigational mRNA vaccine that combines protection against seasonal influenza and COVID-19. Phase 1 will include approximately 225 adults aged 65 to 85 years who will receive different dose levels of the investigational combination vaccine or a standard flu vaccine or COVID-19 comparator vaccine. Phase 2 will include approximately 850 adults aged 50 years and older who will receive an investigational combination-vaccine formulation, an investigational mRNA influenza vaccine, an investigational mRNA COVID-19 vaccine, or ",
     "extra": {
       "nct_id": "NCT07464314",
       "status": "RECRUITING",
-      "phase": "PHASE1"
+      "phase": "PHASE1, PHASE2"
     },
     "date": "2026-03-09",
     "policy_area": [
@@ -8911,6 +8961,36 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT06864143",
+    "title": "A Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 (Influenza and COVID-19) Vaccine in Adults ≥18 to <65 Years of Age",
+    "authors": "ModernaTX, Inc.",
+    "journal": "ClinicalTrials.gov · PHASE2",
+    "published_date": "2025-03-07",
+    "url": "https://clinicaltrials.gov/study/NCT06864143",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The purpose of this study is to evaluate the immunogenicity, reactogenicity, and safety, of mRNA-1083 multicomponent influenza and COVID-19 vaccine in adults ≥18 to \\<65 years of age.",
+    "extra": {
+      "nct_id": "NCT06864143",
+      "status": "COMPLETED",
+      "phase": "PHASE2"
+    },
+    "date": "2025-03-07",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
     "reviewed": false,
     "pharma": false
   },
