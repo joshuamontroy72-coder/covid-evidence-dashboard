@@ -26,6 +26,34 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43142745",
+    "title": "Longitudinal SARS-CoV-2 Antibody Kinetics in Healthcare Workers: A Systematic Review and Prospective Cohort Study in the Pre-Vaccination Era",
+    "authors": "Van Nedervelde E, De Cock D, Vancutsem E et al.",
+    "journal": "",
+    "published_date": "2027-01-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142745/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43142745",
+    "summary": "The durability of SARS-CoV-2-specific antibody responses following natural infection remains central to understanding immunity and informing seroepidemiologic strategies. We conducted a systematic literature review (SLR) of longitudinal studies assessing SARS-CoV-2 antibody kinetics in healthcare workers (HCWs) and analysed original prospective antibody data from a cohort of HCWs at Universitair Ziekenhuis (UZ) Brussel, followed from early 2020 through the pre-vaccination period. Quantitative measurements of anti-nucleocapsid IgG, anti-spike IgG, and neutralising antibodies were assessed acros",
+    "date": "2027-01-01",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_263cc63d9a5d64b5",
     "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
     "authors": "UKHSA",
@@ -51,6 +79,82 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43161993",
+    "title": "Effect of bivalent COVID-19 vaccination and prior infection on risk of asymptomatic and symptomatic SARS-CoV-2 Omicron infection - a prospective cohort study in the Netherlands",
+    "authors": "Matias G, Huiberts AJ, de Gier B et al.",
+    "journal": "",
+    "published_date": "2026-12-10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161993/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43161993",
+    "summary": "",
+    "date": "2026-12-10",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1390156",
+    "title": "Disentangling mutation and selection at the codon level enables forecasting of viral evolution",
+    "authors": "MacLean OA, Lamb K, Strange R et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-12-10",
+    "url": "https://europepmc.org/article/PPR/PPR1390156",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Forecasting viral evolution is central to vaccine strain selection, variant characterisation, and genomic surveillance. Machine-learning models trained on viral sequence alignments conflate mutational accessibility with natural selection, while existing benchmarks typically rely on static laboratory assays or validation on phylogenetically leaky test/train splits. Here, we explicitly separate mutation from selection under a zero-leakage validation framework spanning 149 held-out clades across 16 genes from four human RNA viruses: influenza A/H3N2, SARS-CoV-2, respiratory syncytial virus, and h",
+    "date": "2026-12-10",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1389740",
+    "title": "Cost-optimal transmission reduction in early pandemic response: a multi-objective health-economic modelling study across 110 countries",
+    "authors": "Lee J, Chowell G, Mendoza R et al.",
+    "journal": "Research Square",
+    "published_date": "2026-12-10",
+    "url": "https://europepmc.org/article/PPR/PPR1389740",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<title>Abstract</title>  <p>Early pandemic responses must balance transmission control and socioeconomic costs. We estimated country-specific cost-optimal transmission reduction, excess costs relative to modelled optima, and associations with national indicators. We fitted mechanistic models to first-year reported COVID-19 cases in 110 countries and assessed structural identifiability and parameter uncertainty. Multi-objective optimisation identified efficient trade-offs between transmission reduction and infections across 26-, 40-, and 52-week horizons without vaccination. Cost-minimising str",
+    "date": "2026-12-10",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_7b5689d8f4077cda",
     "title": "National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
     "authors": "UKHSA",
@@ -72,6 +176,84 @@
     "species": "human",
     "channel": "nitag",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43159587",
+    "title": "Characteristics and outcomes among women hospitalized with COVID-19 in pregnancy by UK vaccination priority group: a national population-based cohort study",
+    "authors": "Young Min E, Knight M, Ramakrishnan R",
+    "journal": "",
+    "published_date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159587/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43159587",
+    "summary": "<h4>Background</h4>During the initial roll-out of the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) vaccination programme in December 2020, the UK Joint Committee on Vaccination and Immunisation (JCVI)'s nine priority groups for coronavirus 2019 (COVID-19) vaccination did not include pregnancy as a criterion. We describe the characteristics and outcomes of pregnant women hospitalized with SARS-CoV-2 in the UK by JCVI groups.<h4>Methods</h4>This was a secondary analysis of the UK Obstetric Surveillance System (UKOSS) data from 6631 pregnant women hospitalized with an ongoing conf",
+    "date": "2026-12-09",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43159449",
+    "title": "Phylogeny-driven design of broadly protective sarbecovirus receptor binding domain nanoparticle vaccines",
+    "authors": "Addetia A, Schäfer A, Sprouse KR et al.",
+    "journal": "",
+    "published_date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159449/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43159449",
+    "summary": "Vaccines against emerging severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants and other sarbecoviruses with pandemic potential must elicit robust humoral immune responses in naive and SARS-CoV-2 spike (S) protein-imprinted populations. Here, we designed mosaic protein nanoparticle (NP) vaccines codisplaying distinct receptor binding domains (RBDs) from phylogenetic clades with zoonotic potential and evaluated their immunogenicity in both naive and preimmune animals. These vaccines elicited plasma antibody responses that broadly neutralized and triggered Fc-dependent effector ",
+    "date": "2026-12-09",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43158446",
+    "title": "The SARS-CoV-2 spike receptor-binding domain has evolved decreased inherent antigenicity in humans",
+    "authors": "Jacob-Dolan C, Boonyaratanakornkit JB, Bloom JD",
+    "journal": "",
+    "published_date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158446/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43158446",
+    "summary": "The SARS-CoV-2 spike protein has evolved rapidly since the virus began circulating in the human population. This evolution has been strongly driven by pressure to escape neutralizing antibodies, which predominantly target the spike receptor-binding domain (RBD). Many studies have shown that mutations to the RBD during SARS-CoV-2 evolution have abrogated binding by neutralizing antibodies elicited by prior infections and vaccinations. Here, we explore whether viral evolution has also reduced the inherent ability of human B cells to recognize the RBD by measuring the fraction of naïve human B ce",
+    "date": "2026-12-09",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -148,6 +330,86 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43157115",
+    "title": "Evaluating the Accuracy of Self-Testing Modalities Among Real-World Populations: The ALL-IN SC Study",
+    "authors": "Meyer Torelli MM, Gual-Gonzalez L, Knapp H et al.",
+    "journal": "",
+    "published_date": "2026-12-08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157115/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43157115",
+    "summary": "<h4>Background</h4>The recent pandemic created a demand for and rapid expansion of at-home tests; however, marginalized populations' ability to effectively use and interpret at-home tests is largely unknown. Therefore, this phenotypically diverse community-based study aimed to assess how participants in rural and minority communities were able to conduct coronavirus disease 2019 (COVID-19) antigen and antibody self-tests with 3 different levels of test proctor assistance.<h4>Methods</h4>From 2022 to August 2024, 1702 residents across South Carolina participated in randomly assigned study arms:",
+    "date": "2026-12-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43159907",
+    "title": "Safety of the adenoviral vector COVID-19 vaccine Jcovden® during pregnancy: results from the COVID-19 vaccines international pregnancy exposure registry (C-VIPER)",
+    "authors": "Wyszynski DF, Renz C, Yost E et al.",
+    "journal": "",
+    "published_date": "2026-12-08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159907/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43159907",
+    "summary": "<h4>Background</h4>Jcovden is a monovalent, recombinant, replication-incompetent human adenovirus type 26 vector vaccine developed in response to the COVID-19 pandemic. Although several COVID-19 vaccines have been administered to pregnant individuals following authorization, published studies on their safety in pregnancy remain limited.<h4>Methods</h4>The COVID-19 Vaccines International Pregnancy Registry (C-VIPER) is an international, non-interventional, post-marketing cohort study designed to prospectively evaluate pregnancy outcomes and safety following COVID-19 vaccination during pregnancy",
+    "date": "2026-12-08",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43153864",
+    "title": "Comparative safety of COVID-19 vaccine platforms in South Korea: A population-based retrospective cohort study",
+    "authors": "Kim N, Lee Y, Heo SJ et al.",
+    "journal": "",
+    "published_date": "2026-12-08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153864/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43153864",
+    "summary": "<h4>Background</h4>COVID-19 vaccine platforms show distinct adverse event profiles, and comparative safety assessments across platforms remain limited. Prior studies have reported inconsistent conclusions, plausibly reflecting differences in outcome ascertainment.<h4>Methods</h4>Using the Korean National Health Insurance Service database, we studied 10 million recipients of at least one COVID-19 vaccine between February 2021 and December 2023. Vaccines were classified as mRNA (BNT162b2, mRNA-1273, bivalent formulations) or non-mRNA (adenoviral vector, protein subunit). Individuals who switched",
+    "date": "2026-12-08",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -437,6 +699,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43142560",
+    "title": "Sequence and structural analysis of omicron SARS-CoV-2 spike RBD shows that hotspot residues are predominantly located in the receptor-binding motif",
+    "authors": "Cheng Z, Toh H, Kuroda Y",
+    "journal": "",
+    "published_date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142560/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43142560",
+    "summary": "The receptor-binding domain(RBD; residues 333-527) of the SARS-CoV-2 spike protein mediates binding to the host receptor ACE2 (angiotensin-converting enzyme 2) and plays a central role in viral infection. In this study, we performed an integrated sequence and structural analysis of the SARS-CoV-2 RBD. Analysis of approximately 1.1 million VOC (variants of concern) sequences from the GISAID (Global Initiative on Sharing All Influenza Data) database identified more than 20 hotspot residues with high mutation frequencies, several of which also showed elevated non-synonymous substitution signals i",
+    "date": "2026-12-05",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1304,6 +1592,86 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43155898",
+    "title": "Early and Long-Term COVID-19 Outcomes in Pediatric Kidney Transplant Recipients: Lessons From a Brazilian Multicenter Study",
+    "authors": "Carneiro PR, Foresto RD, Stopa S et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155898/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43155898",
+    "summary": "<h4>Background</h4>Few studies evaluated the outcomes of Coronavirus disease 2019 (COVID-19) in children with kidney transplant (CKT), particularly regarding long-term results. This study aims to assess short- and long-term outcomes in this population, with a focus on age-based comparisons.<h4>Methods</h4>This multicenter cohort included 112 CKT from 7 Brazilian centers.<h4>Inclusion criteria</h4>COVID-19 diagnosis (2020-2022) at age < 18. Outcomes included hospitalization, intensive care, death, graft loss, and glomerular filtration rate (GFR) over a 2-year follow-up. Patients were stratified",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43111318",
+    "title": "Immunogenicity of Standard and Fractional BNT162b2 as a Single Dose in Children Previously Infected with SARS-CoV-2",
+    "authors": "Phongsamart W, Thirakulnanchai Y, Lapphra K et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111318/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43111318",
+    "summary": "<h4>Background</h4>Data on optimized COVID-19 vaccination strategies in previously infected children are limited. We evaluated the immunogenicity and reactogenicity of standard and fractional doses of BNT162b2 vaccines in children previously infected with SARS-CoV-2.<h4>Methods</h4>Five-to-11-year-old vaccine-naïve children previously infected with SARS-CoV-2 were included in this prospective, randomized, open-label comparative trial. Children were divided into those recently (1-3 months) and remotely (>3 months) infected with SARS-CoV-2 prior to enrollment, and randomized to receive either a ",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42992618",
+    "title": "The Magnitude and Durability of Immune Response to the SARS-CoV-2 Vaccination Among Children",
+    "authors": "Charland K, Barbosa Da Torre M, Joly JA et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42992618/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42992618",
+    "summary": "<h4>Background</h4>The declining uptake of SARS-CoV-2 vaccines, combined with evolving schedules and recurrent infections, underscores the need to monitor the durability of hybrid immunity (HI) in children. The objective of this study was to assess children's SARS-CoV-2-specific immune responses post-second vaccine dose and to compare immune responses between unvaccinated children and children vaccinated with two or three vaccine doses.<h4>Methods</h4>Three observational cohorts of children aged 3-14 years were followed longitudinally from December 2021 to October 2023 in Montreal, Canada. Two",
+    "date": "2026-12-01",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -1603,6 +1971,58 @@
     "source_type": "journal_article",
     "pmid": "43135693",
     "summary": "The emergence of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants/subvariants and the ongoing risk of zoonotic coronavirus spillover underscore the urgent need for broad-spectrum vaccines against sarbecoviruses. Antigen multimerization represents a promising method for eliciting broad immune responses. In our previous study, the structure-guided tandem SARS-CoV-2 spike (S) receptor-binding domain (RBD) dimer and trimer designs have been shown to induce robust and protective immunity against COVID-19. Here, we extend this strategy to design diverse valencies of multimeric s",
+    "date": "2026-11-23",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43170052",
+    "title": "Nirmatrelvir-Ritonavir Initiation Timing and Completion During Acute Coronavirus Disease 2019",
+    "authors": "Zhang N, Edwards JK, Mollan KR et al.",
+    "journal": "",
+    "published_date": "2026-11-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170052/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43170052",
+    "summary": "<h4>Background</h4>Nirmatrelvir-ritonavir (NMV/r) is an oral antiviral for coronavirus disease 2019 (COVID-19) treatment within 5 days of symptom onset and dosed twice daily for 5 days. Patterns of NMV/r initiation and completion can influence estimates of NMV/r effectiveness but remain poorly characterized.<h4>Methods</h4>We analyzed data from the Vital Status and Outcomes of COVID-19 Patients cohort of North Carolina residents with acute COVID-19 enrolled between October 2022 and March 2024. Cumulative incidences of NMV/r initiation, including within 5 days since symptom onset, and treatment",
+    "date": "2026-11-23",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43072247",
+    "title": "Preclinical evaluation of an adaptable single-cycle SARS-CoV-2 vaccine against XBB.1.5 in mice and hamsters",
+    "authors": "Schön J, Halwe NJ, Britzke T et al.",
+    "journal": "",
+    "published_date": "2026-11-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072247/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43072247",
+    "summary": "<h4>Background</h4>A next-generation SARS-CoV-2 vaccine must address the currently inadequate prevention of virus transmission, particularly against emerging variants of concern, a challenge that none of the licenced commercial vaccines fully meet. Effective control of respiratory pandemics necessitates vaccines that 1) can be rapidly adapted, 2) have high patient compliance with simple and non-invasive administration, and 3) block transmission following virus challenge.<h4>Methods</h4>We describe the characterization of an updated single-cycle SARS-CoV-2 vaccine candidate (scVac), engineered ",
     "date": "2026-11-23",
     "policy_area": [
       "strain_selection"
@@ -1948,6 +2368,32 @@
     "pregnancy_related": false,
     "canadian": false,
     "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43043313",
+    "title": "Co-administration of DTaP with COVID-19 mRNA vaccine in mice alters immune responses and induces increased protection from &lt;i&gt;Bordetella pertussis&lt;/i&gt; challenge",
+    "authors": "Rader N, Boehm DT, Bitzer GJ et al.",
+    "journal": "",
+    "published_date": "2026-11-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43043313/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43043313",
+    "summary": "During the COVID-19 pandemic, children received COVID-19 mRNA vaccines alongside other regularly scheduled immunizations, such as the acellular <i>Bordetella pertussis</i> vaccine DTaP. It is known that mRNA vaccines are pro-inflammatory in nature, leading to protective immunity against SARS-CoV-2 infection. The goal of this study was to investigate the potential adjuvanticity of co-administration of a COVID-19 mRNA vaccine alongside DTaP. Mice were immunized with DTaP alone or with a co-administration of DTaP plus COVID-19 mRNA vaccine. To understand the impact of co-administration, we evalua",
+    "date": "2026-11-17",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
     "reviewed": false,
@@ -6451,6 +6897,34 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_42581403",
+    "title": "Comparison of Epidemiology, Risk Factors, Clinical Presentation and Outcomes of COVID-19 and Seasonal Influenza Among Hospitalized Swiss Children: A Nationwide Prospective Surveillance Study",
+    "authors": "Zimmermann P, Sanchez C, Buettcher M et al.",
+    "journal": "",
+    "published_date": "2026-08-12",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42581403/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42581403",
+    "summary": "<h4>Background</h4>Although many children infected with severe acute respiratory syndrome coronavirus type 2 (SARS-CoV-2) or seasonal influenza virus experience a mild course of disease, both infections can lead to hospitalization and, in a subset of children, severe disease requiring intensive care unit (ICU) admission for respiratory or cardiac support. To compare the epidemiology, risk factors, clinical presentation and outcomes of children hospitalized with COVID-19 or seasonal influenza, and to identify factors associated with severe disease.<h4>Methods</h4>Data were collected prospective",
+    "date": "2026-08-12",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
