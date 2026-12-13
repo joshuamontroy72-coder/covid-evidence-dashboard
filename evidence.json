@@ -54,6 +54,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1391327",
+    "title": "Evolution-Informed De Novo Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants",
+    "authors": "Varma A, Yadav S, Yadav S et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-12-11",
+    "url": "https://europepmc.org/article/PPR/PPR1391327",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Highly transmissible respiratory viruses remain a major global health challenge, highlighting the need for effective and durable vaccine strategies. Rapid and convergent evolution of SARS-CoV-2 has reduced the effectiveness of strain-matched and ancestral vaccines against emerging variants. Here, we developed a next-generation SARS-CoV-2 receptor-binding domain (RBD)-based vaccine using the Evolutionary Pressure and Immune Constraint-Translational (EPIC-T) approach. This framework generated an evolutionarily plausible master RBD (mRBD) sequence by integrating natural mutation frequency and imm",
+    "date": "2026-12-11",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_263cc63d9a5d64b5",
     "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
     "authors": "UKHSA",
@@ -151,6 +176,31 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_14cc4e5efcc407cc",
+    "title": "New COVID-19 Variant PJ.2.1 Spreads as Winter Cases Climb - The American Journal of Managed Care",
+    "authors": "The American Journal of Managed Care",
+    "journal": "The American Journal of Managed Care",
+    "published_date": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNME42X2VLdnI1ZGYzQW1DcEVNbHl6NnBfdUQ2dm04MFVkTDFxQVB5RkxtQzlmRFMyZ3huTWR2SGd0RlRNUklNOEhJTmpDVjVZQy1BTmpuOER6Z25BZ1c2dlZtaU9IMFpMM0U1R0hzTGxwb19US0lFQUZ3YjRpLU8waTd0bGRJbG5J?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "New COVID-19 Variant PJ.2.1 Spreads as Winter Cases Climb &nbsp;&nbsp; The American Journal of Managed Care",
+    "date": "2026-12-10",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -910,6 +960,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43169018",
+    "title": "The epidemiology and disease burden of HIV-negative tuberculosis in the Association of Southeast Asian Nations (ASEAN): a systematic analysis from the Global Burden of Disease Study 2023",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169018/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43169018",
+    "summary": "<h4>Background</h4>Tuberculosis (TB) is a major public health challenge within the Association of Southeast Asian Nations (ASEAN), where multiple member states are ranked among the highest-burden countries globally. The COVID-19 pandemic disrupted national TB programmes in several ASEAN countries; recent volatility in global health financing threatens to further destabilise service recovery. The aim of this study is to provide a comprehensive assessment of current epidemiological trajectories to facilitate strategic realignments of national and regional TB-control strategies.<h4>Methods</h4>As",
+    "date": "2026-12-02",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43069718",
     "title": "'We Have a Right to Know How It Will Affect Our Bodies': Vaccine Acceptance During the COVID-19 Pandemic in Fiji",
     "authors": "Frawley J, Vodonaivalu L, Devi R et al.",
@@ -1665,6 +1741,58 @@
     ],
     "pregnancy_related": false,
     "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13858751",
+    "title": "Maternal and Neonatal SARS-CoV-2 Antibodies in Vaccinated High-Risk Pregnancies: An Exploratory Study and Feasibility Assessment of Dried Blood and Milk Spot Sampling",
+    "authors": "Flores-Medina S, Figueroa-Damián R, Villanueva García D et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13858751/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13858751",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43174421",
+    "title": "Maternal and Neonatal SARS-CoV-2 Antibodies in Vaccinated High-Risk Pregnancies: An Exploratory Study and Feasibility Assessment of Dried Blood and Milk Spot Sampling. ",
+    "authors": "Flores-Medina S, Figueroa-Damián R, Villanueva García D et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174421/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43174421",
+    "summary": "Background: SARS-CoV-2 vaccination during pregnancy has been associated with the development of SARS-CoV-2-specific antibodies that can be transferred to the fetus during pregnancy and to the newborn through breastfeeding. However, obstetric complications may impair antibody transfer, and their influence on breast milk antibody transfer remains unclear. In addition, minimally invasive sampling approaches, such as maternal and neonatal dried blood spots (mDBS and nDBS) and dried milk spots (DMS), could facilitate maternal and neonatal immunological surveillance, although their method agreement ",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
