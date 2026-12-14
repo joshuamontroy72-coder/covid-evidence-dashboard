@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:55:41.697880+00:00",
+  "updated_at": "2026-12-14T03:12:53.084424+00:00",
   "total": 488,
   "channels": [
     {
@@ -76,45 +76,45 @@
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
-      "fetched": 140,
-      "kept": 48,
+      "fetched": 0,
+      "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-13T03:54:58.193970+00:00"
+      "fetched_at": "2026-12-14T03:12:37.809587+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
-      "fetched": 80,
-      "kept": 54,
+      "fetched": 0,
+      "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-13T03:55:06.197894+00:00"
+      "fetched_at": "2026-12-14T03:12:38.373148+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 70,
       "error": null,
-      "fetched_at": "2026-12-13T03:55:06.409959+00:00"
+      "fetched_at": "2026-12-14T03:12:38.588422+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-13T03:55:07.326101+00:00"
+      "fetched_at": "2026-12-14T03:12:39.676450+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
       "fetched": 50,
       "kept": 10,
       "error": null,
-      "fetched_at": "2026-12-13T03:55:36.713329+00:00"
+      "fetched_at": "2026-12-14T03:12:49.803515+00:00"
     },
     {
       "source": "Google News",
-      "fetched": 83,
-      "kept": 34,
+      "fetched": 85,
+      "kept": 33,
       "error": null,
-      "fetched_at": "2026-12-13T03:55:39.584854+00:00"
+      "fetched_at": "2026-12-14T03:12:53.039564+00:00"
     }
   ]
 }
