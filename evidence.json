@@ -54,6 +54,132 @@
     "pharma": false
   },
   {
+    "id": "news_851f373912c9e7fe",
+    "title": "ACP Backs Updated Vaccination Guidance for Flu, COVID-19, and RSV - Respiratory Therapy",
+    "authors": "Respiratory Therapy",
+    "journal": "Respiratory Therapy",
+    "published_date": "2026-12-15",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ3NBM2hGUzFUQjVvUTJaRG5NT3RxdWlQRzNFRXpBMVNfeGdGa0RFbC1sOWdfcjUxc0NWVVRiMExaNW5mcFRzdHg5N1VROTVJTUVqMnVIaUd6Tkw5TUJNWDBXVEJzamNLYmZLUE5CSm9QNDJUdmJTMmVPbUlUUXY3SWFOM1cycUh2Nk1tYzVrS2w3dTFKVU9pMTItR2ZqdzR4SUFJbUtyWVhjSDFnT1FkYTIyVV91a3E0Rkl3d1h4Qi1yR012SGoxUHdvUUJtdTlvSXIxNWRuOEk2bnByckE?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "ACP Backs Updated Vaccination Guidance for Flu, COVID-19, and RSV &nbsp;&nbsp; Respiratory Therapy",
+    "date": "2026-12-15",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_2d5fa283735fbd04",
+    "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide - The Detroit News",
+    "authors": "The Detroit News",
+    "journal": "The Detroit News",
+    "published_date": "2026-12-15",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19 cases climb in Michigan as new variant gains ground nationwide &nbsp;&nbsp; The Detroit News",
+    "date": "2026-12-15",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "rss_bc995c5cce1f0d0e",
+    "title": "National flu and COVID-19 surveillance report, week 51 report: data to week 50 (data up to 13 December 2026)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-14",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-51-report-data-to-week-50-data-up-to-13-december-2026",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-14",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1391657",
+    "title": "Mobile Health for Migrant Health (mHealth‑4‑Mhealth): Protocol for a Stepped‑Wedge Cluster‑Randomized Trial in Rural Nebraska Migrant Families",
+    "authors": "McCulloh R, Verma S, Warren M et al.",
+    "journal": "Research Square",
+    "published_date": "2026-12-14",
+    "url": "https://europepmc.org/article/PPR/PPR1391657",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<title>Abstract</title>  <p>  <bold>Background</bold>  Rural migrant agricultural families experienced persistent negative health consequences during the SARS-CoV-2 (COVID-19) pandemic due to longstanding disparities that limited access to testing, treatment, and social supports. The intervention of the Mobile Health for Migrant Health (mHealth-4-Mhealth) program was developed to address these barriers through: free at-home testing, a bilingual mHealth tool providing decision support and socioeconomic factors screening, and human-assisted systems navigation.  <bold>Methods</bold>  This study i",
+    "date": "2026-12-14",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43181230",
+    "title": "Trust and vaccine confidence in four super-ageing societies: insights from the Global Listening Project",
+    "authors": "Tomoi H, Buttery AK, Vojtek I et al.",
+    "journal": "",
+    "published_date": "2026-12-13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181230/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43181230",
+    "summary": "<h4>Background</h4>Despite early success in COVID-19 vaccine rollout, several East Asian countries have seen declining uptake of annual COVID-19 vaccination among adults since 2022. Through a comparative lens, we examine vaccine confidence, trusted information sources, and mRNA vaccine acceptance in four super-ageing societies.<h4>Methods</h4>We analysed quota-based online Global Listening Project survey data from Japan, South Korea, Taiwan, and Hong Kong (2023, n = 1000 participants per country) and a Tokyo deep-dive survey (2024, n = 5050). We compared institutional trust, trusted voices, va",
+    "date": "2026-12-13",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1391327",
     "title": "Evolution-Informed De Novo Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants",
     "authors": "Varma A, Yadav S, Yadav S et al.",
@@ -1800,6 +1926,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43173146",
+    "title": "Marked Reduction in Miller Fisher Syndrome During the Coronavirus Disease 2019 Pandemic: A Multicenter Study",
+    "authors": "Suichi T, Misawa S, Ukita S et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173146/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43173146",
+    "summary": "<h4>Background and aims</h4>The coronavirus disease 2019 (COVID-19) pandemic altered the epidemiology of Guillain-Barré syndrome (GBS), although its impact on Miller Fisher syndrome (MFS) remains poorly defined. We aimed to clarify changes in reported case counts and clinical profiles of MFS-spectrum disorders (pure MFS, GBS-MFS overlap, and Bickerstaff brainstem encephalitis) during the pandemic.<h4>Methods</h4>Data were obtained from a 2023 Japanese nationwide GBS survey of 46 participating departments that reported newly diagnosed cases of MFS-spectrum disorders. Case counts and clinical ch",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -1912,31 +2064,6 @@
     "journal": "UKHSA",
     "published_date": "2026-11-26",
     "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-11-26",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_bc995c5cce1f0d0e",
-    "title": "National flu and COVID-19 surveillance report, week 51 report: data to week 50 (data up to 13 December 2026)",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-11-26",
-    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-51-report-data-to-week-50-data-up-to-13-december-2026",
     "source": "UKHSA",
     "source_type": "guideline",
     "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
@@ -3055,6 +3182,32 @@
     ],
     "policy_area_labels": [
       "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43014197",
+    "title": "A computational tool to predict how new coronavirus variants evade antibody defenses",
+    "authors": "Kalmotia V, Roy S, Amsaad F",
+    "journal": "",
+    "published_date": "2026-11-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43014197/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43014197",
+    "summary": "The emergence of SARS-CoV-2 variants with mutations in the receptor-binding domain (RBD) poses a significant challenge to antibody-mediated immunity and ongoing vaccine effectiveness. In this work, we present RBD-Escape, a transparent and experimentally grounded computational framework for estimating how combinations of RBD mutations influence recognition by polyclonal neutralizing antibodies. The framework integrates deep mutational scanning (DMS) measurements from 33 monoclonal antibodies characterized across multiple independent studies and aggregates these data into a unified model of anti",
+    "date": "2026-11-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -10180,6 +10333,36 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT06650462",
+    "title": "Evaluating a Community-Led COVID-19 Testing Intervention to Address Mistrust - Study 1",
+    "authors": "Old Dominion University",
+    "journal": "ClinicalTrials.gov · NA",
+    "published_date": "2024-07-02",
+    "url": "https://clinicaltrials.gov/study/NCT06650462",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The goal of this study is to assess how community-led group discussions about health-related topics may alter beliefs and intentions regarding healthcare recommendations, such as COVID-19 testing and vaccination.",
+    "extra": {
+      "nct_id": "NCT06650462",
+      "status": "COMPLETED",
+      "phase": "NA"
+    },
+    "date": "2024-07-02",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
     "reviewed": false,
     "pharma": false
   },

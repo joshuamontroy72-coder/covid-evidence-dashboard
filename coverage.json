@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-14T03:12:53.084424+00:00",
-  "total": 488,
+  "updated_at": "2026-12-15T09:29:07.635429+00:00",
+  "total": 495,
   "channels": [
     {
       "id": "journals",
       "label": "Journals (PubMed / Europe PMC)",
       "icon": "📄",
-      "count": 155
+      "count": 158
     },
     {
       "id": "preprints",
       "label": "Preprints (medRxiv / bioRxiv)",
       "icon": "📋",
-      "count": 91
+      "count": 92
     },
     {
       "id": "trials",
       "label": "ClinicalTrials.gov",
       "icon": "🔬",
-      "count": 99
+      "count": 100
     },
     {
       "id": "who_sage",
@@ -42,7 +42,7 @@
       "id": "news",
       "label": "News",
       "icon": "📰",
-      "count": 112
+      "count": 114
     },
     {
       "id": "press",
@@ -55,7 +55,7 @@
     {
       "id": "booster_frequency",
       "label": "Booster frequency & intervals",
-      "count": 109
+      "count": 110
     },
     {
       "id": "population_targeting",
@@ -70,51 +70,51 @@
     {
       "id": "general_covid",
       "label": "General COVID-19 vaccines",
-      "count": 231
+      "count": 237
     }
   ],
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 79,
+      "kept": 19,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:37.809587+00:00"
+      "fetched_at": "2026-12-15T09:28:31.841040+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 80,
+      "kept": 54,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:38.373148+00:00"
+      "fetched_at": "2026-12-15T09:28:49.778453+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 70,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:38.588422+00:00"
+      "fetched_at": "2026-12-15T09:28:50.025803+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:39.676450+00:00"
+      "fetched_at": "2026-12-15T09:28:51.121206+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
       "fetched": 50,
       "kept": 10,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:49.803515+00:00"
+      "fetched_at": "2026-12-15T09:29:02.458769+00:00"
     },
     {
       "source": "Google News",
-      "fetched": 85,
-      "kept": 33,
+      "fetched": 83,
+      "kept": 32,
       "error": null,
-      "fetched_at": "2026-12-14T03:12:53.039564+00:00"
+      "fetched_at": "2026-12-15T09:29:05.434052+00:00"
     }
   ]
 }
