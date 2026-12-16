@@ -104,6 +104,31 @@
     "pharma": false
   },
   {
+    "id": "rss_b210044f318b2b83",
+    "title": "National flu and COVID-19 surveillance report, week 2 report: data to week 1 (data up to 10 January 2027)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-15",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-2-report-data-to-week-1-data-up-to-10-january-2027",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-15",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_bc995c5cce1f0d0e",
     "title": "National flu and COVID-19 surveillance report, week 51 report: data to week 50 (data up to 13 December 2026)",
     "authors": "UKHSA",
@@ -154,6 +179,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43184688",
+    "title": "Vaccination as a modifier of established long COVID: An umbrella review of symptom change, immune biomarkers, functional outcomes, and safety",
+    "authors": "Madenbayeva AM, Tamadon A, Messova AM et al.",
+    "journal": "",
+    "published_date": "2026-12-14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184688/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43184688",
+    "summary": "BackgroundCOVID-19 vaccination before SARS-CoV-2 infection may reduce the risk of long COVID. However, its potential effects on symptoms and clinical outcomes in patients with established post-COVID-19 condition (PCC) remain uncertain.ObjectiveTo critically synthesize available review-level evidence on the association between vaccination after established PCC and symptom persistence, clinical improvement, functional outcomes, immune biomarkers, and safety.MethodsWe conducted a structured overview of previously identified systematic reviews, meta-analyses, and rapid evidence syntheses addressin",
+    "date": "2026-12-14",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43181230",
     "title": "Trust and vaccine confidence in four super-ageing societies: insights from the Global Listening Project",
     "authors": "Tomoi H, Buttery AK, Vojtek I et al.",
@@ -170,6 +221,32 @@
     ],
     "policy_area_labels": [
       "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43188301",
+    "title": "Post-viral autoimmune hepatitis: clinical patterns and emerging immunopathogenic mechanisms",
+    "authors": "Abdelghani Y, Hassnine AA",
+    "journal": "",
+    "published_date": "2026-12-13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188301/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43188301",
+    "summary": "Autoimmune hepatitis (AIH) is an immune-mediated liver disease that results from loss of hepatic immune tolerance in genetically susceptible individuals. Although most cases are idiopathic, some AIH cases have been increasingly reported after viral infections and, more recently, after SARS-CoV-2 infection or vaccination. The clinical importance of this topic lies in the diagnostic challenge created by post-infectious liver injury. True AIH must be distinguished from prolonged viral hepatitis, viral-autoimmune overlap, drug-induced liver injury, transient autoantibody positivity, and coincident",
+    "date": "2026-12-13",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -231,7 +308,7 @@
   },
   {
     "id": "pubmed_43161993",
-    "title": "Effect of bivalent COVID-19 vaccination and prior infection on risk of asymptomatic and symptomatic SARS-CoV-2 Omicron infection - a prospective cohort study in the Netherlands",
+    "title": "Effect of bivalent COVID-19 vaccination and prior infection on risk of asymptomatic and symptomatic SARS-CoV-2 Omicron infection: a prospective cohort study in the Netherlands",
     "authors": "Matias G, Huiberts AJ, de Gier B et al.",
     "journal": "",
     "published_date": "2026-12-10",
@@ -239,12 +316,14 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43161993",
-    "summary": "",
+    "summary": "This study evaluated the effectiveness of bivalent COVID-19 vaccines against symptomatic and asymptomatic SARS-CoV-2 Omicron infections. Vaccine Study COVID-19 (VASCO) is a prospective cohort study among Dutch adults. The primary endpoint was self-reported positive SARS-CoV-2 tests from 26 September 2022 to 26 September 2023, with prior infections identified via serology and self-reported tests. Participants completed the primary vaccine series and at least one monovalent booster. Cox proportional hazard models assessed vaccine effectiveness (VE) with vaccination status as a time-varying expos",
     "date": "2026-12-10",
     "policy_area": [
+      "booster_frequency",
       "strain_selection"
     ],
     "policy_area_labels": [
+      "Booster frequency & intervals",
       "Vaccine strain selection"
     ],
     "pregnancy_related": false,
@@ -1006,6 +1085,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43175469",
+    "title": "Admission Biomarkers and Cardiovascular Recovery Following SARS-CoV-2 Infection in an Omicron-Era Retrospective Cohort",
+    "authors": "Craciun ML, Rada M, Pah AM et al.",
+    "journal": "",
+    "published_date": "2026-12-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175469/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43175469",
+    "summary": "<b>Background/Objectives:</b> The prognostic value of admission biomarkers for cardiovascular recovery after Omicron-era coronavirus disease 2019 (COVID-19) remains uncertain. <b>Methods:</b> This retrospective single-centre cohort study included 227 adults hospitalised with severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection in Romania during 2022-2024 (with Omicron sequencing-confirmed in 85 patients). Admission C-reactive protein, D-dimer, high-sensitivity cardiac troponin T (hs-cTnT) and N-terminal pro-B-type natriuretic peptide were analysed with Firth-penalised logisti",
+    "date": "2026-12-03",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1901,7 +2006,7 @@
   },
   {
     "id": "pubmed_43174421",
-    "title": "Maternal and Neonatal SARS-CoV-2 Antibodies in Vaccinated High-Risk Pregnancies: An Exploratory Study and Feasibility Assessment of Dried Blood and Milk Spot Sampling. ",
+    "title": "Maternal and Neonatal SARS-CoV-2 Antibodies in Vaccinated High-Risk Pregnancies: An Exploratory Study and Feasibility Assessment of Dried Blood and Milk Spot Sampling",
     "authors": "Flores-Medina S, Figueroa-Damián R, Villanueva García D et al.",
     "journal": "",
     "published_date": "2026-12-01",
@@ -1909,7 +2014,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43174421",
-    "summary": "Background: SARS-CoV-2 vaccination during pregnancy has been associated with the development of SARS-CoV-2-specific antibodies that can be transferred to the fetus during pregnancy and to the newborn through breastfeeding. However, obstetric complications may impair antibody transfer, and their influence on breast milk antibody transfer remains unclear. In addition, minimally invasive sampling approaches, such as maternal and neonatal dried blood spots (mDBS and nDBS) and dried milk spots (DMS), could facilitate maternal and neonatal immunological surveillance, although their method agreement ",
+    "summary": "<b>Background:</b> SARS-CoV-2 vaccination during pregnancy has been associated with the development of SARS-CoV-2-specific antibodies that can be transferred to the fetus during pregnancy and to the newborn through breastfeeding. However, obstetric complications may impair antibody transfer, and their influence on breast milk antibody transfer remains unclear. In addition, minimally invasive sampling approaches, such as maternal and neonatal dried blood spots (mDBS and nDBS) and dried milk spots (DMS), could facilitate maternal and neonatal immunological surveillance, although their method agr",
     "date": "2026-12-01",
     "policy_area": [
       "population_targeting"
@@ -1942,6 +2047,110 @@
     ],
     "policy_area_labels": [
       "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43189898",
+    "title": "Accuracy of healthcare worker self-reported COVID-19 and influenza vaccination status: a cross-sectional multicentre study in nine hospitals from 6 European countries, April-September 2025",
+    "authors": "Ganser I, Merdrignac L, Brolin K et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189898/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43189898",
+    "summary": "<h4>Background</h4>Self-reported vaccination status is widely used in vaccine effectiveness studies among healthcare workers (HCWs), but its validity varies by context and recall period. We assessed the accuracy of self-reported COVID-19 and influenza vaccination status among HCWs.<h4>Methods</h4>We conducted a multicentre cross-sectional survey among HCWs in nine hospitals across six countries from April to September 2025. Participants completed online questionnaires, and site coordinators cross-checked vaccination information against reference records from available sources. Self-reported va",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13866025",
+    "title": "Accuracy of healthcare worker self-reported COVID-19 and influenza vaccination status: a cross-sectional multicentre study in nine hospitals from 6 European countries, April–September 2025",
+    "authors": "Ganser I, Merdrignac L, Brolin K et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13866025/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13866025",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43185457",
+    "title": "Comparative infection and immunopathogenesis of severe acute respiratory syndrome coronavirus 2 variants in aged and young Syrian golden hamsters",
+    "authors": "Silva-Ayala D, Storm N, Crossland NA et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185457/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43185457",
+    "summary": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) was responsible for the coronavirus disease 2019 (COVID-19) pandemic and continues to affect the world with the introduction of new virus variants. Several factors have been identified to have a potential impact on increased population susceptibility to infection with SARS-CoV-2 and to increase the morbidity of COVID-19, including age, sex, pre-existing comorbidities and racial and ethnic disparities. In addition, changes in clinical laboratory parameters and pro-inflammatory cytokines could indicate the progression of COVID-19 to mo",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43186676",
+    "title": "Genomic Epidemiology Reveals Repeated Introductions and Multifocal Transmission of Seasonal Influenza in Cambodia Across the COVID-19 Pandemic Period, 2016-2024",
+    "authors": "Siegers JY, Li X, Dapat C et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186676/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43186676",
+    "summary": "<h4>Introduction</h4>Seasonal influenza viruses exhibit complex evolutionary and transmission dynamics, particularly in tropical regions where year-round circulation and frequent viral introductions can sustain epidemics. The COVID-19 pandemic substantially altered global influenza activity, creating a natural experiment to examine how seasonal viruses re-establish transmission following widespread interruption.<h4>Methods</h4>Nationwide influenza surveillance in Cambodia from 2016 to 2024 was integrated with viral genomic sequencing and global reference datasets to investigate the epidemiolog",
+    "date": "2026-12-01",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -11428,6 +11637,38 @@
     ],
     "pregnancy_related": false,
     "canadian": true,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT05556720",
+    "title": "Bringing Optimised COVID-19 Vaccine Schedules To ImmunoCompromised Populations (BOOST-IC): an Adaptive Randomised Controlled Clinical Trial",
+    "authors": "Monash University",
+    "journal": "ClinicalTrials.gov · PHASE3",
+    "published_date": "2022-12-01",
+    "url": "https://clinicaltrials.gov/study/NCT05556720",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "Despite the greater risk of adverse COVID-19 outcomes, antibody and cell-mediated immune responses to COVID-19 vaccines vary amongst immunocompromised (IC) people and are poorly defined. IC hosts were largely excluded from the COVID-19 vaccine registration trials, though many countries recommend additional and booster doses of vaccination in this group.\n\nBOOST-IC is an adaptive randomised clinical trial (RCT) to assess the immunogenicity and safety of additional COVID-19 vaccine doses in immunocompromised (IC) people, including people with HIV, solid organ transplants (SOT) recipients or those",
+    "extra": {
+      "nct_id": "NCT05556720",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3"
+    },
+    "date": "2022-12-01",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
     "species": "human",
     "channel": "trials",
     "source_type_label": "Clinical trial",
