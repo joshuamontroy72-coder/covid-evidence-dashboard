@@ -54,6 +54,85 @@
     "pharma": false
   },
   {
+    "id": "rss_263cc63d9a5d64b5",
+    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-17",
+    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-17",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43200844",
+    "title": "Media and social influences on psychosocial determinants of intention to get a COVID booster among older adults by racial and ethnic group. ",
+    "authors": "Pfender EJ, Bleakley A, Maloney E et al.",
+    "journal": "",
+    "published_date": "2026-12-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200844/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43200844",
+    "summary": "Understanding the factors associated with COVID-19 booster uptake is vital for public health efforts. Using a Reasoned Action Approach (RAA), this study identifies factors associated with COVID-19 booster uptake. Precursor variables primarily focused on communication sources, including interpersonal communication, psychological reactance, and media exposure (e.g. news and social media). Data were collected from a series of repeated cross-sectional surveys of US adults ages 50+ years old recruited from opt-in panels by SSRS, a survey research firm (n = 1,301). We focused on older adults as they",
+    "date": "2026-12-17",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43196815",
+    "title": "COVID-19 vaccine knowledge, attitudes, trust, and acceptance among dental students, interns, and faculty at King Abdulaziz University, Saudi Arabia: An online cross-sectional survey",
+    "authors": "Farsi NJ, Moumenah MZ, Al Khotany BW et al.",
+    "journal": "",
+    "published_date": "2026-12-16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196815/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43196815",
+    "summary": "We aimed to compare coronavirus disease 2019 (COVID-19) vaccine-related knowledge, attitudes, and practices between dental students/interns and faculty members at King Abdulaziz University, Saudi Arabia. We conducted a cross-sectional survey between January and June 2022, when a booster dose became mandatory to maintain vaccinated status. All enrolled students, interns, and faculty members were invited, via university e-mail and in-class announcements, to complete a self-administered online questionnaire (Google Forms) assessing vaccine-related knowledge (18 items), attitudes, vaccination prac",
+    "date": "2026-12-16",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_851f373912c9e7fe",
     "title": "ACP Backs Updated Vaccination Guidance for Flu, COVID-19, and RSV - Respiratory Therapy",
     "authors": "Respiratory Therapy",
@@ -205,6 +284,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43194693",
+    "title": "Seroepidemiology Study of Measles, Mumps, and Rubella in the Seoul Metropolitan Area, Republic of Korea, 2023",
+    "authors": "Cho Y, Cho EY, Lee A et al.",
+    "journal": "",
+    "published_date": "2026-12-14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194693/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43194693",
+    "summary": "<h4>Background</h4>Seroprevalence studies monitor changes in population immunity and provide evidence for vaccination strategies and public health policies by identifying vulnerable age groups. Republic of Korea has confirmed the elimination of measles and rubella; however, small outbreaks due to imported infections still occur. This study aimed to evaluate changes in the seroepidemiology for measles, mumps, and rubella among the general population in ROK following the Coronavirus disease 2019 pandemic.<h4>Methods</h4>Residual serum samples were collected from individuals undergoing health scr",
+    "date": "2026-12-14",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43181230",
     "title": "Trust and vaccine confidence in four super-ageing societies: insights from the Global Listening Project",
     "authors": "Tomoi H, Buttery AK, Vojtek I et al.",
@@ -258,7 +363,7 @@
   },
   {
     "id": "preprint_PPR1391327",
-    "title": "Evolution-Informed De Novo Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants",
+    "title": "Evolution-Informed  <i>De Novo</i>  Computation-Guided Design of RBD-Based Universal Mucosal Vaccine Strategy Against SARS-CoV-2 Variants",
     "authors": "Varma A, Yadav S, Yadav S et al.",
     "journal": "bioRxiv",
     "published_date": "2026-12-11",
@@ -278,31 +383,6 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_263cc63d9a5d64b5",
-    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-12-10",
-    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-12-10",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -513,6 +593,60 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43159907",
+    "title": "Safety of the adenoviral vector COVID-19 vaccine Jcovden® during pregnancy: results from the COVID-19 vaccines international pregnancy exposure registry (C-VIPER)",
+    "authors": "Wyszynski DF, Renz C, Yost E et al.",
+    "journal": "",
+    "published_date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159907/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43159907",
+    "summary": "<h4>Background</h4>Jcovden is a monovalent, recombinant, replication-incompetent human adenovirus type 26 vector vaccine developed in response to the COVID-19 pandemic. Although several COVID-19 vaccines have been administered to pregnant individuals following authorization, published studies on their safety in pregnancy remain limited.<h4>Methods</h4>The COVID-19 Vaccines International Pregnancy Registry (C-VIPER) is an international, non-interventional, post-marketing cohort study designed to prospectively evaluate pregnancy outcomes and safety following COVID-19 vaccination during pregnancy",
+    "date": "2026-12-09",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": true,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43153864",
+    "title": "Comparative safety of COVID-19 vaccine platforms in South Korea: A population-based retrospective cohort study",
+    "authors": "Kim N, Lee Y, Heo SJ et al.",
+    "journal": "",
+    "published_date": "2026-12-09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153864/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43153864",
+    "summary": "<h4>Background</h4>COVID-19 vaccine platforms show distinct adverse event profiles, and comparative safety assessments across platforms remain limited. Prior studies have reported inconsistent conclusions, plausibly reflecting differences in outcome ascertainment.<h4>Methods</h4>Using the Korean National Health Insurance Service database, we studied 10 million recipients of at least one COVID-19 vaccine between February 2021 and December 2023. Vaccines were classified as mRNA (BNT162b2, mRNA-1273, bivalent formulations) or non-mRNA (adenoviral vector, protein subunit). Individuals who switched",
+    "date": "2026-12-09",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_2f217ff202443ad4",
     "title": "American College of Physicians Backs Flu, COVID-19, and RSV Vaccine Recommendations - Healthline",
     "authors": "Healthline",
@@ -615,50 +749,22 @@
     "pharma": false
   },
   {
-    "id": "pubmed_43159907",
-    "title": "Safety of the adenoviral vector COVID-19 vaccine Jcovden® during pregnancy: results from the COVID-19 vaccines international pregnancy exposure registry (C-VIPER)",
-    "authors": "Wyszynski DF, Renz C, Yost E et al.",
+    "id": "pubmed_PMC13872599",
+    "title": "Marker-specific Patterns of Clinical Autoantibodies in Relation to COVID-19",
+    "authors": "",
     "journal": "",
     "published_date": "2026-12-08",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43159907/",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13872599/",
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
-    "pmid": "43159907",
-    "summary": "<h4>Background</h4>Jcovden is a monovalent, recombinant, replication-incompetent human adenovirus type 26 vector vaccine developed in response to the COVID-19 pandemic. Although several COVID-19 vaccines have been administered to pregnant individuals following authorization, published studies on their safety in pregnancy remain limited.<h4>Methods</h4>The COVID-19 Vaccines International Pregnancy Registry (C-VIPER) is an international, non-interventional, post-marketing cohort study designed to prospectively evaluate pregnancy outcomes and safety following COVID-19 vaccination during pregnancy",
+    "pmid": "PMC13872599",
+    "summary": "",
     "date": "2026-12-08",
     "policy_area": [
-      "population_targeting",
-      "strain_selection"
+      "general_covid"
     ],
     "policy_area_labels": [
-      "Population targeting",
-      "Vaccine strain selection"
-    ],
-    "pregnancy_related": true,
-    "canadian": false,
-    "species": "human",
-    "channel": "journals",
-    "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "pubmed_43153864",
-    "title": "Comparative safety of COVID-19 vaccine platforms in South Korea: A population-based retrospective cohort study",
-    "authors": "Kim N, Lee Y, Heo SJ et al.",
-    "journal": "",
-    "published_date": "2026-12-08",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153864/",
-    "source": "PubMed / Europe PMC",
-    "source_type": "journal_article",
-    "pmid": "43153864",
-    "summary": "<h4>Background</h4>COVID-19 vaccine platforms show distinct adverse event profiles, and comparative safety assessments across platforms remain limited. Prior studies have reported inconsistent conclusions, plausibly reflecting differences in outcome ascertainment.<h4>Methods</h4>Using the Korean National Health Insurance Service database, we studied 10 million recipients of at least one COVID-19 vaccine between February 2021 and December 2023. Vaccines were classified as mRNA (BNT162b2, mRNA-1273, bivalent formulations) or non-mRNA (adenoviral vector, protein subunit). Individuals who switched",
-    "date": "2026-12-08",
-    "policy_area": [
-      "strain_selection"
-    ],
-    "policy_area_labels": [
-      "Vaccine strain selection"
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -852,6 +958,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43148009",
+    "title": "A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron",
+    "authors": "Deng J, Ju C, Ong CP et al.",
+    "journal": "",
+    "published_date": "2026-12-07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148009/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43148009",
+    "summary": "The molecular mechanisms driving the coevolution of virulence and fitness in the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Omicron variant remain unclear. Here, we identified a single substitution (Thr<sup>223</sup>→Ile<sup>223</sup>, T223I) within open reading frame 3a (ORF3a) as a core genetic determinant governing the sustained attenuation and enhanced evolutionary fitness of post-BA.1 Omicron sublineages, where this mutation has remained stably conserved across all subsequent subvariants. ORF3a T223I significantly impaired SARS-CoV-2 replication kinetics and alleviated l",
+    "date": "2026-12-07",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_51e3ba55e44c3cab",
     "title": "Vaccine Integrity Project and AMA Begin Ongoing Review of 2027–28 Flu, COVID-19, and RSV Vaccines - Medical Daily",
     "authors": "Medical Daily",
@@ -988,13 +1120,13 @@
     "title": "A simulation study to assess the performance of three designs in vaccine safety studies",
     "authors": "Xu S, Sy LS, Huang X et al.",
     "journal": "",
-    "published_date": "2026-12-04",
+    "published_date": "2026-12-05",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43142998/",
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43142998",
     "summary": "<h4>Background</h4>Several epidemiologic designs, including the self-controlled case series (SCCS), self-controlled risk interval (SCRI), and the concurrent comparator analysis (CCA), are used for post-marketing vaccine safety surveillance but differ in their handling of confounding, seasonality, and event-dependent vaccination. We compared the performance of SCCS, SCRI, and CCA approaches for seasonal vaccine safety assessment using simulated data based on a large integrated healthcare population.<h4>Methods</h4>We conducted a simulation study using real-world demographic and COVID-19 vaccina",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "policy_area": [
       "booster_frequency"
     ],
@@ -1115,6 +1247,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43131605",
+    "title": "Misclassification bias in severity undermines estimates of COVID-19 vaccine effectiveness: Evidence from a national study",
+    "authors": "Sukik L, Chemaitelly H, Ayoub HH et al.",
+    "journal": "",
+    "published_date": "2026-12-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131605/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43131605",
+    "summary": "<h4>Background</h4>Accurate assessment of vaccine effectiveness against severe COVID-19 is essential for public health decision-making but can be biased by how severity is defined. This study evaluated the impact of different severity definitions on effectiveness estimates of mRNA primary-series COVID-19 vaccination.<h4>Methods</h4>A national, matched, test-negative, case-control study was conducted in Qatar from September 6, 2021, to October 28, 2024. The effectiveness of BNT162b2 and mRNA-1273 vaccines was estimated against three outcomes: (1) SARS-CoV-2-associated hospitalization in acute-c",
+    "date": "2026-12-03",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_54bc9b1adf13a4c5",
     "title": "Where to Get Flu, COVID-19 and RSV Vaccines in Grey-Bruce Before the Holidays - The Owen Sound Current",
     "authors": "The Owen Sound Current",
@@ -1209,6 +1367,32 @@
       "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43125870",
+    "title": "Characteristics associated with COVID-19 vaccine uptake during pregnancy across vaccine recommendation phases in Sweden: a nationwide cohort study",
+    "authors": "Johnson K, Söderling J, Strömdahl S et al.",
+    "journal": "",
+    "published_date": "2026-12-02",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125870/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43125870",
+    "summary": "In Sweden, COVID-19 vaccination recommendations for pregnant women evolved substantially between 2021 and 2025, but whether characteristics associated with vaccination changed over time is unclear. We conducted a nationwide cohort study including 328,543 pregnancies in Sweden to examine maternal characteristics associated with COVID-19 vaccination during pregnancy across four recommendation phases. Sociodemographic disparities widened considerably across phases. Higher educational attainment became increasingly associated with vaccination, while lower uptake became more pronounced among smoker",
+    "date": "2026-12-02",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": true,
     "canadian": false,
     "species": "human",
     "channel": "journals",
@@ -2189,6 +2373,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43110260",
+    "title": "Longitudinal immune responses after Omicron SARS-CoV-2 breakthrough infection in adults with homogeneous or heterologous prime-boost vaccination",
+    "authors": "Li S, Jin P, Jiang H et al.",
+    "journal": "",
+    "published_date": "2026-11-30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110260/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43110260",
+    "summary": "<h4>Objectives</h4>This longitudinal study aimed to characterize the magnitude, breadth, and late post-infection dynamics of SARS-CoV-2-specific immunity between 5 and 11 months after a first breakthrough infection (BTI) during the December 2022 Omicron wave in China and to examine whether these immune trajectories varied across prior vaccination regimens.<h4>Methods</h4>A prospective cohort of 211 adults with a first BTI after three-dose COVID-19 vaccination was followed at 5, 7, 9, and 11 months post-infection. Participants had received three doses of the inactivated vaccine CoronaVac (3CV),",
+    "date": "2026-11-30",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43107906",
     "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
     "authors": "Detoc M, Idrees M, Verrier F et al.",
@@ -2240,6 +2450,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43110949",
+    "title": "Reciprocal association between support for COVID-19 vaccination and vaccination generally among young adults in Canada and France: results from a cross-sectional survey",
+    "authors": "Coulaud PJ, Greyson D, Davalos JR et al.",
+    "journal": "",
+    "published_date": "2026-11-28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110949/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43110949",
+    "summary": "Globally, young adults tend to report less positive attitudes towards COVID-19 vaccines, yet evidence remains limited on how these attitudes may influence their general vaccination attitudes. Our objective was to investigate to what extent attitudes towards COVID-19 vaccines are associated with support for vaccination in general among young adults in Canada and France. A cross-sectional online survey was conducted in July-December 2021 among young adults aged 18-29 in Canada (n = 2129) and France (n = 2063). Two composite scores were created to assess support for both COVID-19 and general vacc",
+    "date": "2026-11-28",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1380329",
     "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
     "authors": "Mehta D, Biron L, Carette J et al.",
@@ -2263,6 +2499,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43103220",
+    "title": "Repeated-dose toxicity and safety pharmacology of the Ad5/35 adenoviral vector COVID-19 vaccine AdCLD-CoV19-1 LP.8.1 in Sprague-Dawley rats and Beagle dogs",
+    "authors": "Park SJ, Kim S, Lee BS et al.",
+    "journal": "",
+    "published_date": "2026-11-27",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103220/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43103220",
+    "summary": "Ongoing SARS-CoV-2 evolution requires re-matching vaccines to circulating variants. AdCLD-CoV19-1 LP.8.1 is an Ad5/35 chimeric adenovirus vector vaccine encoding the spike protein of SARS-CoV-2 LP.8.1. Because a variant-adapted construct still requires confirmatory safety data, we characterized it under Good Laboratory Practice before clinical testing. Sprague-Dawley rats received three intramuscular doses of 5.0 × 10<sup>10</sup> viral particles at two-week intervals followed by a four-week recovery period, and International Council for Harmonisation safety pharmacology endpoints were assesse",
+    "date": "2026-11-27",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -4647,14 +4909,14 @@
   },
   {
     "id": "news_fcaeb0332d671b62",
-    "title": "A vaccine injury initiative, a contested hepatitis B trial, and edited CDC COVID-19 vaccine guidance: The State of US Vaccine Policy - CIDRAP",
+    "title": "A vaccine injury initiative, a contested hepatitis B trial, and edited CDC COVID-19 Vaccine Guidance: The State of U.S. Vaccine Policy - CIDRAP",
     "authors": "CIDRAP",
     "journal": "CIDRAP",
     "published_date": "2026-10-15",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlJJNGhsei03SHFldUdGUERFUlN6ZDBRa1RYR3NzQ0pORW13X0FSOFVzcDZXU2dRa1hFWkVUeWdIZHhFS1FaNWZUYkQtOUZ4THZZWEVoLUhxNHpOYWlFUzJIaXEyQ1JqTXJVaHJyVDE0LURua0pvYjZNd0x6V2NFRUctODlWbkpfN2I3dXRaSFZxRXg1QnU1ZjFfU3pqY1NQSzdGaVlVWFRRc0xuSHk5YXo2dVVMQ293eVctZGpLRFAxSjQ?oc=5",
     "source": "Google News",
     "source_type": "news",
-    "summary": "A vaccine injury initiative, a contested hepatitis B trial, and edited CDC COVID-19 vaccine guidance: The State of US Vaccine Policy &nbsp;&nbsp; CIDRAP",
+    "summary": "A vaccine injury initiative, a contested hepatitis B trial, and edited CDC COVID-19 Vaccine Guidance: The State of U.S. Vaccine Policy &nbsp;&nbsp; CIDRAP",
     "date": "2026-10-15",
     "policy_area": [
       "general_covid"
@@ -5241,6 +5503,31 @@
     "species": "animal",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_1c408abc95b42d9c",
+    "title": "Set for the season: Get immunized for flu and COVID-19 - Fraser Health",
+    "authors": "Fraser Health",
+    "journal": "Fraser Health",
+    "published_date": "2026-10-07",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTZvWGRTTDlHWnA5RlZGUG1QeVlRdHhnYldIM21teHM5MjQxVTR4Q0NoSERsVk4zWlIzVDZtdTlZbTkyY0l0QUpielBManVucmNIOTNKaDNUcUhIUU5DaTdrN21xQkUxTWZtckRiWmNpbVZ1NGdLa2k2ZVdwR3Z6eUtlRndPV1RMRUlMUlJkRjE0d2ZqUXBjTjNiMXl6Zw?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Set for the season: Get immunized for flu and COVID-19 &nbsp;&nbsp; Fraser Health",
+    "date": "2026-10-07",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -10303,6 +10590,36 @@
     "pharma": false
   },
   {
+    "id": "ct_NCT06409663",
+    "title": "A Strain Change Study for SARS-CoV-2 rS Vaccines",
+    "authors": "Novavax",
+    "journal": "ClinicalTrials.gov · PHASE3",
+    "published_date": "2024-10-14",
+    "url": "https://clinicaltrials.gov/study/NCT06409663",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The present study aims to investigate the safety and immunogenicity of the Novavax JN.1 subvariant vaccine SARS-CoV-2 rS adjuvanted with Matrix-M (NVX CoV2705) in previously vaccinated adults. A descriptive comparison will be made with participants who received the prior authorized vaccine NVX-CoV2601 in an earlier study (2019nCoV-313).",
+    "extra": {
+      "nct_id": "NCT06409663",
+      "status": "COMPLETED",
+      "phase": "PHASE3"
+    },
+    "date": "2024-10-14",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "ct_NCT06672055",
     "title": "A Study to Evaluate VXA-CoV2-3.3 COVID-19 Vaccine Against Currently Approved/Authorized mRNA COVID-19 Injectable Booster Vaccine in Adults Previously Immunized Against COVID-19 Infection",
     "authors": "Vaxart",
@@ -12036,6 +12353,38 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT07408297",
+    "title": "Evaluating Safety and Immune Response of Janssen, Moderna, Pfizer/BNT, and Novavax COVID-19 Vaccines for Same and Mixed Boosters in Adolescents and Adults Aged 12-64 With and Without HIV in Kenya, DRC, and Rwanda",
+    "authors": "Victoria Biomedical Research Institute",
+    "journal": "ClinicalTrials.gov · PHASE2",
+    "published_date": "2022-05-18",
+    "url": "https://clinicaltrials.gov/study/NCT07408297",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) is a novel coronavirus that emerged in the human population in Wuhan City, Hubei Province, China in December 2019. As of Jan 2022, there are over 328 million SARS-CoV-2 case worldwide and over 5.54 million deaths as a result of infection with SARS-CoV-2 (COVID-19). According to WHO Situation Report on 17 January 2022, Africa has 7 million confirmed cases with over 160, 804 deaths. The COVID-19 pandemic has caused global suffering, mortality, and severe economic pressures. There is thus a continued urgent global need to develop effect",
+    "extra": {
+      "nct_id": "NCT07408297",
+      "status": "COMPLETED",
+      "phase": "PHASE2"
+    },
+    "date": "2022-05-18",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
     "reviewed": false,
     "pharma": false
   },
