@@ -107,6 +107,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43206689",
+    "title": "COVID-19 vaccination and liver disease in American adults: A cross-sectional study with a negative-control time-series analysis. ",
+    "authors": "Chang X, Ye F, Zhang X et al.",
+    "journal": "",
+    "published_date": "2026-12-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206689/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43206689",
+    "summary": "This study evaluated the association between COVID-19 vaccination and the prevalence of liver diseases, and assessed post-vaccine liver diseases mortality trends in American adults. We analyzed 2021 and 2024 National Health Interview Survey data from 50,005 American adults to estimate adjusted odds ratios (aORs) for the association between COVID-19 vaccination and the self-reported prevalence of composite liver disease, with cirrhosis/chronic liver and hepatitis as sensitivity outcomes. An interrupted time series analysis of CDC WONDER mortality data (2015-2023) was conducted using inguinal he",
+    "date": "2026-12-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43196815",
     "title": "COVID-19 vaccine knowledge, attitudes, trust, and acceptance among dental students, interns, and faculty at King Abdulaziz University, Saudi Arabia: An online cross-sectional survey",
     "authors": "Farsi NJ, Moumenah MZ, Al Khotany BW et al.",
@@ -129,6 +155,31 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1397325",
+    "title": "Evaluation of factors influencing surveillance for adverse events of special interest following coronavirus disease 2019 immunization in Kenya",
+    "authors": "Okore W, Sang S, Matano A et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-12-16",
+    "url": "https://europepmc.org/article/PPR/PPR1397325",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Adverse events of special interest (AESI) such as myocarditis, pericarditis, and thrombosis with thrombocytopenia syndrome have been associated with Coronavirus Disease 2019 (COVID-19) vaccines. The factors that influence the timely and systematic identification of AESIs in low- and middle-income countries (LMICs) are not well understood. The aim of this study was to explore the individual, community, organizational and policy factors that facilitate or impede AESI investigations in Kenya. We recruited participants with diverse socio-demographic backgrounds and experiences in adverse events su",
+    "date": "2026-12-16",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -1273,6 +1324,31 @@
     "pharma": false
   },
   {
+    "id": "news_9bbb4d93e527c9c9",
+    "title": "Epidemiology of COVID-19 in England, July to December 2025 - GOV.UK",
+    "authors": "GOV.UK",
+    "journal": "GOV.UK",
+    "published_date": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVVKb0ZjOUl5VGZZenQyQ1NiYmlWMnVVakcwMXNWekdkWDMxQWlSRHNxUy1ZUDVVaEdlQ3FtUTdBbEVNM1pOYWdHMzBXdThjdVRZOHBSOHBDV3hTOTAxZ011R2s5dUUyNGlaNENlZEdNdGpJUDc2NEE0ekM0Mi1NckRfbDZsa0ZyVFp5YXlCcWdQdktqaUl5VkhiZk5hZm9pdGNZVndCRm0wa0p1YXZBcEkxakF2ZDJWTHl0NEc1OFZDUmVFODVjTlBNeU5aZDhFZFE?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Epidemiology of COVID-19 in England, July to December 2025 &nbsp;&nbsp; GOV.UK",
+    "date": "2026-12-03",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_54bc9b1adf13a4c5",
     "title": "Where to Get Flu, COVID-19 and RSV Vaccines in Grey-Bruce Before the Holidays - The Owen Sound Current",
     "authors": "The Owen Sound Current",
@@ -2345,6 +2421,84 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43203634",
+    "title": "Abstract Supplement: Clinical Manifestations. ",
+    "authors": "Yang Y, Sorkpor K, Lane B et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203634/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43203634",
+    "summary": "COVID-19 vaccines greatly reduce severe illness and death, while individuals with Alzheimer's disease and related dementias or mild cognitive impairment (ADRD/MCI) remain at high risk for long COVID symptoms after pandemic. This retrospective cohort study utilized data collected from the NIH All of Us Research Program. Eligible adults with a full COVID-19 vaccination series between 12/14/2020 and 07/01/2022 were included. The study population consisted of individuals diagnosed with ADRD/MCI, and a reference group of individuals without ADRD/MCI. The primary outcome was the post-vaccination pro",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43202408",
+    "title": "Hospitalization Patterns and Clinical Outcomes Associated With Respiratory Syncytial Virus, Influenza Virus, and SARS-CoV-2 Among Older Adults: A Population-Based Study",
+    "authors": "Zhang K, Li X, Leung D et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202408/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43202408",
+    "summary": "<h4>Background</h4>The COVID-19 pandemic disrupted the circulation of major respiratory viruses, but longer-term post-pandemic burden of respiratory syncytial virus (RSV) among older adults remains incompletely understood. Unlike influenza and COVID-19, RSV prevention among older adults remains limited in many settings. Population-based comparisons of post-pandemic burden and clinical severity are needed.<h4>Methods</h4>We conducted a retrospective cohort study of adults aged ≥ 60 years using a territory-wide public hospital database from 2015 to 2025. Hospitalizations with RSV, influenza viru",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43197573",
+    "title": "Characterizing the evolutionary changes in SARS-CoV-2 neurovirulence",
+    "authors": "Jones LM, Hantabal J, Havins L et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197573/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43197573",
+    "summary": "SARS-CoV-2 is the aetiological agent of COVID-19, a disease responsible for a worldwide pandemic and considerable mortality and morbidity. Like other coronaviruses, it has been previously linked with a neurological tropism, although the exact virological and cellular mechanisms underpinning these infections remain under-studied. Here, we demonstrate that not only is SARS-CoV-2 neurovirulent, we show that it can specifically infect and replicate within neurons and astrocytes but is non-infectious in microglial cells. We also observe significant differences in levels of infection and neuronal re",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -2813,6 +2967,36 @@
     "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT07951970",
+    "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
+    "authors": "ModernaTX, Inc.",
+    "journal": "ClinicalTrials.gov · PHASE4",
+    "published_date": "2026-11-20",
+    "url": "https://clinicaltrials.gov/study/NCT07951970",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "Evaluates the safety and immunogenicity of mRNA-1273 formulation in individuals aged ≥6 months to \\<12 years",
+    "extra": {
+      "nct_id": "NCT07951970",
+      "status": "RECRUITING",
+      "phase": "PHASE4"
+    },
+    "date": "2026-11-20",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
     "reviewed": false,
     "pharma": false
   },
@@ -8235,16 +8419,16 @@
     "pharma": false
   },
   {
-    "id": "news_9bbb4d93e527c9c9",
-    "title": "Epidemiology of COVID-19 in England, July to December 2025 - GOV.UK",
-    "authors": "GOV.UK",
-    "journal": "GOV.UK",
-    "published_date": "2026-06-25",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVVKb0ZjOUl5VGZZenQyQ1NiYmlWMnVVakcwMXNWekdkWDMxQWlSRHNxUy1ZUDVVaEdlQ3FtUTdBbEVNM1pOYWdHMzBXdThjdVRZOHBSOHBDV3hTOTAxZ011R2s5dUUyNGlaNENlZEdNdGpJUDc2NEE0ekM0Mi1NckRfbDZsa0ZyVFp5YXlCcWdQdktqaUl5VkhiZk5hZm9pdGNZVndCRm0wa0p1YXZBcEkxakF2ZDJWTHl0NEc1OFZDUmVFODVjTlBNeU5aZDhFZFE?oc=5",
+    "id": "news_37cc7a0823d5316f",
+    "title": "COVID-19 vaccination surveillance in Northern Ireland: Autumn 2025 - HSC Public Health Agency",
+    "authors": "HSC Public Health Agency",
+    "journal": "HSC Public Health Agency",
+    "published_date": "2026-06-26",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUlCMjI4WU4weDJGNW84RlBDalhVVWFPR1NMQXF3dHlNRUNfYVVoeHd1Q1hoa1VpR21ZSXBvaEsxX1RZWnR2aXpjLWkwaEotU00zcEdGRDNqNWRXbkJZRXdQSW5QUi04Y1A4RHJIOFJTR1VROWM1ak15U3NyeHQycTFyQVF2M0RCQmNiaTZBM1BGbTFoYjJCRlR5Nl9xUQ?oc=5",
     "source": "Google News",
     "source_type": "news",
-    "summary": "Epidemiology of COVID-19 in England, July to December 2025 &nbsp;&nbsp; GOV.UK",
-    "date": "2026-06-25",
+    "summary": "COVID-19 vaccination surveillance in Northern Ireland: Autumn 2025 &nbsp;&nbsp; HSC Public Health Agency",
+    "date": "2026-06-26",
     "policy_area": [
       "general_covid"
     ],
@@ -11889,6 +12073,36 @@
       "phase": ""
     },
     "date": "2023-01-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT05769023",
+    "title": "A Spatial Analysis of Hotspots and Targeted Injection Settings Pilot Intervention for HIV Prevention Among People Who Inject Drugs",
+    "authors": "Johns Hopkins Bloomberg School of Public Health",
+    "journal": "ClinicalTrials.gov · NA",
+    "published_date": "2023-01-01",
+    "url": "https://clinicaltrials.gov/study/NCT05769023",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "Conduct a study of people who use drugs (PWUD) perceptions of and access to COVID-19 vaccines as well as reasons for vaccine hesitancy/barriers",
+    "extra": {
+      "nct_id": "NCT05769023",
+      "status": "COMPLETED",
+      "phase": "NA"
+    },
+    "date": "2023-01-01",
     "policy_area": [
       "general_covid"
     ],
