@@ -108,7 +108,7 @@
   },
   {
     "id": "pubmed_43206689",
-    "title": "COVID-19 vaccination and liver disease in American adults: A cross-sectional study with a negative-control time-series analysis. ",
+    "title": "COVID-19 vaccination and liver disease in American adults: A cross-sectional study with a negative-control time-series analysis",
     "authors": "Chang X, Ye F, Zhang X et al.",
     "journal": "",
     "published_date": "2026-12-17",
@@ -117,6 +117,32 @@
     "source_type": "journal_article",
     "pmid": "43206689",
     "summary": "This study evaluated the association between COVID-19 vaccination and the prevalence of liver diseases, and assessed post-vaccine liver diseases mortality trends in American adults. We analyzed 2021 and 2024 National Health Interview Survey data from 50,005 American adults to estimate adjusted odds ratios (aORs) for the association between COVID-19 vaccination and the self-reported prevalence of composite liver disease, with cirrhosis/chronic liver and hepatitis as sensitivity outcomes. An interrupted time series analysis of CDC WONDER mortality data (2015-2023) was conducted using inguinal he",
+    "date": "2026-12-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43206098",
+    "title": "Detection and characterization of single SARS-CoV-2 viral particles by flow virometry",
+    "authors": "Jungbauer-Groznica M, Commere PH, Planchais C et al.",
+    "journal": "",
+    "published_date": "2026-12-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206098/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43206098",
+    "summary": "Virus-infected cells release viral particles with variable protein content, which might be infectious or not. Deciphering this heterogeneity remains a challenge. We adapted flow virometry to detect and phenotype severe acute respiratory syndrome coronavirus 2 particles. In supernatants of infected cells, we detected particles of 70-100 nm whose appearance was associated with the increase in viral RNA and infectivity, and which disappeared upon heat or detergent inactivation. Using monoclonal antibodies and dyes for lipid membranes and nucleic acids, we detected the spike glycoprotein, the lipi",
     "date": "2026-12-17",
     "policy_area": [
       "general_covid"

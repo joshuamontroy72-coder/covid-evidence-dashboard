@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T17:22:33.958797+00:00",
-  "total": 525,
+  "updated_at": "2026-12-19T16:32:59.973814+00:00",
+  "total": 526,
   "channels": [
     {
       "id": "journals",
       "label": "Journals (PubMed / Europe PMC)",
       "icon": "📄",
-      "count": 179
+      "count": 180
     },
     {
       "id": "preprints",
@@ -70,51 +70,51 @@
     {
       "id": "general_covid",
       "label": "General COVID-19 vaccines",
-      "count": 246
+      "count": 247
     }
   ],
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
       "fetched": 140,
-      "kept": 48,
+      "kept": 47,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:13.818149+00:00"
+      "fetched_at": "2026-12-19T16:31:49.783373+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
       "fetched": 80,
-      "kept": 54,
+      "kept": 53,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:16.317001+00:00"
+      "fetched_at": "2026-12-19T16:32:25.717858+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 70,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:16.574012+00:00"
+      "fetched_at": "2026-12-19T16:32:25.870558+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:17.129144+00:00"
+      "fetched_at": "2026-12-19T16:32:26.254075+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
       "fetched": 50,
       "kept": 9,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:28.098967+00:00"
+      "fetched_at": "2026-12-19T16:32:56.167233+00:00"
     },
     {
       "source": "Google News",
-      "fetched": 81,
+      "fetched": 79,
       "kept": 33,
       "error": null,
-      "fetched_at": "2026-12-18T17:22:30.994437+00:00"
+      "fetched_at": "2026-12-19T16:32:59.211745+00:00"
     }
   ]
 }
