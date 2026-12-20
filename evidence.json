@@ -54,6 +54,56 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1398347",
+    "title": "Case-ascertained household study of SARS-CoV-2 transmission across the pre-vaccine to vaccine era in Southeast Michigan, 2020–2022",
+    "authors": "Uelmen JA, Svenson EL, Gibes S et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-12-18",
+    "url": "https://europepmc.org/article/PPR/PPR1398347",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "Although challenging to conduct, case-ascertained household studies offer a consistent setting for comparative studies of transmission as the pandemic evolved from pre-vaccination circulation to infection in the context of high vaccination rates. MHome, a case-ascertained household study in Southeast Michigan, was established in 2020 to characterize household transmission across multiple SARS-CoV-2 variants and rising vaccination coverage. From November 18, 2020, to March 1, 2022, 149 symptomatic, PCR-positive index cases identified at the University of Michigan Health System and their 222 hou",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1398313",
+    "title": "XFG-directed COVID-19 mRNA vaccination boosts serum neutralization of all currently dominant SARS-CoV-2 variants",
+    "authors": "Silva AK, Daniel K, Hong H et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-12-18",
+    "url": "https://europepmc.org/article/PPR/PPR1398313",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "In August 2026, the U.S. Food and Drug Administration approved updated mRNA COVID-19 vaccines targeting the XFG strain of SARS-CoV-2, the sublineage that was most dominant several months prior (XFG MV). However, current reported human infections are now explained by a dynamic mixture of dominant SARS-CoV-2 variants, including XFG subvariants ST.1, SW.2.1, and TA.1; NB.1.8.1 sublineages, most notably PQ.16.1.1; the XFJ-derived subvariant RW.1.1; and the saltatory JN.1 subvariant PJ.2.1; all competing against earlier variants, including the highly divergent BA.3.2.2. It is essential to understan",
+    "date": "2026-12-18",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_263cc63d9a5d64b5",
     "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
     "authors": "UKHSA",
@@ -206,6 +256,31 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_8199242802d58fa5",
+    "title": "COVID-19 Vaccination Dashboard | COVIDVaxView - Centers for Disease Control and Prevention | CDC (.gov)",
+    "authors": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "journal": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_date": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNXZjQ1E5bHVRLVRTUlRodE41dkpCZlFDaGUzYUtJek0zRlpUUjlVYThnSENCZEdxY05rWXhPRUllR21tTEhZM0R2cEdMUTUybVVmbzVOeDFEUWE1Nk44MW9SUVlxdWk3bGt0Zg?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19 Vaccination Dashboard | COVIDVaxView &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
+    "date": "2026-12-16",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -3099,31 +3174,6 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "news_8199242802d58fa5",
-    "title": "COVID-19 Vaccination Dashboard | COVIDVaxView - Centers for Disease Control and Prevention | CDC (.gov)",
-    "authors": "Centers for Disease Control and Prevention | CDC (.gov)",
-    "journal": "Centers for Disease Control and Prevention | CDC (.gov)",
-    "published_date": "2026-11-19",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNXZjQ1E5bHVRLVRTUlRodE41dkpCZlFDaGUzYUtJek0zRlpUUjlVYThnSENCZEdxY05rWXhPRUllR21tTEhZM0R2cEdMUTUybVVmbzVOeDFEUWE1Nk44MW9SUVlxdWk3bGt0Zg?oc=5",
-    "source": "Google News",
-    "source_type": "news",
-    "summary": "COVID-19 Vaccination Dashboard | COVIDVaxView &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
-    "date": "2026-11-19",
-    "policy_area": [
-      "general_covid"
-    ],
-    "policy_area_labels": [
-      "General COVID-19 vaccines"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "news",
-    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -13756,6 +13806,31 @@
     "species": "human",
     "channel": "who_sage",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_1bc0973df605b25d",
+    "title": "WHO SAGE Seasonal Influenza Vaccination Recommendations during the COVID-19 Pandemic - World Health Organization (WHO)",
+    "authors": "World Health Organization (WHO)",
+    "journal": "World Health Organization (WHO)",
+    "published_date": "2020-09-21",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmVBVERtRjNib0s1dVNWUXdSV2pqSVE3YkstdmRxM1lPeEJoMlgzRHpKVGF6UlFWbHk2VllhdzZLU21MbHJuNFlfZ2dlWExaOGJWN1RkTWdtTmhndndRVWxpZWprOFFsNHRsNlIwVmFrcldvNU1BbS1kSDhsamlGRlFsc1A0NnBQZzFfVzAtWmFkenJrX3d3b0otM3pCY2JaSklKcEpTUTktZldnTTRsajRNX0dqTmJXTUJTOE1tZ3BkR2s?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO SAGE Seasonal Influenza Vaccination Recommendations during the COVID-19 Pandemic &nbsp;&nbsp; World Health Organization (WHO)",
+    "date": "2020-09-21",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
