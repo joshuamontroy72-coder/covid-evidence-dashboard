@@ -54,6 +54,84 @@
     "pharma": false
   },
   {
+    "id": "rss_a2ba892c245b731f",
+    "title": "National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-21",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-21",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43216370",
+    "title": "Reactogenicity of three COVID-19 vaccines and influenza vaccination timing in older adults, 2024-2025",
+    "authors": "Kawai N, Ikematsu H, Bando T et al.",
+    "journal": "",
+    "published_date": "2026-12-19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216370/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43216370",
+    "summary": "<h4>Introduction</h4>We compared reactogenicity across three COVID-19 vaccine products in adults aged ≥65 years in Japan during the 2024-2025 season and examined its association with same-day influenza vaccination.<h4>Methods</h4>This prospective diary-based study included 257 outpatients from seven clinics who received both COVID-19 and influenza vaccines between October 1 and December 31, 2024. Participants recorded four systemic and six local reactions for 7 days after COVID-19 vaccination. Multivariable logistic regression assessed associations of vaccine product and same-day versus differ",
+    "date": "2026-12-19",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1398695",
+    "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
+    "authors": "Sasidharan S, Sokhanran P, Hsueh SC et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-12-19",
+    "url": "https://europepmc.org/article/PPR/PPR1398695",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention. However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape. An alternative strategy is to redirect immune responses toward conserved, functionally important spike regions, enabling pan-β-coronavirus protection. Toward this goal, we developed AI-Engineered Grafted Immunogen Scaffolds (AEGIS): de novo-designed proteins presenting native conformations of two functiona",
+    "date": "2026-12-19",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1398347",
     "title": "Case-ascertained household study of SARS-CoV-2 transmission across the pre-vaccine to vaccine era in Southeast Michigan, 2020–2022",
     "authors": "Uelmen JA, Svenson EL, Gibes S et al.",
@@ -638,6 +716,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43217396",
+    "title": "CCR10-regulated mucosal immune responses support restoration of lung tissue homeostasis after SARS-CoV-2 infection",
+    "authors": "Garcia J, Todd AW, Tumanov AV et al.",
+    "journal": "",
+    "published_date": "2026-12-10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217396/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43217396",
+    "summary": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection can cause severe lung damage in some patients with COVID-19 associated with dysregulated immune activation. Severity of the symptoms correlated with levels of mucosa-homing CCR10<sup>+</sup> immunoglobulin A antibody-secreting cells (IgA-ASCs) while recovery was linked to expansion of CCR10<sup>+</sup> type 2 innate lymphoid cells (ILC2s). However, the exact roles of CCR10-regulated mucosal immune responses in SARS-CoV-2 infection and pathology are not clear. Here, we addressed these questions using CCR10-knockout (KO) mice",
+    "date": "2026-12-10",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1284,6 +1388,32 @@
     ],
     "policy_area_labels": [
       "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43143222",
+    "title": "Spike S2-reactive human monoclonal antibodies from a SARS-CoV-2 convalescent donor show Fc mediated activity without detectable pseudovirus neutralization",
+    "authors": "Mothudi K, Mkhize NN, Mjokane N et al.",
+    "journal": "",
+    "published_date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143222/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43143222",
+    "summary": "Human monoclonal antibodies recovered from convalescent individuals provide insight into the specificity and functional breadth of antibody responses following SARS-CoV-2 infection. Here, we characterized Spike glycoprotein-reactive monoclonal antibodies isolated from an unvaccinated SARS-CoV-2 convalescent donor sampled during South Africa's Beta-dominant epidemic wave. Donor serum showed higher ELISA reactivity to SARS-CoV-2 wild-type (WT) Spike glycoprotein than to the WT receptor-binding domain under the assay conditions used and displayed only weak pseudovirus neutralization against SARS-",
+    "date": "2026-12-05",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -2600,6 +2730,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43215741",
+    "title": "Abstract Supplement: Public Health",
+    "authors": "Wong R",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215741/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43215741",
+    "summary": "<h4>Background</h4>Preliminary evidence indicates COVID-19 infection is associated with elevated cognitive impairment risk. Theorized mechanistic pathways include blood-brain barrier disruption and neuroinflammation. Prior research on this topic has relied on retrospective designs, inadequate follow-up, and unresolved confounding. Our present study addresses these issues using prospective data to examine whether year of COVID-19 diagnosis is associated with incident dementia, and how this relationship varies by when COVID-19 vaccination was administered.<h4>Methods</h4>We analyzed three years ",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -2731,6 +2887,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43112789",
+    "title": "Integrating human behavior and membrane computing in epidemiological models",
+    "authors": "Fareed MM, Valcamonica D, d'Onofrio A et al.",
+    "journal": "",
+    "published_date": "2026-11-28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112789/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43112789",
+    "summary": "The intersection of human behavior modeling and epidemiology is crucial for understanding infectious disease dynamics and control. This is particularly important for childhood epidemic outbreaks and the COVID-19 pandemic. This work considers an epidemiological model derived from the principles of membrane computing, inspired by epidemiological processes, to analyze the complex interactions between societal behavior, human decision-making, and disease transmission. The model is structured hierarchically with Eco-Membranes, Province-Membranes, and Place-Membranes, enabling the simulation of dive",
+    "date": "2026-11-28",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1380329",
     "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
     "authors": "Mehta D, Biron L, Carette J et al.",
@@ -2780,31 +2962,6 @@
     "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_a2ba892c245b731f",
-    "title": "National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-11-26",
-    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-11-26",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -8163,7 +8320,7 @@
     "summary": "The purpose of this study is to learn about the safety and effects of an updated COVID-19 vaccine (called BNT162b2) in adults 18 to 64 years of age.\n\nThis study is seeking participants who:\n\n* are medically stable\n* have not had a recent COVID-19 infection\n* have not had a recent vaccination\n* do not have medical conditions that increase their risk of complications from COVID-19\n\nAll participants in this study will randomly receive 1 injection into their arm of either:\n\n* BNT162b2 vaccine which targets COVID-19 and is selected for the 2026-2027 COVID-19 season, or\n* Tdap vaccine which targets ",
     "extra": {
       "nct_id": "NCT07730450",
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "phase": "PHASE4"
     },
     "date": "2026-07-23",
