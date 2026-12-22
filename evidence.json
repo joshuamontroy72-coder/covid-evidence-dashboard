@@ -54,6 +54,31 @@
     "pharma": false
   },
   {
+    "id": "news_e0e82821df13fd47",
+    "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance - The American Journal of Managed Care",
+    "authors": "The American Journal of Managed Care",
+    "journal": "The American Journal of Managed Care",
+    "published_date": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGs2VUhPUnptbWh3N1dtazZnQmxIem4zRUFYY3VYRXZnS3JHTnJrN3dlMWQ5anRNdXR1WGhBTkU4UF95QVRGRkZuYm03SURSTHZGOWJsbFNHcGlONWozU0hDcTd4VG01V0VhZ21ONFpzQ2s5eFVaVU01bm9wNGdMNEY3V29qbnpmU0JnQjFMVQ?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance &nbsp;&nbsp; The American Journal of Managed Care",
+    "date": "2026-12-22",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_a2ba892c245b731f",
     "title": "National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
     "authors": "UKHSA",
@@ -75,6 +100,31 @@
     "species": "human",
     "channel": "nitag",
     "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1399765",
+    "title": "COVID-19 vaccine effectiveness among children and adolescents in Japan: a target trial emulation",
+    "authors": "Lumangaya C, Abbas K, Suzuki M et al.",
+    "journal": "Research Square",
+    "published_date": "2026-12-21",
+    "url": "https://europepmc.org/article/PPR/PPR1399765",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<title>Abstract</title>  <p>Background  Target trial emulation enables estimation of vaccine effectiveness using electronic health registries of patient data by emulating a hypothetical randomised controlled trial. Our study aimed to estimate COVID-19 vaccine effectiveness among children and adolescents in Japan using target trial emulation. Methods  Using three national registries, we estimated the COVID-19 vaccine effectiveness for 12-17-year-old adolescents and 5-11-year-old children in Japan. Vaccinated individuals were matched 1:1 with unvaccinated controls based on age, sex, and city of ",
+    "date": "2026-12-21",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -3870,6 +3920,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43214746",
+    "title": "Combination TLR7/8 and RIG-I agonist adjuvant reverses allergic sensitization in mice and prevents aggravated influenza infection",
+    "authors": "García-Bernalt Diego J, Burgess E, Chang LA et al.",
+    "journal": "",
+    "published_date": "2026-11-10",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214746/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43214746",
+    "summary": "Allergen-specific immunotherapy (AIT) can benefit from adjuvants as most allergens are poorly immunogenic. We previously evaluated an amphiphilic TLR7/8 agonist (IMDQ) and a RIG-I agonist (SDI) for adjuvant activity for influenza and SARS-CoV-2 vaccines. Here, we use these adjuvants for sensitization using the ovalbumin (OVA) asthmatic allergic model followed by in-depth immune profiling. We assess their immune skewing and tolerance-inducing capacities in OVA-sensitized mice with different genetic backgrounds (C57BL/6 <i>vs.</i> BALB/c). We also evaluate their effect in an antigenically unrela",
+    "date": "2026-11-10",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -13378,6 +13454,31 @@
     "species": "human",
     "channel": "trials",
     "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_919b06db88454192",
+    "title": "Interim statement on booster doses for COVID-19 vaccination - World Health Organization (WHO)",
+    "authors": "World Health Organization (WHO)",
+    "journal": "World Health Organization (WHO)",
+    "published_date": "2021-10-04",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSmM1MkV3MFo2bzJnbC1aTFM0emNTbHJrUE0tT3Bael81YTBOdlVPcVQ1SDBpaXRiRUdPdmZBbkdwbFp1cG9scnFSLWc4UzE1VEVwYWx2SEtsVGJwdGdIX3NNeGdjdjN6WVlNUGpFT1VnNUdNU3dPYXJkazRlZUlmMVBiVGFTUFlZZUJva25XUUFxdl9kRE8yZWoyZ2labzFOYXc?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Interim statement on booster doses for COVID-19 vaccination &nbsp;&nbsp; World Health Organization (WHO)",
+    "date": "2021-10-04",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
