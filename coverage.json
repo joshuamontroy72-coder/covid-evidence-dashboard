@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T18:46:17.935361+00:00",
-  "total": 539,
+  "updated_at": "2026-12-23T18:39:04.880882+00:00",
+  "total": 543,
   "channels": [
     {
       "id": "journals",
       "label": "Journals (PubMed / Europe PMC)",
       "icon": "📄",
-      "count": 186
+      "count": 189
     },
     {
       "id": "preprints",
       "label": "Preprints (medRxiv / bioRxiv)",
       "icon": "📋",
-      "count": 97
+      "count": 98
     },
     {
       "id": "trials",
@@ -70,51 +70,51 @@
     {
       "id": "general_covid",
       "label": "General COVID-19 vaccines",
-      "count": 253
+      "count": 257
     }
   ],
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
-      "fetched": 134,
-      "kept": 44,
+      "fetched": 135,
+      "kept": 45,
       "error": null,
-      "fetched_at": "2026-12-22T18:44:00.287526+00:00"
+      "fetched_at": "2026-12-23T18:38:43.334084+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
       "fetched": 80,
-      "kept": 57,
+      "kept": 58,
       "error": null,
-      "fetched_at": "2026-12-22T18:44:00.929341+00:00"
+      "fetched_at": "2026-12-23T18:38:46.735729+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 70,
       "error": null,
-      "fetched_at": "2026-12-22T18:44:01.176383+00:00"
+      "fetched_at": "2026-12-23T18:38:46.881452+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-22T18:46:02.449585+00:00"
+      "fetched_at": "2026-12-23T18:38:47.431900+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
-      "fetched": 50,
-      "kept": 10,
+      "fetched": 10,
+      "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-22T18:46:13.998189+00:00"
+      "fetched_at": "2026-12-23T18:39:00.138194+00:00"
     },
     {
       "source": "Google News",
-      "fetched": 79,
-      "kept": 33,
+      "fetched": 54,
+      "kept": 22,
       "error": null,
-      "fetched_at": "2026-12-22T18:46:17.113864+00:00"
+      "fetched_at": "2026-12-23T18:39:02.914443+00:00"
     }
   ]
 }

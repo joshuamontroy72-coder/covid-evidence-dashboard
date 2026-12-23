@@ -129,6 +129,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43223924",
+    "title": "Heptad repeat refolding orchestrates stepwise S1 shedding during SARS-CoV-2 spike activation",
+    "authors": "Yu S, Ran W, Tao H et al.",
+    "journal": "",
+    "published_date": "2026-12-21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223924/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43223924",
+    "summary": "The spike protein, consisting of S1 and S2 subunits, is a key determinant of SARS-CoV-2 viral entry. The S1 subunit recognizes the host cell receptor, triggering structural rearrangement of the S2 subunit to mediate membrane fusion. While the rearrangements and function of S2 are relatively well-characterized, the dynamics of the S1 subunit and its functional consequences beyond receptor binding remain a significant gap. By isolating soluble proteins from infectious supernatants, we uncovered that SARS-CoV-2 infection drove the active release of spike S1 from infected cells in vitro and murine",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43216370",
     "title": "Reactogenicity of three COVID-19 vaccines and influenza vaccination timing in older adults, 2024-2025",
     "authors": "Kawai N, Ikematsu H, Bando T et al.",
@@ -5094,6 +5120,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1349134",
+    "title": "Multiviral RBD-decorated chimpanzee adenoviral vaccine elicits broad neutralizing immunity against diverse betacoronaviruses",
+    "authors": "Charlton BG, D’Agostino R, Russell RA et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-10-23",
+    "url": "https://europepmc.org/article/PPR/PPR1349134",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Summary</h4>  The requirement for COVID-19 vaccines to be continually updated has highlighted a need for coronavirus vaccines offering broader protective immunity. Adenovirus (Ad) vector vaccines induce potent T-cell responses in humans, but homologous boosting of vaccine-specific antibody responses is often modest compared to other technologies including protein nanoparticles. Here, we designed a next-generation betacoronavirus vaccine by using DogTag/DogCatcher protein superglue to attach receptor binding domain (RBD) antigens from diverse betacoronaviruses to the capsid surface of a chi",
+    "date": "2026-10-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_42910459",
     "title": "Exploring booster vaccine hesitancy: evidence from the COVID-19 in Hong Kong",
     "authors": "Jin J, Lai DWL, Yan E",
@@ -9184,6 +9235,32 @@
     "pharma": false
   },
   {
+    "id": "pubmed_42085590",
+    "title": "The burden of COVID-19 in hospitalized people with diabetes mellitus in Brazil: Insights from four years of the pandemic",
+    "authors": "Camargo TM, Siqueira BA, Marques LFA et al.",
+    "journal": "",
+    "published_date": "2026-05-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42085590/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "42085590",
+    "summary": "<h4>Aims</h4>Coronavirus disease 2019 (COVID-19), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), is more severe in people with diabetes mellitus due to immune dysfunction, exacerbated inflammation and increased risk of co-morbidities and mortality. In this context, this study aims to analyse the epidemiological profile of hospitalized people with diabetes mellitus and COVID-19 in Brazil over 4 years of the pandemic.<h4>Methods</h4>The epidemiological analysis was conducted using data from the Open-Data-SUS (Sistema Único de Saúde, Brazilian Unified Health System) platf",
+    "date": "2026-05-05",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_2f8771f4a027c1b3",
     "title": "COVID-19 Vaccine Update: What Employers Should Know - Brown & Brown",
     "authors": "Brown & Brown",
@@ -9305,6 +9382,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_41871162",
+    "title": "A Brief Motivational Enhancement Intervention to Promote COVID-19 Testing and Vaccination Among People Who Inject Drugs: A Randomized Controlled Trial of Connect2Test",
+    "authors": "Mauricio AM, Cioffi CC, Gau JM et al.",
+    "journal": "",
+    "published_date": "2026-03-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41871162/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "41871162",
+    "summary": "PurposeTo examine the incremental effectiveness and costs of a motivational enhancement intervention, Connect2Test, embedded in syringe service programs (SSPs) on COVID-19 testing and vaccination uptake among people who inject drugs (PWID).DesignTwo-arm randomized controlled trial.SettingSSPs in Oregon.SamplePWID (n = 349) receiving services at SSPs. Participants were 18 years or older (<i>M</i> = 43.9), English-speaking, and mostly male (60%), White (64%), non-Hispanic (87%), and had low-income.InterventionParticipants were randomized to contingency management (CM; ie, $10 gift card) only (n ",
+    "date": "2026-03-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
