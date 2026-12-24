@@ -54,6 +54,211 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43230930",
+    "title": "Neutralizing Antibody Dynamics of SARS-CoV-2 3 Years After Vaccination and Breakthrough Infection in People Living With HIV",
+    "authors": "Ma YM, Wang MF, Xia YH et al.",
+    "journal": "",
+    "published_date": "2027-01-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230930/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43230930",
+    "summary": "To investigate the long-term durability and evolution of SARS-CoV-2 neutralizing antibodies in people with HIV. In this 3-year longitudinal study, we enrolled 22 adults with well-controlled HIV who received a homologous CoronaVac inactivated vaccine booster, and who subsequently experienced Omicron BA.5/BF.7 breakthrough infection in late 2022. Serum samples collected at 11 time points were tested by a pseudovirus neutralization assay against the ancestral D614G strain and 16 variants from Alpha to XEC. Principal component analysis and t-distributed stochastic neighbor embedding and unsupervis",
+    "date": "2027-01-01",
+    "policy_area": [
+      "booster_frequency",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "rss_263cc63d9a5d64b5",
+    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-24",
+    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-24",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_b1083f1845e17043",
+    "title": "WHO retains COVID-19 vaccine recommendation as new variant spreads - Punch Newspapers",
+    "authors": "Punch Newspapers",
+    "journal": "Punch Newspapers",
+    "published_date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeC14RVJUVE9tUzA5eTNEMkItM1J4MXBpMzZiMHo5U29nZnBuUG9CaVZsMjlXZGxvV1FTM1hjM0VRMDFhdDVMLTBvMkRBZEZnVG5leVZjbmZjLUZPMndBbm1sbDJyamd5MmpYY1lzdndveEFIcUthT0NFWlBvNkItTGc2ZTVoczczVzU3U0Ita0g1c2NLdmpIZUUxY2dDOFk?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO retains COVID-19 vaccine recommendation as new variant spreads &nbsp;&nbsp; Punch Newspapers",
+    "date": "2026-12-24",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_8c5e9416fd241c40",
+    "title": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines - Voice of Healthcare",
+    "authors": "Voice of Healthcare",
+    "journal": "Voice of Healthcare",
+    "published_date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTN5NXRVdm1xTmxaNDg1bGpmT2xOZFZ4YnN5aFh1SVMzMHN6Y0JjZGxVaXNrc2FIRWxXMXBOMV9rZXE2T082LW5OSk1pMy0zanljU0szdGtMRUc3c1ZGT2JHd2xkbEppZl9vd183Sl9yMXRtSUtFT1haenBIMTM1SFFPTy04M1kxV0h5eHRB?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines &nbsp;&nbsp; Voice of Healthcare",
+    "date": "2026-12-24",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43235815",
+    "title": "Vaccine profile of mRNA-1283 for the prevention of COVID-19. ",
+    "authors": "Martin JM, Hannaford A, Sherman AC et al.",
+    "journal": "",
+    "published_date": "2026-12-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235815/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43235815",
+    "summary": "First-generation COVID-19 mRNA vaccines substantially reduced mortality, but effectiveness has declined with waning immunity and variant evasion, and frozen storage created logistical hurdles. Domain-based next-generation vaccines aim to address these limitations. We review mRNA-1283 and appraise its evidence relative to mRNA-1273. We searched PubMed/MEDLINE and Embase, with trial registry and regulatory documents, for studies of mRNA-1283 (mNEXSPIKE), which encodes the SARS-CoV-2 Spike receptor-binding and N-terminal domains. The shorter construct permits a 10 mcg dose, one-fifth of the 50 mc",
+    "date": "2026-12-23",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43234075",
+    "title": "Perceptions, barriers, and associated factors of COVID-19 vaccination among older French adults in 2025: results from a national survey. ",
+    "authors": "Oudin Doglioni D, Daviaud I, Petit V et al.",
+    "journal": "",
+    "published_date": "2026-12-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234075/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43234075",
+    "summary": "COVID-19 vaccine uptake among older French adults ≥65 years remains critically low despite official recommendations. This survey aimed to identify the perceptions, barriers, and drivers influencing COVID-19 vaccination behaviors and intentions for the 2025-2026 season. National cross-sectional online survey conducted in June 2025 in a quota-based representative sample of 1206 older French adults. Vaccine attitudes, barriers, and potential facilitators were assessed and compared across age groups and attitudinal profiles using the chi-squared test. A significant vaccination paradox was identifi",
+    "date": "2026-12-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_cd3a0aa6ac453442",
+    "title": "COVID-19 vaccines remain effective against severe illness and death - Euronews.com",
+    "authors": "Euronews.com",
+    "journal": "Euronews.com",
+    "published_date": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTlJaXA2YkxpX3NzOWhvQ0R6V0dvTWNzSnVuT0Y4VXRNN1dKU3VPTkdGTGRhNXJORkJyVGItRDdmRGZob25XTENOV2NUV1hvNHUzNUhHZ2FfRWhLOGM0U25JUUgtS2ZvSVp0RkQwUEtGdzUxRWxTNjRnOWpEdC0xR3AxQ2tsaEFQbzNsTHhBY01TamxMS1I3LTRJS2RsWEY5djlXWEVR?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19 vaccines remain effective against severe illness and death &nbsp;&nbsp; Euronews.com",
+    "date": "2026-12-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_1deb0f10b43e3d62",
+    "title": "WHO issues fresh COVID-19 vaccine recommendation amid new variants - People Daily",
+    "authors": "People Daily",
+    "journal": "People Daily",
+    "published_date": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEtOZ1RwMnpZa1JOemxEWUE1UGR6eUp1ejFBWkdMODFOWlU2VkZhOHo0TzItWHNrdnpNVlY4U2ZsMm5mU3hOOFJHYkgwNVRGT3hsSFNITGJXU1pPR0h0RmdZSllTYkFtQ1lzbWNSeVVBSkF5STNMYmtlb0t1U2pnakdCa01kdVd1Rlo1T24ta1dkZVdOMnBxY0dxclhMVlBf?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO issues fresh COVID-19 vaccine recommendation amid new variants &nbsp;&nbsp; People Daily",
+    "date": "2026-12-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_e0e82821df13fd47",
     "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance - The American Journal of Managed Care",
     "authors": "The American Journal of Managed Care",
@@ -254,31 +459,6 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_263cc63d9a5d64b5",
-    "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-12-17",
-    "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-12-17",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -4512,6 +4692,31 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1355853",
+    "title": "Association of COVID-19 with neurodegenerative and neurological disorders in vaccinated and unvaccinated people",
+    "authors": "Mason HT, Zou M, Eyles E et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-11-01",
+    "url": "https://europepmc.org/article/PPR/PPR1355853",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>ABSTRACT</h4>  <h4>Introduction</h4>  COVID-19 has been linked to neuropathology, neurological symptoms, and diagnoses of neurological illnesses. Evidence regarding the long-term impact of COVID-19 on neurodegenerative and neurological disorders is still limited. <h4>Methods</h4>  We investigated associations of COVID-19 with neurodegenerative and neurological disorders by vaccination status in both hospitalised patients and the general population in the largest and longest study to date. We used OpenSAFELY-TPP to access linked electronic health records from 18.3 million adults registered ",
+    "date": "2026-11-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
