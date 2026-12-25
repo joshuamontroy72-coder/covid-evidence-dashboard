@@ -157,8 +157,59 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43241287",
+    "title": "Immunogenicity and safety of a single dose of the SYS6006 mRNA COVID-19 vaccine in Chinese adults predominantly with hybrid immunity: a multicenter cohort study. ",
+    "authors": "Liu J, Zhang X, Jia S et al.",
+    "journal": "",
+    "published_date": "2026-12-24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241287/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43241287",
+    "summary": "Evidence on mRNA COVID-19 boosters in hybrid-immune populations is limited. We evaluated the immunogenicity and safety of SYS6006 in previously vaccinated Chinese adults, predominantly with hybrid immunity. In the SYS6006 arm (Group 4) of a multicenter cohort study, 2,052 adults received a single SYS6006 dose (May-August 2023) with 6-month monitoring for serious adverse events (SAEs). The first 60 formed the immunogenicity subgroup, sampled at baseline, day 14, and months 3 and 6. Primary endpoints were day-14 neutralizing-antibody titers and 6-month SAE incidence. Immunogenicity was assessed ",
+    "date": "2026-12-24",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_69fb3d7e94728eef",
+    "title": "COVID-19: New Variants Including PJ.2.1, Testing, and Treatment - Medical Park",
+    "authors": "Medical Park",
+    "journal": "Medical Park",
+    "published_date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01U0hkUW9UTWZVVkhJQTVpTWhTTzA3aW1DMWdpcFl6OG1Bel9XUW9NOURNblRnRC13eUtod3JFUC0zNmlPWl91NnFxQXdNRU1JNEJWV0V6QXRfQnJrbHZWS0RtanAtZw?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "COVID-19: New Variants Including PJ.2.1, Testing, and Treatment &nbsp;&nbsp; Medical Park",
+    "date": "2026-12-24",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43235815",
-    "title": "Vaccine profile of mRNA-1283 for the prevention of COVID-19. ",
+    "title": "Vaccine profile of mRNA-1283 for the prevention of COVID-19",
     "authors": "Martin JM, Hannaford A, Sherman AC et al.",
     "journal": "",
     "published_date": "2026-12-23",
@@ -166,7 +217,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43235815",
-    "summary": "First-generation COVID-19 mRNA vaccines substantially reduced mortality, but effectiveness has declined with waning immunity and variant evasion, and frozen storage created logistical hurdles. Domain-based next-generation vaccines aim to address these limitations. We review mRNA-1283 and appraise its evidence relative to mRNA-1273. We searched PubMed/MEDLINE and Embase, with trial registry and regulatory documents, for studies of mRNA-1283 (mNEXSPIKE), which encodes the SARS-CoV-2 Spike receptor-binding and N-terminal domains. The shorter construct permits a 10 mcg dose, one-fifth of the 50 mc",
+    "summary": "<h4>Introduction</h4>First-generation COVID-19 mRNA vaccines substantially reduced mortality, but effectiveness has declined with waning immunity and variant evasion, and frozen storage created logistical hurdles. Domain-based next-generation vaccines aim to address these limitations. We review mRNA-1283 and appraise its evidence relative to mRNA-1273.<h4>Areas covered</h4>We searched PubMed/MEDLINE and Embase, with trial registry and regulatory documents, for studies of mRNA-1283 (mNEXSPIKE), which encodes the SARS-CoV-2 Spike receptor-binding and N-terminal domains. The shorter construct per",
     "date": "2026-12-23",
     "policy_area": [
       "booster_frequency"
@@ -255,6 +306,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43233513",
+    "title": "Correction: Harnessing Participatory Surveillance Cohorts and Proxy Indicators to Dynamically Track Epidemic Trends and Undiagnosed COVID-19 Infections in Singapore: Longitudinal Observational Study",
+    "authors": "Soh SEAM, Aung AH, Ong WLB et al.",
+    "journal": "",
+    "published_date": "2026-12-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233513/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43233513",
+    "summary": "",
+    "date": "2026-12-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -9790,6 +9867,32 @@
     "species": "human",
     "channel": "trials",
     "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_41494904",
+    "title": "Multicenter analysis of SARS-CoV-2 vaccination and infection in patients with end-stage kidney disease",
+    "authors": "Kuo PY, Lee WC, Lee JJ et al.",
+    "journal": "",
+    "published_date": "2026-01-06",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41494904/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "41494904",
+    "summary": "<h4>Background</h4>End-stage kidney disease (ESKD) patients on dialysis or post-kidney transplantation (KT) are at high risk of coronavirus disease 2019 (COVID-19).<h4>Method</h4>We retrospectively enrolled ESKD patients on hemodialysis (HD), peritoneal dialysis (PD), and post-KT between January 2020 to December 2022 across eight medical centers in Taiwan. This study analyzed demographics, vaccination coverage, antiviral use, and COVID-19 severity in these patients.<h4>Results</h4>A total of 5950 ESKD patients were analyzed: 3233 (54.3 %) on HD, 1592 (26.8 %) on PD, and 1125 (18.9 %) post-KT. ",
+    "date": "2026-01-06",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
