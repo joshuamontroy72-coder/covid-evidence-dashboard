@@ -82,6 +82,31 @@
     "pharma": false
   },
   {
+    "id": "news_52ec046979566917",
+    "title": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines - Sada Elbalad English",
+    "authors": "Sada Elbalad English",
+    "journal": "Sada Elbalad English",
+    "published_date": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZUWhUdTlscnRmRzhlM0VCLXNKdmRtSXNiU2M1dW4zRzB1ZFQxOFFCWTVJSjV6eHI1WWt5eGxaX0RHZldtdjV0QlUzc3EzeW5oRlpOdmtJLUhPR0llMGQwTHVVTkxOcmVqMk4wTHJSUjEydnpG?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines &nbsp;&nbsp; Sada Elbalad English",
+    "date": "2026-12-25",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "rss_263cc63d9a5d64b5",
     "title": "National flu and COVID-19 surveillance reports: 2026 to 2027 season",
     "authors": "UKHSA",
@@ -158,7 +183,7 @@
   },
   {
     "id": "pubmed_43241287",
-    "title": "Immunogenicity and safety of a single dose of the SYS6006 mRNA COVID-19 vaccine in Chinese adults predominantly with hybrid immunity: a multicenter cohort study. ",
+    "title": "Immunogenicity and safety of a single dose of the SYS6006 mRNA COVID-19 vaccine in Chinese adults predominantly with hybrid immunity: a multicenter cohort study",
     "authors": "Liu J, Zhang X, Jia S et al.",
     "journal": "",
     "published_date": "2026-12-24",
@@ -166,7 +191,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43241287",
-    "summary": "Evidence on mRNA COVID-19 boosters in hybrid-immune populations is limited. We evaluated the immunogenicity and safety of SYS6006 in previously vaccinated Chinese adults, predominantly with hybrid immunity. In the SYS6006 arm (Group 4) of a multicenter cohort study, 2,052 adults received a single SYS6006 dose (May-August 2023) with 6-month monitoring for serious adverse events (SAEs). The first 60 formed the immunogenicity subgroup, sampled at baseline, day 14, and months 3 and 6. Primary endpoints were day-14 neutralizing-antibody titers and 6-month SAE incidence. Immunogenicity was assessed ",
+    "summary": "<h4>Background</h4>Evidence on mRNA COVID-19 boosters in hybrid-immune populations is limited. We evaluated the immunogenicity and safety of SYS6006 in previously vaccinated Chinese adults, predominantly with hybrid immunity.<h4>Research design and methods</h4>In the SYS6006 arm (Group 4) of a multicenter cohort study, 2,052 adults received a single SYS6006 dose (May-August 2023) with 6-month monitoring for serious adverse events (SAEs). The first 60 formed the immunogenicity subgroup, sampled at baseline, day 14, and months 3 and 6. Primary endpoints were day-14 neutralizing-antibody titers a",
     "date": "2026-12-24",
     "policy_area": [
       "booster_frequency"
@@ -336,6 +361,31 @@
     "pharma": false
   },
   {
+    "id": "news_a9cf5f24200c4d3e",
+    "title": "WHO retains COVID-19 vaccine recommendation as new variant spreads - Punch Newspapers",
+    "authors": "Punch Newspapers",
+    "journal": "Punch Newspapers",
+    "published_date": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm05aFEyQWtBMjZfaHVsNlQ1SGRuV0R1WnZNeHQxTS1qdUl6M3dSeFRaQnNYdlZZUVRPbXR5bmd1TE81emptNi1USzYtS19mWmNhRnduMVJ4V3E4R09zQTYzWkVZYzVnblJVY0txcVNrN0d5d09zWTFvOXV1ZnJMcVNabDV6OHBVWi11ZUt3SnE?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "WHO retains COVID-19 vaccine recommendation as new variant spreads &nbsp;&nbsp; Punch Newspapers",
+    "date": "2026-12-23",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_e0e82821df13fd47",
     "title": "ACP Endorses 2026-2027 Flu, COVID-19, and RSV Vaccine Guidance - The American Journal of Managed Care",
     "authors": "The American Journal of Managed Care",
@@ -433,6 +483,31 @@
     "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_12f004db7990e390",
+    "title": "Statement on the antigen composition of COVID-19 vaccines - World Health Organization (WHO)",
+    "authors": "World Health Organization (WHO)",
+    "journal": "World Health Organization (WHO)",
+    "published_date": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHZJT05TS3hjUkUwYnQ2dUszcXo0Z3VXUDBvb1pOQUI5ZnJBN2hIWW9SdzQzazVxTTBTVDctNmZvd2ZWQVdhVGtYMUhKb0JyYXdkd1NqVTg4QzEtdzgyZzJPX1pRVHVkeHNQQk5aczBtS09YN0dkUndmRUR0WUJxc18yRXl2d290dnhDTmF3Z09UR2pWTEw3anpSSV9ibjQ?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Statement on the antigen composition of COVID-19 vaccines &nbsp;&nbsp; World Health Organization (WHO)",
+    "date": "2026-12-21",
+    "policy_area": [
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
     "reviewed": false,
     "pharma": false
   },
@@ -4718,6 +4793,31 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1357407",
+    "title": "Generation-time distortion is an emergent property of epidemic control",
+    "authors": "Parag KV, De Leenheer P, Pates R",
+    "journal": "medRxiv",
+    "published_date": "2026-11-03",
+    "url": "https://europepmc.org/article/PPR/PPR1357407",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "We find that a vast space of public health interventions necessarily reshape the intervals between successive infections, known as generation times, for directly-transmitted infectious diseases (e.g., COVID-19, Ebola virus, influenza). While some studies have connected specific interventions (e.g., contact-tracing, isolation) to shifted generation times, most epidemiological analyses assume these intervals are stationary. We reveal that this assumption is substantially more fragile than previously recognised. We develop a universal microscopic representation for all intervention mechanisms tha",
+    "date": "2026-11-03",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
