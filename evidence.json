@@ -82,6 +82,36 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43243261",
+    "title": "Immunogenicity, safety and reactogenicity of Omicron specific mRNA-1273.529 and bivalent mRNA-1273.214 vaccines as fourth dose booster against Covid-19: the COV-BOOST trial. ",
+    "authors": "Tanha K, Munro APS, Kakai I et al.",
+    "journal": "",
+    "published_date": "2026-12-26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243261/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43243261",
+    "summary": "Variant-adapted boosters aim to improve responses to antigenically distinct SARS-CoV-2 variants. We compared Omicron-adapted fourth-dose boosters with BNT162b2, the UK standard of care. Two separately-powered randomised sub-studies within the UK multicentre Phase 2 COV-BOOST trial enrolled adults aged ≥30 years who received third-dose boosters ≥84 days prior. Substudy A (Omicron BA.1 monovalent; February-March 2022) excluded prior SARS-CoV-2 infection; substudy B (Bivalent; July-August 2022) did not. Participants were randomised 1:1 to 50 μg mRNA-1273.529 or BNT162b2 (A), and mRNA-1273.214 or ",
+    "date": "2026-12-26",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "news_52ec046979566917",
     "title": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines - Sada Elbalad English",
     "authors": "Sada Elbalad English",
@@ -505,6 +535,31 @@
     ],
     "pregnancy_related": false,
     "canadian": false,
+    "species": "human",
+    "channel": "news",
+    "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "news_afce0931ee626912",
+    "title": "Canadian guidelines for post-COVID-19 condition: primary prevention - CMAJ | Journal",
+    "authors": "CMAJ | Journal",
+    "journal": "CMAJ | Journal",
+    "published_date": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pajNKQ0h4ekFZMWtfVnZxZmxUTnQ0M3VFTVF4OTVQeTUxVGRxSUdkeXQtSXBKaTdrdFEtUFJPdXpqUTg5dW1KbVdNVTJYaE5TNmc?oc=5",
+    "source": "Google News",
+    "source_type": "news",
+    "summary": "Canadian guidelines for post-COVID-19 condition: primary prevention &nbsp;&nbsp; CMAJ | Journal",
+    "date": "2026-12-21",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
