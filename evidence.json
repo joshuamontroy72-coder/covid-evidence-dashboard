@@ -83,7 +83,7 @@
   },
   {
     "id": "pubmed_43243261",
-    "title": "Immunogenicity, safety and reactogenicity of Omicron specific mRNA-1273.529 and bivalent mRNA-1273.214 vaccines as fourth dose booster against Covid-19: the COV-BOOST trial. ",
+    "title": "Immunogenicity, safety and reactogenicity of Omicron specific mRNA-1273.529 and bivalent mRNA-1273.214 vaccines as fourth dose booster against Covid-19: the COV-BOOST trial",
     "authors": "Tanha K, Munro APS, Kakai I et al.",
     "journal": "",
     "published_date": "2026-12-26",
@@ -91,7 +91,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43243261",
-    "summary": "Variant-adapted boosters aim to improve responses to antigenically distinct SARS-CoV-2 variants. We compared Omicron-adapted fourth-dose boosters with BNT162b2, the UK standard of care. Two separately-powered randomised sub-studies within the UK multicentre Phase 2 COV-BOOST trial enrolled adults aged ≥30 years who received third-dose boosters ≥84 days prior. Substudy A (Omicron BA.1 monovalent; February-March 2022) excluded prior SARS-CoV-2 infection; substudy B (Bivalent; July-August 2022) did not. Participants were randomised 1:1 to 50 μg mRNA-1273.529 or BNT162b2 (A), and mRNA-1273.214 or ",
+    "summary": "<h4>Background</h4>Variant-adapted boosters aim to improve responses to antigenically distinct SARS-CoV-2 variants. We compared Omicron-adapted fourth-dose boosters with BNT162b2, the UK standard of care.<h4>Methods</h4>Two separately-powered randomised sub-studies within the UK multicentre Phase 2 COV-BOOST trial enrolled adults aged ≥30 years who received third-dose boosters ≥84 days prior. Substudy A (Omicron BA.1 monovalent; February-March 2022) excluded prior SARS-CoV-2 infection; substudy B (Bivalent; July-August 2022) did not. Participants were randomised 1:1 to 50 μg mRNA-1273.529 or B",
     "date": "2026-12-26",
     "policy_area": [
       "booster_frequency",
@@ -4569,6 +4569,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1361409",
+    "title": "On conducting diary-based social contact surveys to inform transmission models of close-contact infections: a systematic review and expert-informed questionnaire",
+    "authors": "Loedy N, Lumia G, Di Domenico L et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-11-08",
+    "url": "https://europepmc.org/article/PPR/PPR1361409",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<h4>Background: </h4> Diary-based social contact surveys are widely used to parameterise transmission models of close-contact infections. However, variation in study design, contact definitions, and questionnaire content limits comparability across studies. These challenges became particularly evident during the COVID-19 pandemic, when rapid and repeated data collection was urgently needed, often without harmonised instruments. To address these challenges, we aimed to develop an expert-informed questionnaire and update the recommendations on conducting diary-based social contact studies previo",
+    "date": "2026-11-08",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43014197",
     "title": "A computational tool to predict how new coronavirus variants evade antibody defenses",
     "authors": "Kalmotia V, Roy S, Amsaad F",
@@ -4861,6 +4886,31 @@
     "source": "medRxiv / bioRxiv",
     "source_type": "preprint",
     "summary": "We find that a vast space of public health interventions necessarily reshape the intervals between successive infections, known as generation times, for directly-transmitted infectious diseases (e.g., COVID-19, Ebola virus, influenza). While some studies have connected specific interventions (e.g., contact-tracing, isolation) to shifted generation times, most epidemiological analyses assume these intervals are stationary. We reveal that this assumption is substantially more fragile than previously recognised. We develop a universal microscopic representation for all intervention mechanisms tha",
+    "date": "2026-11-03",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1361434",
+    "title": "Design and Validation of Multiplexed Respiratory RT-LAMP assay for the differentiation of SARS-CoV-2, Influenza A and Respiratory Syncytial Virus (RSV) in COVID-19 Pandemic Samples from Western Kenya",
+    "authors": "Greenland-Bews C, Suwara MI, Voto IAP et al.",
+    "journal": "medRxiv",
+    "published_date": "2026-11-03",
+    "url": "https://europepmc.org/article/PPR/PPR1361434",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "The COVID-19 pandemic highlighted the importance of widespread, accessible viral surveillance to ensure pandemic-preparedness. The rapid diagnosis of respiratory infections is crucial not only for effective patient management but also to inform ongoing surveillance for the detection of outbreaks. Reverse transcriptase-Loop mediated isothermal amplification (RT-LAMP) assays are an attractive alternative to reverse transcriptase polymerase chain reaction (RT-PCR) for rapid, decentralised testing in resource limited settings due being rapid and low cost. Here we present the design and evaluation ",
     "date": "2026-11-03",
     "policy_area": [
       "general_covid"
