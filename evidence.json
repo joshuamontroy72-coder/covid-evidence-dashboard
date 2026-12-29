@@ -82,6 +82,57 @@
     "pharma": false
   },
   {
+    "id": "rss_4481e7d7e5b04715",
+    "title": "National flu and COVID-19 surveillance report, week 1 report: data to week 53 (data up to 3 January 2027)",
+    "authors": "UKHSA",
+    "journal": "UKHSA",
+    "published_date": "2026-12-29",
+    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-1-report-data-to-week-53-data-up-to-3-january-2027",
+    "source": "UKHSA",
+    "source_type": "guideline",
+    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+    "date": "2026-12-29",
+    "policy_area": [
+      "booster_frequency"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "nitag",
+    "source_type_label": "Guideline / policy document",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43249836",
+    "title": "Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data. ",
+    "authors": "Wan H, Cai T, Wan H et al.",
+    "journal": "",
+    "published_date": "2026-12-27",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249836/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43249836",
+    "summary": "The COVID‑19 pandemic triggered societal, healthcare, and immunological changes that may have affected the incidence of immune‑mediated inflammatory diseases (IMIDs), but its global epidemiological impact remains poorly defined. This study aimed to characterize shifts in the incidence of six major IMIDs before and during the pandemic. A global interrupted time series (ITS) analysis integrated with autoregressive integrated moving average (ARIMA) models was performed using 2010-2021 Global Burden of Disease data from 204 countries. Age‑standardized incidence rates of asthma, atopic dermatitis (",
+    "date": "2026-12-27",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43243261",
     "title": "Immunogenicity, safety and reactogenicity of Omicron specific mRNA-1273.529 and bivalent mRNA-1273.214 vaccines as fourth dose booster against Covid-19: the COV-BOOST trial",
     "authors": "Tanha K, Munro APS, Kakai I et al.",
@@ -263,6 +314,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1403406",
+    "title": "From Despair to Success: A Review of the COVID-19 Pandemic",
+    "authors": "Lundstrom K",
+    "journal": "Preprints.org",
+    "published_date": "2026-12-24",
+    "url": "https://europepmc.org/article/PPR/PPR1403406",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "The COVID-19 pandemic took the whole world by surprise, with more than 700 million cases causing more than 7 million deaths. Additionally, lockdown procedures brought social and economic hardships, bringing global society to a standstill. Unprecedented efforts led to the development of drugs and monoclonal antibodies to treat SARS-CoV-2 infections. Furthermore, intensive engineering of vaccines based on whole viruses, protein subunits and peptides, viral vectors and nucleic acids took place. Especially mass vaccinations contributed to a substantial decrease in SARS-CoV-2 infections, reduced se",
+    "date": "2026-12-24",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43235815",
     "title": "Vaccine profile of mRNA-1283 for the prevention of COVID-19",
     "authors": "Martin JM, Hannaford A, Sherman AC et al.",
@@ -412,6 +488,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43245488",
+    "title": "BCG Vaccination and COVID-19 Risk: An Updated Systematic Review and Meta-Analysis Among Adult Healthcare Workers and the General Population. ",
+    "authors": "Moubarak ES, Elmozugi T, Elgendy MS et al.",
+    "journal": "",
+    "published_date": "2026-12-23",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245488/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43245488",
+    "summary": "During the Coronavirus Disease 2019 (COVID-19) pandemic, the Bacillus Calmette-Guérin (BCG) vaccine was hypothesized to confer heterologous, non-specific immunological protection against Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) via mechanisms of trained immunity. This study aimed to evaluate the efficacy and safety of prior BCG vaccination on the incidence of SARS-CoV-2 infection, severe COVID-19 related outcomes, and the vaccine's safety profile among adults, including healthcare workers and the general population, based on published studies from inception until the end of",
+    "date": "2026-12-23",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -666,6 +768,32 @@
     "species": "human",
     "channel": "preprints",
     "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43210819",
+    "title": "Evolution of SARS-CoV-2 M and N proteins balances particle assembly and immune evasion",
+    "authors": "Barrera-Vasquez A, Khalid MM, Ramos H et al.",
+    "journal": "",
+    "published_date": "2026-12-18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210819/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43210819",
+    "summary": "Since its emergence in the human population, SARS-CoV-2 has continuously evolved to evade immune responses and robustly establish global circulation. In this process, the structural viral membrane (M) protein has accumulated amino acid changes whose impact on viral particle assembly and innate immune evasion remains incompletely understood. Here, we designed a SARS-CoV-2 replicon system lacking M that assesses the influence of transiently transfected M protein variants on viral particle production independently of viral RNA replication. We found that M protein variants have reduced particle as",
+    "date": "2026-12-18",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1543,31 +1671,6 @@
     "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
-    "reviewed": false,
-    "pharma": false
-  },
-  {
-    "id": "rss_4481e7d7e5b04715",
-    "title": "National flu and COVID-19 surveillance report, week 1 report: data to week 53 (data up to 3 January 2027)",
-    "authors": "UKHSA",
-    "journal": "UKHSA",
-    "published_date": "2026-12-07",
-    "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-1-report-data-to-week-53-data-up-to-3-january-2027",
-    "source": "UKHSA",
-    "source_type": "guideline",
-    "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-    "date": "2026-12-07",
-    "policy_area": [
-      "booster_frequency"
-    ],
-    "policy_area_labels": [
-      "Booster frequency & intervals"
-    ],
-    "pregnancy_related": false,
-    "canadian": false,
-    "species": "human",
-    "channel": "nitag",
-    "source_type_label": "Guideline / policy document",
     "reviewed": false,
     "pharma": false
   },
@@ -3219,6 +3322,60 @@
     "pharma": false
   },
   {
+    "id": "pubmed_PMC13907617",
+    "title": "Shifting Dynamics of SARS-CoV-2 Infection and Vaccine Breakthrough in Cancer Patients During the 2021–2022 Delta-to-Omicron Variant Transition in Thailand",
+    "authors": "Boonkerd A, Saita T, Mongkolsomlit S et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13907617/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13907617",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "population_targeting",
+      "strain_selection"
+    ],
+    "policy_area_labels": [
+      "Population targeting",
+      "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13900795",
+    "title": "Immunoinformatics Design and Structural Assessment of a Multi-Epitope SARS-CoV-2 Vaccine Candidate with an Updated Analysis of Epitope Conservation",
+    "authors": "Azzoug M, Taleb K, Khenchouche A et al.",
+    "journal": "",
+    "published_date": "2026-12-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13900795/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13900795",
+    "summary": "",
+    "date": "2026-12-01",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43121617",
     "title": "Metformin in Type 2 Diabetes During COVID-19: Glycaemic Control, Potential Renal Effect and Evidence of the Omicron XBB Era-A Narrative Review",
     "authors": "Akter MA, Podder MK, Biswas MS et al.",
@@ -3423,6 +3580,32 @@
     "pregnancy_related": false,
     "canadian": false,
     "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43248873",
+    "title": "Immunothrombotic features of coronary thrombi in myocardial infarction after SARS-CoV-2 vaccination. ",
+    "authors": "Blasco A, Pelacho B, Coronado MJ et al.",
+    "journal": "",
+    "published_date": "2026-11-27",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248873/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43248873",
+    "summary": "Neutrophil extracellular traps (NETs) contribute to immunothrombosis and arterial thrombosis and have been implicated in the pathophysiology of COVID-19. Their involvement in coronary thrombosis after SARS-CoV-2 vaccination remains unclear. To compare histopathologic and immunothrombotic features of coronary thrombi from vaccinated and unvaccinated patients with ST-elevation myocardial infarction (STEMI). This retrospective study included 116 patients with STEMI undergoing primary percutaneous coronary intervention with thrombus aspiration (January 2021-March 2023). An age- and sex-matched coh",
+    "date": "2026-11-27",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
     "reviewed": false,
@@ -4000,6 +4183,32 @@
     "pregnancy_related": false,
     "canadian": false,
     "species": "animal",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43249335",
+    "title": "From mortality atlas to precision survivorship: Interpreting the multiorgan legacy of COVID-19. ",
+    "authors": "Zheng W, Tan R, Yang R et al.",
+    "journal": "",
+    "published_date": "2026-11-17",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249335/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43249335",
+    "summary": "",
+    "date": "2026-11-17",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
     "channel": "journals",
     "source_type_label": "Journal article",
     "reviewed": false,
@@ -8530,6 +8739,34 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43248980",
+    "title": "Association Between Primary COVID-19 Vaccine Platform and Booster Uptake Among Incarcerated People: A Retrospective Cohort Study. ",
+    "authors": "Elhardt M, Godoy C, Richeson RP et al.",
+    "journal": "",
+    "published_date": "2026-08-18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248980/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43248980",
+    "summary": "COVID-19 booster doses remain critical for maintaining protection against SARS-CoV-2, particularly in high-risk congregate settings, such as correctional facilities. However, the factors influencing booster uptake in these settings remain poorly understood. This study assessed whether the primary COVID-19 vaccine platform (viral vector or mRNA) was associated with booster receipt among incarcerated individuals in Connecticut. A retrospective cohort study of individuals who completed a primary COVID-19 vaccine series and, while incarcerated, became booster eligible was conducted using Connectic",
+    "date": "2026-08-18",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "preprint_PPR1300609",
     "title": "Convergent IGHV3-53/3-66 antibodies elicited by Omicron BA.1 infection broadly neutralize emerging SARS-CoV-2 variants",
     "authors": "Suryadevara N, Zost SJ, Powers JM et al.",
@@ -9363,6 +9600,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43244943",
+    "title": "Health Policy Impact on South Bohemian Fire Rescue Service Activities During the COVID-19 Pandemic: Case Study",
+    "authors": "Kavan Š, Stýblová E",
+    "journal": "",
+    "published_date": "2026-06-15",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244943/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43244943",
+    "summary": "To examine how health policies during the COVID-19 pandemic affected the operational tasks, workforce roles, and organizational performance of a regional fire rescue service. A qualitative single-case study was conducted within the South Bohemian Fire and Rescue Service. Data were collected through semistructured interviews with senior officers and commanders and analyzed using thematic analysis supported by a strengths-weaknesses-opportunities-threats analysis within a resilience and institutional adaptation framework. Firefighters assumed extensive nontraditional roles, including supporting ",
+    "date": "2026-06-15",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -11604,6 +11867,36 @@
     "policy_area_labels": [
       "Booster frequency & intervals",
       "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "trials",
+    "source_type_label": "Clinical trial",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "ct_NCT06694389",
+    "title": "Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 Vaccine (SARS-CoV-2 [COVID-19] and Influenza) in Adults ≥50 Years of Age",
+    "authors": "ModernaTX, Inc.",
+    "journal": "ClinicalTrials.gov · PHASE3",
+    "published_date": "2024-11-18",
+    "url": "https://clinicaltrials.gov/study/NCT06694389",
+    "source": "ClinicalTrials.gov",
+    "source_type": "clinical_trial",
+    "summary": "The purpose of the study is to evaluate the immunogenicity, reactogenicity, and safety of mRNA-1083 in adults 50 years of age and older in participating countries (Japan, Taiwan, and South Korea).",
+    "extra": {
+      "nct_id": "NCT06694389",
+      "status": "COMPLETED",
+      "phase": "PHASE3"
+    },
+    "date": "2024-11-18",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
