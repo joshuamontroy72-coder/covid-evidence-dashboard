@@ -108,7 +108,7 @@
   },
   {
     "id": "pubmed_43249836",
-    "title": "Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data. ",
+    "title": "Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data",
     "authors": "Wan H, Cai T, Wan H et al.",
     "journal": "",
     "published_date": "2026-12-27",
@@ -116,7 +116,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43249836",
-    "summary": "The COVID‑19 pandemic triggered societal, healthcare, and immunological changes that may have affected the incidence of immune‑mediated inflammatory diseases (IMIDs), but its global epidemiological impact remains poorly defined. This study aimed to characterize shifts in the incidence of six major IMIDs before and during the pandemic. A global interrupted time series (ITS) analysis integrated with autoregressive integrated moving average (ARIMA) models was performed using 2010-2021 Global Burden of Disease data from 204 countries. Age‑standardized incidence rates of asthma, atopic dermatitis (",
+    "summary": "<h4>Background and aims</h4>The COVID‑19 pandemic triggered societal, healthcare, and immunological changes that may have affected the incidence of immune‑mediated inflammatory diseases (IMIDs), but its global epidemiological impact remains poorly defined. This study aimed to characterize shifts in the incidence of six major IMIDs before and during the pandemic.<h4>Methods</h4>A global interrupted time series (ITS) analysis integrated with autoregressive integrated moving average (ARIMA) models was performed using 2010-2021 Global Burden of Disease data from 204 countries. Age‑standardized inc",
     "date": "2026-12-27",
     "policy_area": [
       "population_targeting"
@@ -493,7 +493,7 @@
   },
   {
     "id": "pubmed_43245488",
-    "title": "BCG Vaccination and COVID-19 Risk: An Updated Systematic Review and Meta-Analysis Among Adult Healthcare Workers and the General Population. ",
+    "title": "BCG Vaccination and COVID-19 Risk: An Updated Systematic Review and Meta-Analysis Among Adult Healthcare Workers and the General Population",
     "authors": "Moubarak ES, Elmozugi T, Elgendy MS et al.",
     "journal": "",
     "published_date": "2026-12-23",
@@ -501,7 +501,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43245488",
-    "summary": "During the Coronavirus Disease 2019 (COVID-19) pandemic, the Bacillus Calmette-Guérin (BCG) vaccine was hypothesized to confer heterologous, non-specific immunological protection against Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) via mechanisms of trained immunity. This study aimed to evaluate the efficacy and safety of prior BCG vaccination on the incidence of SARS-CoV-2 infection, severe COVID-19 related outcomes, and the vaccine's safety profile among adults, including healthcare workers and the general population, based on published studies from inception until the end of",
+    "summary": "<h4>Background & aims</h4>During the Coronavirus Disease 2019 (COVID-19) pandemic, the Bacillus Calmette-Guérin (BCG) vaccine was hypothesized to confer heterologous, non-specific immunological protection against Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) via mechanisms of trained immunity. This study aimed to evaluate the efficacy and safety of prior BCG vaccination on the incidence of SARS-CoV-2 infection, severe COVID-19 related outcomes, and the vaccine's safety profile among adults, including healthcare workers and the general population, based on published studies from ",
     "date": "2026-12-23",
     "policy_area": [
       "population_targeting"
@@ -539,6 +539,34 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43227571",
+    "title": "In cancer patients, a real-world assessment of humoral and cellular immunity to COVID-19 vaccination: Lessons learned",
+    "authors": "Goss GD, Chia SKL, Poloni C et al.",
+    "journal": "",
+    "published_date": "2026-12-22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227571/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43227571",
+    "summary": "<h4>Objectives</h4>To compare humoral and cellular immune responses in cancer patients to healthy controls following multiple COVID-19 booster doses.<h4>Methods</h4>This real-world Canadian cohort study conducted from June 2021-June 2023 compared SARS-CoV-2 specific antibodies and T-cell responses in cancer patients with solid tumors on (C) and off chemotherapy (B) to healthy controls (A), following up to four COVID-19 vaccinations. Primary outcome compared anti-SARS-CoV-2 spike IgG levels between cohorts A, B and C, 4 weeks after any COVID-19 vaccine dose. Secondary outcomes compared anti-SAR",
+    "date": "2026-12-22",
+    "policy_area": [
+      "booster_frequency",
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Booster frequency & intervals",
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": true,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },
@@ -1121,6 +1149,32 @@
     ],
     "policy_area_labels": [
       "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43186329",
+    "title": "A multi-site cross-sectional study of factors associated with COVID-19 vaccine uptake among healthcare personnel in the United States",
+    "authors": "Nandi U, Walker B, Plumb ID et al.",
+    "journal": "",
+    "published_date": "2026-12-14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186329/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43186329",
+    "summary": "<h4>Background</h4>Healthcare personnel (HCP) face elevated occupational exposure to SARS-CoV-2 and influence public vaccine confidence. We assessed sociodemographic factors, reported decision-making considerations, and information sources reported as influential in relation to COVID-19 vaccine uptake among HCP.<h4>Methods</h4>We analyzed a cross-sectional survey of HCP enrolled at 15 academic medical centers in 12 U.S. states in a multi-site vaccine effectiveness study between January 7, 2021, and May 1, 2022. Vaccine uptake was defined as receipt of at least one dose before enrollment. Demog",
+    "date": "2026-12-14",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -1980,6 +2034,32 @@
     ],
     "policy_area_labels": [
       "Vaccine strain selection"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_PMC13919243",
+    "title": "Estimating COVID-19 vaccine effectiveness within populations with varied immune histories: a comparative cohort study using conventional and causal inference approaches",
+    "authors": "",
+    "journal": "",
+    "published_date": "2026-12-05",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13919243/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "PMC13919243",
+    "summary": "",
+    "date": "2026-12-05",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
     ],
     "pregnancy_related": false,
     "canadian": false,
@@ -3430,6 +3510,31 @@
     "pharma": false
   },
   {
+    "id": "preprint_PPR1381489",
+    "title": "Autologous immunopeptidomics and target-agnostic T cell cloning resolve two checkpoints of CD8  <sup>+</sup>  T cell immunodominance",
+    "authors": "Adragna C, Tagliabue C, Malvicini E et al.",
+    "journal": "bioRxiv",
+    "published_date": "2026-11-30",
+    "url": "https://europepmc.org/article/PPR/PPR1381489",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "CD8  + T cell responses focus on a few immunodominant epitopes, yet how this hierarchy is selected from the peptides naturally presented in the same individual remains undefined. Here we combine immunopeptidomics of Spike-transduced autologous B cells with target-agnostic cloning of memory and in vivo-activated CD8  + T cells in five SARS-CoV-2-vaccinated donors. Of 115–181 predicted strong HLA class I binders per genotype, only 14–32 were recovered from autologous HLA molecules, alongside 13–25 weak or unpredicted binders. In every donor, the vast majority of Spike-specific clones converged o",
+    "date": "2026-11-30",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43107906",
     "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years",
     "authors": "Detoc M, Idrees M, Verrier F et al.",
@@ -3587,7 +3692,7 @@
   },
   {
     "id": "pubmed_43248873",
-    "title": "Immunothrombotic features of coronary thrombi in myocardial infarction after SARS-CoV-2 vaccination. ",
+    "title": "Immunothrombotic features of coronary thrombi in myocardial infarction after SARS-CoV-2 vaccination",
     "authors": "Blasco A, Pelacho B, Coronado MJ et al.",
     "journal": "",
     "published_date": "2026-11-27",
@@ -3595,7 +3700,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43248873",
-    "summary": "Neutrophil extracellular traps (NETs) contribute to immunothrombosis and arterial thrombosis and have been implicated in the pathophysiology of COVID-19. Their involvement in coronary thrombosis after SARS-CoV-2 vaccination remains unclear. To compare histopathologic and immunothrombotic features of coronary thrombi from vaccinated and unvaccinated patients with ST-elevation myocardial infarction (STEMI). This retrospective study included 116 patients with STEMI undergoing primary percutaneous coronary intervention with thrombus aspiration (January 2021-March 2023). An age- and sex-matched coh",
+    "summary": "<h4>Background</h4>Neutrophil extracellular traps (NETs) contribute to immunothrombosis and arterial thrombosis and have been implicated in the pathophysiology of COVID-19. Their involvement in coronary thrombosis after SARS-CoV-2 vaccination remains unclear.<h4>Objectives</h4>To compare histopathologic and immunothrombotic features of coronary thrombi from vaccinated and unvaccinated patients with ST-elevation myocardial infarction (STEMI).<h4>Methods</h4>This retrospective study included 116 patients with STEMI undergoing primary percutaneous coronary intervention with thrombus aspiration (J",
     "date": "2026-11-27",
     "policy_area": [
       "general_covid"
@@ -4190,7 +4295,7 @@
   },
   {
     "id": "pubmed_43249335",
-    "title": "From mortality atlas to precision survivorship: Interpreting the multiorgan legacy of COVID-19. ",
+    "title": "From mortality atlas to precision survivorship: Interpreting the multiorgan legacy of COVID-19",
     "authors": "Zheng W, Tan R, Yang R et al.",
     "journal": "",
     "published_date": "2026-11-17",
@@ -4568,6 +4673,31 @@
     "species": "animal",
     "channel": "journals",
     "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "preprint_PPR1363014",
+    "title": "Class-switched CD21 + CD27 + memory B cells as a predictive immunological marker of vaccine-induced humoral responsiveness in Common Variable Immunodeficiency",
+    "authors": "Blanco LF, Gutiérrez-Cózar R, Jorritsma T et al.",
+    "journal": "Research Square",
+    "published_date": "2026-11-10",
+    "url": "https://europepmc.org/article/PPR/PPR1363014",
+    "source": "medRxiv / bioRxiv",
+    "source_type": "preprint",
+    "summary": "<title>Abstract</title>  <p>Common variable immunodeficiency (CVID) is a clinically heterogeneous primary immunodeficiency characterized by defective humoral immunity and highly variable vaccine-induced antibody responses. However, in-depth characterization of vaccine-specific B cell responses in CVID remains limited, hindering our understanding of the cellular basis of this heterogeneity. Here, we investigated how CVID affects formation and maintenance of antigen-specific B cell responses following COVID-19 mRNA-based vaccination of patients who either do (responders; R) or do not (non-respon",
+    "date": "2026-11-10",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "preprints",
+    "source_type_label": "Preprint",
     "reviewed": false,
     "pharma": false
   },
@@ -8740,7 +8870,7 @@
   },
   {
     "id": "pubmed_43248980",
-    "title": "Association Between Primary COVID-19 Vaccine Platform and Booster Uptake Among Incarcerated People: A Retrospective Cohort Study. ",
+    "title": "Association Between Primary COVID-19 Vaccine Platform and Booster Uptake Among Incarcerated People: A Retrospective Cohort Study",
     "authors": "Elhardt M, Godoy C, Richeson RP et al.",
     "journal": "",
     "published_date": "2026-08-18",
@@ -8748,7 +8878,7 @@
     "source": "PubMed / Europe PMC",
     "source_type": "journal_article",
     "pmid": "43248980",
-    "summary": "COVID-19 booster doses remain critical for maintaining protection against SARS-CoV-2, particularly in high-risk congregate settings, such as correctional facilities. However, the factors influencing booster uptake in these settings remain poorly understood. This study assessed whether the primary COVID-19 vaccine platform (viral vector or mRNA) was associated with booster receipt among incarcerated individuals in Connecticut. A retrospective cohort study of individuals who completed a primary COVID-19 vaccine series and, while incarcerated, became booster eligible was conducted using Connectic",
+    "summary": "<h4>Introduction</h4>COVID-19 booster doses remain critical for maintaining protection against SARS-CoV-2, particularly in high-risk congregate settings, such as correctional facilities. However, the factors influencing booster uptake in these settings remain poorly understood. This study assessed whether the primary COVID-19 vaccine platform (viral vector or mRNA) was associated with booster receipt among incarcerated individuals in Connecticut.<h4>Methods</h4>A retrospective cohort study of individuals who completed a primary COVID-19 vaccine series and, while incarcerated, became booster el",
     "date": "2026-08-18",
     "policy_area": [
       "booster_frequency",
