@@ -82,8 +82,34 @@
     "pharma": false
   },
   {
+    "id": "pubmed_43259591",
+    "title": "Burden, Trends, and Etiological Shifts of Lower Respiratory Infections in Asian Children and Adolescents, 1990-2023, With Projections to 2038: A Global Burden of Disease Study",
+    "authors": "Zhou L, Liu X, Wu L et al.",
+    "journal": "",
+    "published_date": "2027-01-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259591/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43259591",
+    "summary": "<h4>Background</h4>Lower respiratory infections (LRIs) remain a leading cause of childhood morbidity and mortality in Asia. The coronavirus disease 2019 (COVID-19) pandemic disrupted respiratory infection epidemiology, yet comprehensive post-pandemic assessments among Asian children and adolescents are lacking. This study aimed to evaluate LRI burden, temporal trends, etiological shifts, and health inequalities among Asian children and adolescents aged 0-19 years from 1990 to 2023 using data from the Global Burden of Disease (GBD) 2023 and to project LRI burden through 2038.<h4>Methods</h4>We ",
+    "date": "2027-01-01",
+    "policy_area": [
+      "population_targeting"
+    ],
+    "policy_area_labels": [
+      "Population targeting"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
     "id": "pubmed_43258447",
-    "title": "Intranasal chitosan nanoparticles based bivalent sub-unit vaccine inducing systemic &amp; mucosal immunity against SARS-CoV-2 and influenza virus in mice. ",
+    "title": "Intranasal chitosan nanoparticles based bivalent sub-unit vaccine inducing systemic &amp; mucosal immunity against SARS-CoV-2 and influenza virus in mice",
     "authors": "Nikam H, Tyagi P, Ingle N et al.",
     "journal": "",
     "published_date": "2026-12-30",
@@ -1055,6 +1081,32 @@
     "species": "human",
     "channel": "news",
     "source_type_label": "News article",
+    "reviewed": false,
+    "pharma": false
+  },
+  {
+    "id": "pubmed_43261132",
+    "title": "Economic incentives for COVID-19 vaccines: Unintended consequences for public health participation?",
+    "authors": "Tatar M, Stimpson JP, Rothberg MB et al.",
+    "journal": "",
+    "published_date": "2026-12-16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261132/",
+    "source": "PubMed / Europe PMC",
+    "source_type": "journal_article",
+    "pmid": "43261132",
+    "summary": "<h4>Objectives</h4>To review and evaluate the potential long-term public health implications of using economic incentives to increase COVID-19 vaccination uptake, and their effects on vaccine hesitancy, public trust, and participation in future public health initiatives.<h4>Study design</h4>Narrative policy analysis and public health commentary.<h4>Methods</h4>We synthesized existing evidence and policy perspectives on vaccine hesitancy, economic incentive strategies, vaccination behavior, and public health participation to evaluate how financial incentives may influence perceptions of vaccina",
+    "date": "2026-12-16",
+    "policy_area": [
+      "general_covid"
+    ],
+    "policy_area_labels": [
+      "General COVID-19 vaccines"
+    ],
+    "pregnancy_related": false,
+    "canadian": false,
+    "species": "human",
+    "channel": "journals",
+    "source_type_label": "Journal article",
     "reviewed": false,
     "pharma": false
   },

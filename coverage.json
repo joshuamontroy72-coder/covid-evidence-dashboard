@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T19:30:01.110320+00:00",
-  "total": 582,
+  "updated_at": "2027-01-01T19:26:05.520638+00:00",
+  "total": 584,
   "channels": [
     {
       "id": "journals",
       "label": "Journals (PubMed / Europe PMC)",
       "icon": "📄",
-      "count": 210
+      "count": 212
     },
     {
       "id": "preprints",
@@ -60,7 +60,7 @@
     {
       "id": "population_targeting",
       "label": "Population targeting",
-      "count": 169
+      "count": 170
     },
     {
       "id": "strain_selection",
@@ -70,51 +70,51 @@
     {
       "id": "general_covid",
       "label": "General COVID-19 vaccines",
-      "count": 278
+      "count": 279
     }
   ],
   "fetcher_log": [
     {
       "source": "Europe PMC (journals)",
-      "fetched": 138,
+      "fetched": 136,
       "kept": 52,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:40.001948+00:00"
+      "fetched_at": "2027-01-01T19:25:44.796106+00:00"
     },
     {
       "source": "medRxiv / bioRxiv preprints",
       "fetched": 80,
       "kept": 55,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:40.657351+00:00"
+      "fetched_at": "2027-01-01T19:25:45.998186+00:00"
     },
     {
       "source": "ClinicalTrials.gov",
       "fetched": 80,
       "kept": 71,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:40.882847+00:00"
+      "fetched_at": "2027-01-01T19:25:46.218563+00:00"
     },
     {
       "source": "WHO IRIS",
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:41.696499+00:00"
+      "fetched_at": "2027-01-01T19:25:47.140954+00:00"
     },
     {
       "source": "RSS feeds (NACI/ACIP/ECDC/PHO/WHO)",
       "fetched": 50,
       "kept": 11,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:56.975058+00:00"
+      "fetched_at": "2027-01-01T19:26:01.228026+00:00"
     },
     {
       "source": "Google News",
       "fetched": 80,
-      "kept": 33,
+      "kept": 31,
       "error": null,
-      "fetched_at": "2026-12-31T19:29:59.610284+00:00"
+      "fetched_at": "2027-01-01T19:26:04.003787+00:00"
     }
   ]
 }
